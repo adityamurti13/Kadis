@@ -1,0 +1,2571 @@
+﻿No,Kode Wilayah,Kabupaten_Kota,Provinsi,Tahun,Konsumsi_Protein
+1,1109,Kabupaten Simeulue,Aceh,2021,51.6
+2,1110,Kabupaten Aceh Singkil,Aceh,2021,62.2
+3,1101,Kabupaten Aceh Selatan,Aceh,2021,61.8
+4,1102,Kabupaten Aceh Tenggara,Aceh,2021,63.1
+5,1103,Kabupaten Aceh Timur,Aceh,2021,59.3
+6,1104,Kabupaten Aceh Tengah,Aceh,2021,66.9
+7,1105,Kabupaten Aceh Barat,Aceh,2021,74.4
+8,1106,Kabupaten Aceh Besar,Aceh,2021,61.5
+9,1107,Kabupaten Pidie,Aceh,2021,63.7
+10,1111,Kabupaten Bireuen,Aceh,2021,66.3
+11,1108,Kabupaten Aceh Utara,Aceh,2021,55.0
+12,1112,Kabupaten Aceh Barat Daya,Aceh,2021,60.4
+13,1113,Kabupaten Gayo Lues,Aceh,2021,79.6
+14,1116,Kabupaten Aceh Tamiang,Aceh,2021,57.7
+15,1115,Kabupaten Nagan Raya,Aceh,2021,71.3
+16,1114,Kabupaten Aceh Jaya,Aceh,2021,68.5
+17,1117,Kabupaten Bener Meriah,Aceh,2021,65.8
+18,1118,Kabupaten Pidie Jaya,Aceh,2021,69.2
+19,1171,Kota Banda Aceh,Aceh,2021,66.7
+20,1172,Kota Sabang,Aceh,2021,63.8
+21,1174,Kota Langsa,Aceh,2021,66.8
+22,1173,Kota Lhokseumawe,Aceh,2021,62.6
+23,1175,Kota Subulussalam,Aceh,2021,57.7
+24,1204,Kabupaten Nias,Sumatera Utara,2021,53.7
+25,1213,Kabupaten Mandailing Natal,Sumatera Utara,2021,58.5
+26,1203,Kabupaten Tapanuli Selatan,Sumatera Utara,2021,62.3
+27,1201,Kabupaten Tapanuli Tengah,Sumatera Utara,2021,62.3
+28,1202,Kabupaten Tapanuli Utara,Sumatera Utara,2021,67.1
+29,1212,Kabupaten Toba Samosir,Sumatera Utara,2021,70.4
+30,1210,Kabupaten Labuhan Batu,Sumatera Utara,2021,54.2
+31,1209,Kabupaten Asahan,Sumatera Utara,2021,61.9
+32,1208,Kabupaten Simalungun,Sumatera Utara,2021,63.3
+33,1211,Kabupaten Dairi,Sumatera Utara,2021,65.1
+34,1206,Kabupaten Karo,Sumatera Utara,2021,71.0
+35,1207,Kabupaten Deli Serdang,Sumatera Utara,2021,61.9
+36,1205,Kabupaten Langkat,Sumatera Utara,2021,58.7
+37,1214,Kabupaten Nias Selatan,Sumatera Utara,2021,56.8
+38,1216,Kabupaten Humbang Hasundutan,Sumatera Utara,2021,67.8
+39,1215,Kabupaten Pakpak Bharat,Sumatera Utara,2021,65.1
+40,1217,Kabupaten Samosir,Sumatera Utara,2021,71.1
+41,1218,Kabupaten Serdang Bedagai,Sumatera Utara,2021,62.2
+42,1219,Kabupaten Batu Bara,Sumatera Utara,2021,62.2
+43,1220,Kabupaten Padang Lawas Utara,Sumatera Utara,2021,66.3
+44,1221,Kabupaten Padang Lawas,Sumatera Utara,2021,60.9
+45,1222,Kabupaten Labuhan Batu Selatan,Sumatera Utara,2021,65.7
+46,1223,Kabupaten Labuhan Batu Utara,Sumatera Utara,2021,61.5
+47,1224,Kabupaten Nias Utara,Sumatera Utara,2021,55.9
+48,1225,Kabupaten Nias Barat,Sumatera Utara,2021,52.0
+49,1273,Kota Sibolga,Sumatera Utara,2021,60.1
+50,1274,Kota Tanjung Balai,Sumatera Utara,2021,67.0
+51,1272,Kota Pematang Siantar,Sumatera Utara,2021,66.4
+52,1276,Kota Tebing Tinggi,Sumatera Utara,2021,70.4
+53,1271,Kota Medan,Sumatera Utara,2021,69.8
+54,1275,Kota Binjai,Sumatera Utara,2021,58.0
+55,1277,Kota Padang Sidimpuan,Sumatera Utara,2021,66.8
+56,1278,Kota Gunungsitoli,Sumatera Utara,2021,56.9
+57,1309,Kabupaten Kepulauan Mentawai,Sumatera Barat,2021,54.6
+58,1301,Kabupaten Pesisir Selatan,Sumatera Barat,2021,54.4
+59,1302,Kabupaten Solok,Sumatera Barat,2021,55.5
+60,1303,Kabupaten Sijunjung,Sumatera Barat,2021,56.0
+61,1304,Kabupaten Tanah Datar,Sumatera Barat,2021,58.4
+62,1305,Kabupaten Padang Pariaman,Sumatera Barat,2021,57.4
+63,1306,Kabupaten Agam,Sumatera Barat,2021,57.0
+64,1307,Kabupaten Limapuluh Koto,Sumatera Barat,2021,58.1
+65,1308,Kabupaten Pasaman,Sumatera Barat,2021,61.4
+66,1311,Kabupaten Solok Selatan,Sumatera Barat,2021,59.5
+67,1310,Kabupaten Dharmas Raya,Sumatera Barat,2021,58.1
+68,1312,Kabupaten Pasaman Barat,Sumatera Barat,2021,58.8
+69,1371,Kota Padang,Sumatera Barat,2021,61.6
+70,1372,Kota Solok,Sumatera Barat,2021,57.3
+71,1373,Kota Sawah Lunto,Sumatera Barat,2021,60.3
+72,1374,Kota Padang Panjang,Sumatera Barat,2021,54.6
+73,1375,Kota Bukittinggi,Sumatera Barat,2021,66.0
+74,1376,Kota Payakumbuh,Sumatera Barat,2021,57.8
+75,1377,Kota Pariaman,Sumatera Barat,2021,60.9
+76,1409,Kabupaten Kuantan Sengingi,Riau,2021,57.4
+77,1402,Kabupaten Indragiri Hulu,Riau,2021,53.9
+78,1404,Kabupaten Indragiri Hilir,Riau,2021,56.4
+79,1405,Kabupaten Pelalawan,Riau,2021,59.6
+80,1408,Kabupaten Siak,Riau,2021,60.8
+81,1401,Kabupaten Kampar,Riau,2021,56.0
+82,1406,Kabupaten Rokan Hulu,Riau,2021,58.1
+83,1403,Kabupaten Bengkalis,Riau,2021,57.5
+84,1407,Kabupaten Rokan Hilir,Riau,2021,61.9
+85,1410,Kabupaten Kepulauan Meranti,Riau,2021,56.3
+86,1471,Kota Pekanbaru,Riau,2021,58.4
+87,1472,Kota Dumai,Riau,2021,59.7
+88,1501,Kabupaten Kerinci,Jambi,2021,57.3
+89,1502,Kabupaten Merangin,Jambi,2021,60.2
+90,1503,Kabupaten Sarolangun,Jambi,2021,56.6
+91,1504,Kabupaten Batang Hari,Jambi,2021,66.0
+92,1505,Kabupaten Muaro Jambi,Jambi,2021,62.5
+93,1507,Kabupaten Tanjung Jabung Timur,Jambi,2021,57.8
+94,1506,Kabupaten Tanjung Jabung Barat,Jambi,2021,59.6
+95,1509,Kabupaten Tebo,Jambi,2021,64.1
+96,1508,Kabupaten Bungo,Jambi,2021,58.2
+97,1571,Kota Jambi,Jambi,2021,61.8
+98,1572,Kota Sungai Penuh,Jambi,2021,57.4
+99,1601,Kabupaten Ogan Komering Ulu,Sumatera Selatan,2021,58.5
+100,1602,Kabupaten Ogan Komering Ilir,Sumatera Selatan,2021,67.1
+101,1603,Kabupaten Muara Enim,Sumatera Selatan,2021,58.8
+102,1604,Kabupaten Lahat,Sumatera Selatan,2021,63.6
+103,1605,Kabupaten Musi Rawas,Sumatera Selatan,2021,59.5
+104,1606,Kabupaten Musi Banyuasin,Sumatera Selatan,2021,62.4
+105,1607,Kabupaten Banyuasin,Sumatera Selatan,2021,73.0
+106,1609,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,2021,54.2
+107,1608,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,2021,68.7
+108,1610,Kabupaten Ogan Ilir,Sumatera Selatan,2021,60.2
+109,1611,Kabupaten Empat Lawang,Sumatera Selatan,2021,55.3
+110,1612,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,2021,56.8
+111,1613,Kabupaten Musi Rawas Utara,Sumatera Selatan,2021,61.7
+112,1671,Kota Palembang,Sumatera Selatan,2021,65.3
+113,1674,Kota Prabumulih,Sumatera Selatan,2021,53.3
+114,1672,Kota Pagar Alam,Sumatera Selatan,2021,64.8
+115,1673,Kota Lubuklinggau,Sumatera Selatan,2021,69.1
+116,1701,Kabupaten Bengkulu Selatan,Bengkulu,2021,59.6
+117,1702,Kabupaten Rejang Lebong,Bengkulu,2021,59.7
+118,1703,Kabupaten Bengkulu Utara,Bengkulu,2021,60.6
+119,1704,Kabupaten Kaur,Bengkulu,2021,62.6
+120,1705,Kabupaten Seluma,Bengkulu,2021,54.4
+121,1706,Kabupaten Mukomuko,Bengkulu,2021,59.1
+122,1707,Kabupaten Lebong,Bengkulu,2021,62.8
+123,1708,Kabupaten Kepahiang,Bengkulu,2021,56.4
+124,1709,Kabupaten Bengkulu Tengah,Bengkulu,2021,66.9
+125,1771,Kota Bengkulu,Bengkulu,2021,57.7
+126,1804,Kabupaten Lampung Barat,Lampung,2021,58.3
+127,1806,Kabupaten Tanggamus,Lampung,2021,55.5
+128,1801,Kabupaten Lampung Selatan,Lampung,2021,61.4
+129,1807,Kabupaten Lampung Timur,Lampung,2021,57.0
+130,1802,Kabupaten Lampung Tengah,Lampung,2021,59.6
+131,1803,Kabupaten Lampung Utara,Lampung,2021,50.4
+132,1808,Kabupaten Way Kanan,Lampung,2021,57.4
+133,1805,Kabupaten Tulang Bawang,Lampung,2021,52.5
+134,1809,Kabupaten Pesawaran,Lampung,2021,60.2
+135,1810,Kabupaten Pringsewu,Lampung,2021,57.2
+136,1811,Kabupaten Mesuji,Lampung,2021,55.3
+137,1812,Kabupaten Tulang Bawang Barat,Lampung,2021,48.2
+138,1813,Kabupaten Pesisir Barat,Lampung,2021,55.3
+139,1871,Kota Bandar Lampung,Lampung,2021,62.1
+140,1872,Kota Metro,Lampung,2021,61.7
+141,1901,Kabupaten Bangka,Kep. Bangka Belitung,2021,66.5
+142,1902,Kabupaten Belitung,Kep. Bangka Belitung,2021,64.1
+143,1905,Kabupaten Bangka Barat,Kep. Bangka Belitung,2021,65.0
+144,1904,Kabupaten Bangka Tengah,Kep. Bangka Belitung,2021,63.7
+145,1903,Kabupaten Bangka Selatan,Kep. Bangka Belitung,2021,62.0
+146,1906,Kabupaten Belitung Timur,Kep. Bangka Belitung,2021,67.4
+147,1971,Kota Pangkal Pinang,Kep. Bangka Belitung,2021,64.0
+148,2102,Kabupaten Karimun,Kep. Riau,2021,63.1
+149,2101,Kabupaten Bintan,Kep. Riau,2021,62.1
+150,2103,Kabupaten Natuna,Kep. Riau,2021,60.9
+151,2104,Kabupaten Lingga,Kep. Riau,2021,63.3
+152,2105,Kabupaten Kepulauan Anambas,Kep. Riau,2021,52.7
+153,2171,Kota Batam,Kep. Riau,2021,73.9
+154,2172,Kota Tanjung Pinang,Kep. Riau,2021,67.8
+155,3101,Kabupaten Kepulauan Seribu,DKI Jakarta,2021,63.7
+156,3174,Kota Jakarta Selatan,DKI Jakarta,2021,66.4
+157,3175,Kota Jakarta Timur,DKI Jakarta,2021,69.6
+158,3171,Kota Jakarta Pusat,DKI Jakarta,2021,71.5
+159,3173,Kota Jakarta Barat,DKI Jakarta,2021,70.8
+160,3172,Kota Jakarta Utara,DKI Jakarta,2021,75.7
+161,3201,Kabupaten Bogor,Jawa Barat,2021,59.5
+162,3202,Kabupaten Sukabumi,Jawa Barat,2021,66.9
+163,3203,Kabupaten Cianjur,Jawa Barat,2021,64.5
+164,3204,Kabupaten Bandung,Jawa Barat,2021,61.6
+165,3205,Kabupaten Garut,Jawa Barat,2021,52.9
+166,3206,Kabupaten Tasikmalaya,Jawa Barat,2021,59.5
+167,3207,Kabupaten Ciamis,Jawa Barat,2021,67.5
+168,3208,Kabupaten Kuningan,Jawa Barat,2021,66.0
+169,3209,Kabupaten Cirebon,Jawa Barat,2021,75.2
+170,3210,Kabupaten Majalengka,Jawa Barat,2021,69.2
+171,3211,Kabupaten Sumedang,Jawa Barat,2021,65.5
+172,3212,Kabupaten Indramayu,Jawa Barat,2021,79.6
+173,3213,Kabupaten Subang,Jawa Barat,2021,69.0
+174,3214,Kabupaten Purwakarta,Jawa Barat,2021,66.3
+175,3215,Kabupaten Karawang,Jawa Barat,2021,67.8
+176,3216,Kabupaten Bekasi,Jawa Barat,2021,64.5
+177,3217,Kabupaten Bandung Barat,Jawa Barat,2021,57.3
+178,3218,Kabupaten Pangandaran,Jawa Barat,2021,68.4
+179,3271,Kota Bogor,Jawa Barat,2021,61.0
+180,3272,Kota Sukabumi,Jawa Barat,2021,63.9
+181,3273,Kota Bandung,Jawa Barat,2021,66.6
+182,3274,Kota Cirebon,Jawa Barat,2021,63.6
+183,3275,Kota Bekasi,Jawa Barat,2021,68.9
+184,3276,Kota Depok,Jawa Barat,2021,64.7
+185,3277,Kota Cimahi,Jawa Barat,2021,60.7
+186,3278,Kota Tasikmalaya,Jawa Barat,2021,70.1
+187,3279,Kota Banjar,Jawa Barat,2021,68.5
+188,3301,Kabupaten Cilacap,Jawa Tengah,2021,52.9
+189,3302,Kabupaten Banyumas,Jawa Tengah,2021,63.1
+190,3303,Kabupaten  Purbalingga,Jawa Tengah,2021,51.3
+191,3304,Kabupaten Banjarnegara,Jawa Tengah,2021,63.6
+192,3305,Kabupaten Kebumen,Jawa Tengah,2021,55.4
+193,3306,Kabupaten Purworejo,Jawa Tengah,2021,57.9
+194,3307,Kabupaten Wonosobo,Jawa Tengah,2021,57.0
+195,3308,Kabupaten Magelang,Jawa Tengah,2021,55.3
+196,3309,Kabupaten Boyolali,Jawa Tengah,2021,54.1
+197,3310,Kabupaten Klaten,Jawa Tengah,2021,56.4
+198,3311,Kabupaten Sukoharjo,Jawa Tengah,2021,56.2
+199,3312,Kabupaten Wonogiri,Jawa Tengah,2021,56.1
+200,3313,Kabupaten Karanganyar,Jawa Tengah,2021,55.1
+201,3314,Kabupaten Sragen,Jawa Tengah,2021,59.1
+202,3315,Kabupaten Grobogan,Jawa Tengah,2021,58.1
+203,3316,Kabupaten Blora,Jawa Tengah,2021,60.1
+204,3317,Kabupaten Rembang,Jawa Tengah,2021,64.1
+205,3318,Kabupaten Pati,Jawa Tengah,2021,64.3
+206,3319,Kabupaten Kudus,Jawa Tengah,2021,60.3
+207,3320,Kabupaten Jepara,Jawa Tengah,2021,58.0
+208,3321,Kabupaten Demak,Jawa Tengah,2021,65.6
+209,3322,Kabupaten Semarang,Jawa Tengah,2021,57.0
+210,3323,Kabupaten Temanggung,Jawa Tengah,2021,51.1
+211,3324,Kabupaten Kendal,Jawa Tengah,2021,65.1
+212,3325,Kabupaten Batang ,Jawa Tengah,2021,68.4
+213,3326,Kabupaten Pekalongan,Jawa Tengah,2021,66.4
+214,3327,Kabupaten Pemalang,Jawa Tengah,2021,72.4
+215,3328,Kabupaten Tegal,Jawa Tengah,2021,66.7
+216,3329,Kabupaten Brebes,Jawa Tengah,2021,62.9
+217,3371,Kota Magelang,Jawa Tengah,2021,55.3
+218,3372,Kota Surakarta,Jawa Tengah,2021,63.4
+219,3373,Kota Salatiga,Jawa Tengah,2021,64.9
+220,3374,Kota Semarang,Jawa Tengah,2021,62.5
+221,3375,Kota Pekalongan,Jawa Tengah,2021,62.4
+222,3376,Kota Tegal,Jawa Tengah,2021,69.2
+223,3401,Kabupaten Kulon Progo,DI Yogyakarta,2021,56.4
+224,3402,Kabupaten Bantul,DI Yogyakarta,2021,63.1
+225,3403,Kabupaten Gunung Kidul,DI Yogyakarta,2021,61.3
+226,3404,Kabupaten Sleman,DI Yogyakarta,2021,73.0
+227,3471,Kota Yogyakarta,DI Yogyakarta,2021,64.1
+228,3501,Kabupaten Pacitan,Jawa Timur,2021,53.8
+229,3502,Kabupaten Ponorogo,Jawa Timur,2021,56.1
+230,3503,Kabupaten Trenggalek,Jawa Timur,2021,57.2
+231,3504,Kabupaten Tulungagung,Jawa Timur,2021,58.5
+232,3505,Kabupaten Blitar,Jawa Timur,2021,55.0
+233,3506,Kabupaten Kediri,Jawa Timur,2021,58.5
+234,3507,Kabupaten Malang,Jawa Timur,2021,55.2
+235,3508,Kabupaten Lumajang,Jawa Timur,2021,66.1
+236,3509,Kabupaten Jember,Jawa Timur,2021,63.5
+237,3510,Kabupaten Banyuwangi,Jawa Timur,2021,60.7
+238,3511,Kabupaten Bondowoso,Jawa Timur,2021,61.0
+239,3512,Kabupaten Situbondo,Jawa Timur,2021,71.9
+240,3513,Kabupaten Probolinggo,Jawa Timur,2021,59.7
+241,3514,Kabupaten Pasuruan,Jawa Timur,2021,64.2
+242,3515,Kabupaten Sidoarjo,Jawa Timur,2021,60.8
+243,3516,Kabupaten Mojokerto,Jawa Timur,2021,62.4
+244,3517,Kabupaten Jombang,Jawa Timur,2021,63.2
+245,3518,Kabupaten Nganjuk,Jawa Timur,2021,60.4
+246,3519,Kabupaten Madiun,Jawa Timur,2021,58.7
+247,3520,Kabupaten Magetan,Jawa Timur,2021,56.4
+248,3521,Kabupaten Ngawi,Jawa Timur,2021,58.7
+249,3522,Kabupaten Bojonegoro,Jawa Timur,2021,57.1
+250,3523,Kabupaten Tuban,Jawa Timur,2021,63.9
+251,3524,Kabupaten Lamongan,Jawa Timur,2021,64.2
+252,3525,Kabupaten Gresik,Jawa Timur,2021,64.4
+253,3526,Kabupaten Bangkalan,Jawa Timur,2021,54.2
+254,3527,Kabupaten Sampang,Jawa Timur,2021,59.4
+255,3528,Kabupaten Pamekasan,Jawa Timur,2021,52.9
+256,3529,Kabupaten Sumenep,Jawa Timur,2021,78.0
+257,3571,Kota Kediri,Jawa Timur,2021,63.9
+258,3572,Kota Blitar,Jawa Timur,2021,60.6
+259,3573,Kota Malang,Jawa Timur,2021,57.7
+260,3574,Kota Probolinggo,Jawa Timur,2021,63.0
+261,3575,Kota Pasuruan,Jawa Timur,2021,61.5
+262,3576,Kota Mojokerto,Jawa Timur,2021,61.3
+263,3577,Kota Madiun,Jawa Timur,2021,63.1
+264,3578,Kota Surabaya,Jawa Timur,2021,64.1
+265,3579,Kota Batu,Jawa Timur,2021,56.2
+266,3601,Kabupaten Pandeglang,Banten,2021,59.7
+267,3602,Kabupaten Lebak,Banten,2021,70.6
+268,3603,Kabupaten Tangerang,Banten,2021,77.1
+269,3604,Kabupaten Serang,Banten,2021,59.6
+270,3671,Kota Tangerang,Banten,2021,70.7
+271,3672,Kota Cilegon,Banten,2021,65.7
+272,3673,Kota Serang,Banten,2021,66.3
+273,3674,Kota Tangerang Selatan,Banten,2021,65.9
+274,5101,Kabupaten Jembrana,Bali,2021,68.9
+275,5102,Kabupaten Tabanan,Bali,2021,62.6
+276,5103,Kabupaten Badung,Bali,2021,63.2
+277,5104,Kabupaten Gianyar,Bali,2021,64.6
+278,5105,Kabupaten Klungkung,Bali,2021,61.1
+279,5106,Kabupaten Bangli,Bali,2021,61.6
+280,5107,Kabupaten Karangasem,Bali,2021,59.6
+281,5108,Kabupaten Buleleng,Bali,2021,61.9
+282,5171,Kota Denpasar,Bali,2021,63.0
+283,5201,Kabupaten Lombok Barat,Nusa Tenggara Barat,2021,70.6
+284,5202,Kabupaten Lombok Tengah,Nusa Tenggara Barat,2021,78.0
+285,5203,Kabupaten Lombok Timur,Nusa Tenggara Barat,2021,88.8
+286,5204,Kabupaten Sumbawa,Nusa Tenggara Barat,2021,67.7
+287,5205,Kabupaten Dompu,Nusa Tenggara Barat,2021,71.6
+288,5206,Kabupaten Bima,Nusa Tenggara Barat,2021,65.8
+289,5207,Kabupaten Sumbawa Barat,Nusa Tenggara Barat,2021,81.7
+290,5208,Kabupaten Lombok Utara,Nusa Tenggara Barat,2021,75.5
+291,5271,Kota Mataram,Nusa Tenggara Barat,2021,84.3
+292,5272,Kota Bima,Nusa Tenggara Barat,2021,71.6
+293,5312,Kabupaten Sumba Barat,Nusa Tenggara Timur,2021,52.7
+294,5311,Kabupaten Sumba Timur,Nusa Tenggara Timur,2021,57.4
+295,5301,Kabupaten Kupang,Nusa Tenggara Timur,2021,52.3
+296,5302,Kabupaten Timor Tengah Selatan,Nusa Tenggara Timur,2021,56.0
+297,5303,Kabupaten Timor Tengah Utara,Nusa Tenggara Timur,2021,57.4
+298,5304,Kabupaten Belu,Nusa Tenggara Timur,2021,56.8
+299,5305,Kabupaten Alor,Nusa Tenggara Timur,2021,56.2
+300,5313,Kabupaten Lembata,Nusa Tenggara Timur,2021,52.9
+301,5306,Kabupaten Flores Timur,Nusa Tenggara Timur,2021,53.8
+302,5307,Kabupaten Sikka,Nusa Tenggara Timur,2021,50.5
+303,5308,Kabupaten Ende,Nusa Tenggara Timur,2021,62.6
+304,5309,Kabupaten Ngada,Nusa Tenggara Timur,2021,64.6
+305,5310,Kabupaten Manggarai,Nusa Tenggara Timur,2021,67.3
+306,5314,Kabupaten Rote Ndao,Nusa Tenggara Timur,2021,53.0
+307,5315,Kabupaten Manggarai Barat,Nusa Tenggara Timur,2021,62.1
+308,5317,Kabupaten Sumba Tengah,Nusa Tenggara Timur,2021,53.0
+309,5318,Kabupaten Sumba Barat Daya,Nusa Tenggara Timur,2021,57.3
+310,5316,Kabupaten Nagekeo,Nusa Tenggara Timur,2021,59.6
+311,5319,Kabupaten Manggarai Timur,Nusa Tenggara Timur,2021,61.7
+312,5320,Kabupaten Sabu Raijua,Nusa Tenggara Timur,2021,62.3
+313,5321,Kabupaten Malaka,Nusa Tenggara Timur,2021,52.6
+314,5371,Kota Kupang,Nusa Tenggara Timur,2021,66.2
+315,6101,Kabupaten Sambas,Kalimantan Barat,2021,58.9
+316,6107,Kabupaten Bengkayang,Kalimantan Barat,2021,56.4
+317,6108,Kabupaten Landak,Kalimantan Barat,2021,57.0
+318,6102,Kabupaten Mempawah,Kalimantan Barat,2021,54.6
+319,6103,Kabupaten Sanggau,Kalimantan Barat,2021,56.9
+320,6104,Kabupaten Ketapang,Kalimantan Barat,2021,59.5
+321,6105,Kabupaten Sintang,Kalimantan Barat,2021,52.3
+322,6106,Kabupaten Kapuas Hulu,Kalimantan Barat,2021,52.2
+323,6109,Kabupaten Sekadau,Kalimantan Barat,2021,54.9
+324,6110,Kabupaten Melawai,Kalimantan Barat,2021,54.7
+325,6111,Kabupaten Kayong Utara,Kalimantan Barat,2021,63.5
+326,6112,Kabupaten Kubu Raya,Kalimantan Barat,2021,53.7
+327,6171,Kota Pontianak,Kalimantan Barat,2021,61.0
+328,6172,Kota Singkawang,Kalimantan Barat,2021,65.4
+329,6201,Kabupaten Kotawaringin Barat,Kalimantan Tengah,2021,72.3
+330,6202,Kabupaten Kotawaringin Timur,Kalimantan Tengah,2021,65.2
+331,6203,Kabupaten Kapuas,Kalimantan Tengah,2021,79.7
+332,6204,Kabupaten Barito Selatan,Kalimantan Tengah,2021,64.5
+333,6205,Kabupaten Barito Utara,Kalimantan Tengah,2021,57.4
+334,6208,Kabupaten Sukamara,Kalimantan Tengah,2021,70.9
+335,6209,Kabupaten Lamandau,Kalimantan Tengah,2021,70.9
+336,6207,Kabupaten Seruyan,Kalimantan Tengah,2021,66.2
+337,6206,Kabupaten Katingan,Kalimantan Tengah,2021,61.5
+338,6211,Kabupaten Pulang Pisau,Kalimantan Tengah,2021,65.9
+339,6210,Kabupaten Gunung Mas,Kalimantan Tengah,2021,60.7
+340,6213,Kabupaten Barito Timur,Kalimantan Tengah,2021,64.9
+341,6212,Kabupaten Murung Raya,Kalimantan Tengah,2021,52.0
+342,6271,Kota Palangka Raya,Kalimantan Tengah,2021,64.5
+343,6301,Kabupaten Tanah Laut,Kalimantan Selatan,2021,64.6
+344,6302,Kabupaten Kota Baru,Kalimantan Selatan,2021,66.7
+345,6303,Kabupaten Banjar,Kalimantan Selatan,2021,75.2
+346,6304,Kabupaten Barito Kuala,Kalimantan Selatan,2021,68.3
+347,6305,Kabupaten Tapin,Kalimantan Selatan,2021,74.2
+348,6306,Hulu Sungai Selatan,Kalimantan Selatan,2021,72.8
+349,6307,Hulu Sungai Tengah,Kalimantan Selatan,2021,70.4
+350,6308,Hulu Sungai Utara,Kalimantan Selatan,2021,64.4
+351,6309,Kabupaten Tabalong,Kalimantan Selatan,2021,66.1
+352,6310,Kabupaten Tanah Bumbu,Kalimantan Selatan,2021,66.5
+353,6311,Kabupaten Balangan,Kalimantan Selatan,2021,71.8
+354,6371,Kota Banjarmasin,Kalimantan Selatan,2021,70.1
+355,6372,Kota Banjar Baru,Kalimantan Selatan,2021,68.3
+356,6401,Kabupaten Paser,Kalimantan Timur,2021,64.3
+357,6407,Kabupaten Kutai Barat,Kalimantan Timur,2021,58.4
+358,6402,Kabupaten Kutai Kertanegara,Kalimantan Timur,2021,56.8
+359,6408,Kabupaten Kutai Timur,Kalimantan Timur,2021,64.0
+360,6403,Kabupaten Berau,Kalimantan Timur,2021,64.4
+361,6409,Kabupaten Penajam Paser Utara,Kalimantan Timur,2021,63.1
+362,6411,Kabupaten Mahakam Ulu,Kalimantan Timur,2021,57.3
+363,6471,Kota Balikpapan,Kalimantan Timur,2021,65.6
+364,6472,Kota Samarinda,Kalimantan Timur,2021,57.7
+365,6474,Kota Bontang,Kalimantan Timur,2021,68.9
+366,6502,Kabupaten Malinau,Kalimantan Utara,2021,55.3
+367,6501,Kabupaten Bulungan,Kalimantan Utara,2021,64.8
+368,6504,Kabupaten Tana Tidung,Kalimantan Utara,2021,62.1
+369,6503,Kabupaten Nunukan,Kalimantan Utara,2021,60.8
+370,6571,Kota Tarakan,Kalimantan Utara,2021,71.8
+371,7101,Kabupaten Bolaang Mongondow,Sulawesi Utara,2021,61.4
+372,7102,Kabupaten Minahasa,Sulawesi Utara,2021,66.7
+373,7103,Kabupaten Kepulauan Sangihe,Sulawesi Utara,2021,56.9
+374,7104,Kabupaten Kepulauan Talaud,Sulawesi Utara,2021,54.6
+375,7105,Kabupaten Minahasa Selatan,Sulawesi Utara,2021,70.7
+376,7106,Kabupaten Minahasa Utara,Sulawesi Utara,2021,68.7
+377,7108,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,2021,60.2
+378,7109,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi Utara,2021,46.6
+379,7107,Kabupaten Minahasa Tenggara,Sulawesi Utara,2021,68.7
+380,7111,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,2021,54.6
+381,7110,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,2021,62.3
+382,7171,Kota Manado,Sulawesi Utara,2021,61.4
+383,7172,Kota Bitung,Sulawesi Utara,2021,66.7
+384,7173,Kota Tomohon,Sulawesi Utara,2021,70.5
+385,7174,Kota Kotamobago,Sulawesi Utara,2021,61.7
+386,7207,Kabupaten Banggai Kepulauan,Sulawesi Tengah,2021,52.9
+387,7201,Kabupaten Banggai,Sulawesi Tengah,2021,57.1
+388,7206,Kabupaten Morowali,Sulawesi Tengah,2021,64.4
+389,7202,Kabupaten Poso,Sulawesi Tengah,2021,60.0
+390,7203,Kabupaten Donggala,Sulawesi Tengah,2021,54.1
+391,7204,Kabupaten Toli-Toli,Sulawesi Tengah,2021,49.8
+392,7205,Kabupaten Buol,Sulawesi Tengah,2021,47.3
+393,7208,Kabupaten Parigi Moutong,Sulawesi Tengah,2021,54.9
+394,7209,Kabupaten Tojo Una-Una,Sulawesi Tengah,2021,48.5
+395,7210,Kabupaten Sigi,Sulawesi Tengah,2021,60.2
+396,7211,Kabupaten Banggai Laut,Sulawesi Tengah,2021,56.8
+397,7212,Kabupaten Morowali Utara,Sulawesi Tengah,2021,69.1
+398,7271,Kota Palu,Sulawesi Tengah,2021,60.4
+399,7301,Kabupaten Selayar,Sulawesi Selatan,2021,62.8
+400,7302,Kabupaten Bulukumba,Sulawesi Selatan,2021,60.1
+401,7303,Kabupaten Bantaeng,Sulawesi Selatan,2021,61.9
+402,7304,Kabupaten Jeneponto,Sulawesi Selatan,2021,65.5
+403,7305,Kabupaten Takalar,Sulawesi Selatan,2021,61.4
+404,7306,Kabupaten Gowa,Sulawesi Selatan,2021,62.3
+405,7307,Kabupaten Sinjai,Sulawesi Selatan,2021,73.6
+406,7309,Kabupaten Maros,Sulawesi Selatan,2021,56.5
+407,7310,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,2021,70.6
+408,7311,Kabupaten Barru,Sulawesi Selatan,2021,61.5
+409,7308,Kabupaten Bone,Sulawesi Selatan,2021,58.5
+410,7312,Kabupaten Soppeng,Sulawesi Selatan,2021,58.7
+411,7313,Kabupaten Wajo,Sulawesi Selatan,2021,63.2
+412,7314,Kabupaten Sidenreng Rappang,Sulawesi Selatan,2021,71.6
+413,7315,Kabupaten Pinrang,Sulawesi Selatan,2021,56.6
+414,7316,Kabupaten Enrekang,Sulawesi Selatan,2021,60.5
+415,7317,Kabupaten Luwu,Sulawesi Selatan,2021,60.7
+416,7318,Kabupaten Tana Toraja,Sulawesi Selatan,2021,59.7
+417,7322,Kabupaten Luwu Utara,Sulawesi Selatan,2021,65.0
+418,7324,Kabupaten Luwu Timur,Sulawesi Selatan,2021,65.8
+419,7326,Kabupaten Toraja Utara,Sulawesi Selatan,2021,60.1
+420,7371,Kota Makasar,Sulawesi Selatan,2021,67.5
+421,7372,Kota Pare-Pare,Sulawesi Selatan,2021,68.8
+422,7373,Kota Palopo,Sulawesi Selatan,2021,60.0
+423,7404,Kabupaten Buton,Sulawesi Tenggara,2021,57.3
+424,7403,Kabupaten Muna,Sulawesi Tenggara,2021,60.2
+425,7402,Kabupaten Konawe,Sulawesi Tenggara,2021,56.6
+426,7401,Kabupaten Kolaka,Sulawesi Tenggara,2021,66.0
+427,7405,Kabupaten Konawe Selatan,Sulawesi Tenggara,2021,62.5
+428,7406,Kabupaten Bombana,Sulawesi Tenggara,2021,57.8
+429,7407,Kabupaten Wakatobi,Sulawesi Tenggara,2021,59.6
+430,7408,Kabupaten Kolaka Utara,Sulawesi Tenggara,2021,64.1
+431,7410,Kabupaten Buton Utara,Sulawesi Tenggara,2021,58.2
+432,7409,Kabupaten Konawe Utara,Sulawesi Tenggara,2021,61.8
+433,7411,Kabupaten Kolaka Timur,Sulawesi Tenggara,2021,57.4
+434,7412,Kabupaten Konawe Kepulauan,Sulawesi Tenggara,2021,50.3
+435,7413,Kabupaten Muna Barat,Sulawesi Tenggara,2021,60.3
+436,7414,Kabupaten Buton Tengah,Sulawesi Tenggara,2021,60.8
+437,7415,Kabupaten Buton Selatan,Sulawesi Tenggara,2021,55.7
+438,7471,Kota Kendari,Sulawesi Tenggara,2021,69.1
+439,7472,Kota Bau-Bau,Sulawesi Tenggara,2021,55.6
+440,7502,Kabupaten Boalemo,Gorontalo,2021,57.7
+441,7501,Kabupaten Gorontalo,Gorontalo,2021,61.5
+442,7504,Kabupaten Pohuwato,Gorontalo,2021,56.1
+443,7503,Kabupaten Bone Bolango,Gorontalo,2021,53.5
+444,7505,Kabupaten Gorontalo Utara,Gorontalo,2021,55.9
+445,7571,Kota Gorontalo,Gorontalo,2021,54.5
+446,7605,Kabupaten Majene,Sulawesi Barat,2021,60.2
+447,7604,Kabupaten Polewali Mandar,Sulawesi Barat,2021,59.9
+448,7603,Kabupaten Mamasa,Sulawesi Barat,2021,64.7
+449,7602,Kabupaten Mamuju,Sulawesi Barat,2021,51.2
+450,7601,Kabupaten Mamuju Utara,Sulawesi Barat,2021,59.6
+451,7606,Kabupaten Mamuju Tengah,Sulawesi Barat,2021,60.5
+452,8103,Kabupaten Kepulauan Tanimbar,Maluku,2021,45.3
+453,8102,Kabupaten Maluku Tenggara,Maluku,2021,49.1
+454,8101,Kabupaten Maluku Tengah,Maluku,2021,54.9
+455,8104,Kabupaten Buru,Maluku,2021,52.8
+456,8107,Kabupaten Kepulauan Aru,Maluku,2021,44.4
+457,8106,Kabupaten Seram Bagian Barat,Maluku,2021,45.7
+458,8105,Kabupaten Seram Bagian Timur,Maluku,2021,51.4
+459,8108,Kabupaten Maluku Barat Daya,Maluku,2021,54.2
+460,8109,Kabupaten Buru Selatan,Maluku,2021,44.9
+461,8171,Kota Ambon,Maluku,2021,62.7
+462,8172,Kota Tual,Maluku,2021,49.2
+463,8201,Kabupaten Halmahera Barat,Maluku Utara,2021,48.0
+464,8202,Kabupaten Halmahera Tengah,Maluku Utara,2021,50.4
+465,8205,Kabupaten Kepulauan Sula,Maluku Utara,2021,47.2
+466,8204,Kabupaten Halmahera Selatan,Maluku Utara,2021,49.8
+467,8203,Kabupaten Halmahera Utara,Maluku Utara,2021,51.5
+468,8206,Kabupaten Halmahera Timur,Maluku Utara,2021,49.8
+469,8207,Kabupaten Pulau Morotai,Maluku Utara,2021,48.4
+470,8208,Kabupaten Pulau Taliabu,Maluku Utara,2021,47.5
+471,8271,Kota Ternate,Maluku Utara,2021,60.3
+472,8272,Kota Tidore Kepulauan,Maluku Utara,2021,52.6
+473,9203,Kabupaten Fak-Fak,Papua Barat,2021,63.6
+474,9208,Kabupaten Kaimana,Papua Barat,2021,52.3
+475,9207,Kabupaten Teluk Wondama,Papua Barat,2021,48.5
+476,9206,Kabupaten Teluk Bintuni,Papua Barat,2021,53.8
+477,9202,Kabupaten Manokwari,Papua Barat,2021,53.9
+478,9204,Kabupaten Sorong Selatan,Papua Barat,2021,43.0
+479,9201,Kabupaten Sorong,Papua Barat,2021,57.1
+480,9205,Kabupaten Raja Ampat,Papua Barat,2021,55.2
+481,9209,Kabupaten Tambrauw,Papua Barat,2021,43.6
+482,9210,Kabupaten Maybrat,Papua Barat,2021,50.9
+483,9211,Kabupaten Manokwari Selatan,Papua Barat,2021,49.7
+484,9212,Kabupaten Pegunungan Arfak,Papua Barat,2021,39.2
+485,9271,Kota Sorong,Papua Barat,2021,60.3
+486,9101,Kabupaten Merauke,Papua,2021,63.9
+487,9102,Kabupaten Jayawijaya,Papua,2021,37.3
+488,9103,Kabupaten Jayapura,Papua,2021,49.7
+489,9104,Kabupaten Nabire,Papua,2021,64.0
+490,9105,Kabupaten Kepulauan Yapen,Papua,2021,51.8
+491,9106,Kabupaten Biak Namfor,Papua,2021,54.6
+492,9108,Kabupaten Paniai,Papua,2021,38.8
+493,9107,Kabupaten Puncak Jaya,Papua,2021,31.8
+494,9109,Kabupaten Mimika,Papua,2021,61.0
+495,9116,Kabupaten Boven Digoel,Papua,2021,48.2
+496,9117,Kabupaten Mappi,Papua,2021,33.4
+497,9118,Kabupaten Asmat,Papua,2021,50.1
+498,9113,Kabupaten Yahukimo,Papua,2021,30.7
+499,9112,Kabupaten Pegunungan Bintang,Papua,2021,29.5
+500,9114,Kabupaten Tolikara,Papua,2021,37.0
+501,9110,Kabupaten Sarmi,Papua,2021,50.1
+502,9111,Kabupaten Keerom,Papua,2021,46.1
+503,9115,Kabupaten Waropen,Papua,2021,52.9
+504,9119,Kabupaten Supiori,Papua,2021,79.7
+505,9120,Kabupaten Mamberamo Raya,Papua,2021,48.1
+506,9124,Kabupaten Nduga,Papua,2021,43.4
+507,9123,Kabupaten Lanny Jaya,Papua,2021,42.3
+508,9121,Kabupaten Mamberamo Tengah,Papua,2021,31.4
+509,9122,Kabupaten Yalimo,Papua,2021,43.8
+510,9125,Kabupaten Puncak,Papua,2021,23.3
+511,9126,Kabupaten Dogiyai,Papua,2021,29.5
+512,9127,Kabupaten Intan Jaya,Papua,2021,36.0
+513,9128,Kabupaten Deiyai,Papua,2021,38.3
+514,9171,Kota Jayapura,Papua,2021,56.3
+515,1109,Kabupaten Simeulue,Aceh,2022,59.3
+516,1110,Kabupaten Aceh Singkil,Aceh,2022,60.4
+517,1101,Kabupaten Aceh Selatan,Aceh,2022,56.2
+518,1102,Kabupaten Aceh Tenggara,Aceh,2022,63.3
+519,1103,Kabupaten Aceh Timur,Aceh,2022,63.7
+520,1104,Kabupaten Aceh Tengah,Aceh,2022,61.1
+521,1105,Kabupaten Aceh Barat,Aceh,2022,68.8
+522,1106,Kabupaten Aceh Besar,Aceh,2022,55.7
+523,1107,Kabupaten Pidie,Aceh,2022,60.6
+524,1111,Kabupaten Bireuen,Aceh,2022,64.6
+525,1108,Kabupaten Aceh Utara,Aceh,2022,55.7
+526,1112,Kabupaten Aceh Barat Daya,Aceh,2022,55.7
+527,1113,Kabupaten Gayo Lues,Aceh,2022,70.4
+528,1116,Kabupaten Aceh Tamiang,Aceh,2022,56.6
+529,1115,Kabupaten Nagan Raya,Aceh,2022,74.5
+530,1114,Kabupaten Aceh Jaya,Aceh,2022,64.6
+531,1117,Kabupaten Bener Meriah,Aceh,2022,69.3
+532,1118,Kabupaten Pidie Jaya,Aceh,2022,69.9
+533,1171,Kota Banda Aceh,Aceh,2022,60.7
+534,1172,Kota Sabang,Aceh,2022,66.1
+535,1174,Kota Langsa,Aceh,2022,62.3
+536,1173,Kota Lhokseumawe,Aceh,2022,54.1
+537,1175,Kota Subulussalam,Aceh,2022,63.0
+538,1204,Kabupaten Nias,Sumatera Utara,2022,54.9
+539,1213,Kabupaten Mandailing Natal,Sumatera Utara,2022,63.7
+540,1203,Kabupaten Tapanuli Selatan,Sumatera Utara,2022,62.0
+541,1201,Kabupaten Tapanuli Tengah,Sumatera Utara,2022,59.4
+542,1202,Kabupaten Tapanuli Utara,Sumatera Utara,2022,68.2
+543,1212,Kabupaten Toba Samosir,Sumatera Utara,2022,69.1
+544,1210,Kabupaten Labuhan Batu,Sumatera Utara,2022,58.7
+545,1209,Kabupaten Asahan,Sumatera Utara,2022,63.1
+546,1208,Kabupaten Simalungun,Sumatera Utara,2022,61.4
+547,1211,Kabupaten Dairi,Sumatera Utara,2022,61.9
+548,1206,Kabupaten Karo,Sumatera Utara,2022,70.4
+549,1207,Kabupaten Deli Serdang,Sumatera Utara,2022,69.2
+550,1205,Kabupaten Langkat,Sumatera Utara,2022,62.4
+551,1214,Kabupaten Nias Selatan,Sumatera Utara,2022,58.0
+552,1216,Kabupaten Humbang Hasundutan,Sumatera Utara,2022,67.5
+553,1215,Kabupaten Pakpak Bharat,Sumatera Utara,2022,66.8
+554,1217,Kabupaten Samosir,Sumatera Utara,2022,61.8
+555,1218,Kabupaten Serdang Bedagai,Sumatera Utara,2022,67.4
+556,1219,Kabupaten Batu Bara,Sumatera Utara,2022,57.1
+557,1220,Kabupaten Padang Lawas Utara,Sumatera Utara,2022,60.4
+558,1221,Kabupaten Padang Lawas,Sumatera Utara,2022,61.7
+559,1222,Kabupaten Labuhan Batu Selatan,Sumatera Utara,2022,66.3
+560,1223,Kabupaten Labuhan Batu Utara,Sumatera Utara,2022,62.4
+561,1224,Kabupaten Nias Utara,Sumatera Utara,2022,58.1
+562,1225,Kabupaten Nias Barat,Sumatera Utara,2022,55.3
+563,1273,Kota Sibolga,Sumatera Utara,2022,59.7
+564,1274,Kota Tanjung Balai,Sumatera Utara,2022,69.7
+565,1272,Kota Pematang Siantar,Sumatera Utara,2022,62.9
+566,1276,Kota Tebing Tinggi,Sumatera Utara,2022,67.4
+567,1271,Kota Medan,Sumatera Utara,2022,68.8
+568,1275,Kota Binjai,Sumatera Utara,2022,59.2
+569,1277,Kota Padang Sidimpuan,Sumatera Utara,2022,64.6
+570,1278,Kota Gunungsitoli,Sumatera Utara,2022,53.8
+571,1309,Kabupaten Kepulauan Mentawai,Sumatera Barat,2022,51.5
+572,1301,Kabupaten Pesisir Selatan,Sumatera Barat,2022,55.0
+573,1302,Kabupaten Solok,Sumatera Barat,2022,61.1
+574,1303,Kabupaten Sijunjung,Sumatera Barat,2022,54.7
+575,1304,Kabupaten Tanah Datar,Sumatera Barat,2022,60.3
+576,1305,Kabupaten Padang Pariaman,Sumatera Barat,2022,56.8
+577,1306,Kabupaten Agam,Sumatera Barat,2022,59.6
+578,1307,Kabupaten Limapuluh Koto,Sumatera Barat,2022,62.5
+579,1308,Kabupaten Pasaman,Sumatera Barat,2022,64.2
+580,1311,Kabupaten Solok Selatan,Sumatera Barat,2022,60.7
+581,1310,Kabupaten Dharmas Raya,Sumatera Barat,2022,53.9
+582,1312,Kabupaten Pasaman Barat,Sumatera Barat,2022,67.1
+583,1371,Kota Padang,Sumatera Barat,2022,58.6
+584,1372,Kota Solok,Sumatera Barat,2022,61.2
+585,1373,Kota Sawah Lunto,Sumatera Barat,2022,56.6
+586,1374,Kota Padang Panjang,Sumatera Barat,2022,57.1
+587,1375,Kota Bukittinggi,Sumatera Barat,2022,55.5
+588,1376,Kota Payakumbuh,Sumatera Barat,2022,59.2
+589,1377,Kota Pariaman,Sumatera Barat,2022,56.5
+590,1409,Kabupaten Kuantan Sengingi,Riau,2022,58.1
+591,1402,Kabupaten Indragiri Hulu,Riau,2022,53.4
+592,1404,Kabupaten Indragiri Hilir,Riau,2022,53.1
+593,1405,Kabupaten Pelalawan,Riau,2022,62.9
+594,1408,Kabupaten Siak,Riau,2022,62.5
+595,1401,Kabupaten Kampar,Riau,2022,59.6
+596,1406,Kabupaten Rokan Hulu,Riau,2022,60.1
+597,1403,Kabupaten Bengkalis,Riau,2022,59.6
+598,1407,Kabupaten Rokan Hilir,Riau,2022,63.2
+599,1410,Kabupaten Kepulauan Meranti,Riau,2022,56.3
+600,1471,Kota Pekanbaru,Riau,2022,60.6
+601,1472,Kota Dumai,Riau,2022,65.5
+602,1501,Kabupaten Kerinci,Jambi,2022,63.4
+603,1502,Kabupaten Merangin,Jambi,2022,58.6
+604,1503,Kabupaten Sarolangun,Jambi,2022,59.7
+605,1504,Kabupaten Batang Hari,Jambi,2022,51.5
+606,1505,Kabupaten Muaro Jambi,Jambi,2022,56.3
+607,1507,Kabupaten Tanjung Jabung Timur,Jambi,2022,60.7
+608,1506,Kabupaten Tanjung Jabung Barat,Jambi,2022,65.4
+609,1509,Kabupaten Tebo,Jambi,2022,64.0
+610,1508,Kabupaten Bungo,Jambi,2022,60.0
+611,1571,Kota Jambi,Jambi,2022,63.1
+612,1572,Kota Sungai Penuh,Jambi,2022,62.1
+613,1601,Kabupaten Ogan Komering Ulu,Sumatera Selatan,2022,60.4
+614,1602,Kabupaten Ogan Komering Ilir,Sumatera Selatan,2022,65.7
+615,1603,Kabupaten Muara Enim,Sumatera Selatan,2022,60.1
+616,1604,Kabupaten Lahat,Sumatera Selatan,2022,66.0
+617,1605,Kabupaten Musi Rawas,Sumatera Selatan,2022,62.0
+618,1606,Kabupaten Musi Banyuasin,Sumatera Selatan,2022,61.4
+619,1607,Kabupaten Banyuasin,Sumatera Selatan,2022,75.7
+620,1609,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,2022,52.3
+621,1608,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,2022,66.0
+622,1610,Kabupaten Ogan Ilir,Sumatera Selatan,2022,60.7
+623,1611,Kabupaten Empat Lawang,Sumatera Selatan,2022,63.7
+624,1612,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,2022,61.9
+625,1613,Kabupaten Musi Rawas Utara,Sumatera Selatan,2022,65.2
+626,1671,Kota Palembang,Sumatera Selatan,2022,68.8
+627,1674,Kota Prabumulih,Sumatera Selatan,2022,56.6
+628,1672,Kota Pagar Alam,Sumatera Selatan,2022,66.4
+629,1673,Kota Lubuklinggau,Sumatera Selatan,2022,70.6
+630,1701,Kabupaten Bengkulu Selatan,Bengkulu,2022,65.2
+631,1702,Kabupaten Rejang Lebong,Bengkulu,2022,56.0
+632,1703,Kabupaten Bengkulu Utara,Bengkulu,2022,59.8
+633,1704,Kabupaten Kaur,Bengkulu,2022,66.3
+634,1705,Kabupaten Seluma,Bengkulu,2022,60.1
+635,1706,Kabupaten Mukomuko,Bengkulu,2022,58.2
+636,1707,Kabupaten Lebong,Bengkulu,2022,64.2
+637,1708,Kabupaten Kepahiang,Bengkulu,2022,56.0
+638,1709,Kabupaten Bengkulu Tengah,Bengkulu,2022,62.4
+639,1771,Kota Bengkulu,Bengkulu,2022,59.8
+640,1804,Kabupaten Lampung Barat,Lampung,2022,60.8
+641,1806,Kabupaten Tanggamus,Lampung,2022,58.0
+642,1801,Kabupaten Lampung Selatan,Lampung,2022,59.5
+643,1807,Kabupaten Lampung Timur,Lampung,2022,58.6
+644,1802,Kabupaten Lampung Tengah,Lampung,2022,57.7
+645,1803,Kabupaten Lampung Utara,Lampung,2022,52.2
+646,1808,Kabupaten Way Kanan,Lampung,2022,59.3
+647,1805,Kabupaten Tulang Bawang,Lampung,2022,56.2
+648,1809,Kabupaten Pesawaran,Lampung,2022,58.2
+649,1810,Kabupaten Pringsewu,Lampung,2022,58.3
+650,1811,Kabupaten Mesuji,Lampung,2022,56.7
+651,1812,Kabupaten Tulang Bawang Barat,Lampung,2022,49.7
+652,1813,Kabupaten Pesisir Barat,Lampung,2022,54.4
+653,1871,Kota Bandar Lampung,Lampung,2022,59.4
+654,1872,Kota Metro,Lampung,2022,56.5
+655,1901,Kabupaten Bangka,Kep. Bangka Belitung,2022,69.1
+656,1902,Kabupaten Belitung,Kep. Bangka Belitung,2022,64.8
+657,1905,Kabupaten Bangka Barat,Kep. Bangka Belitung,2022,63.3
+658,1904,Kabupaten Bangka Tengah,Kep. Bangka Belitung,2022,67.1
+659,1903,Kabupaten Bangka Selatan,Kep. Bangka Belitung,2022,69.1
+660,1906,Kabupaten Belitung Timur,Kep. Bangka Belitung,2022,69.4
+661,1971,Kota Pangkal Pinang,Kep. Bangka Belitung,2022,69.8
+662,2102,Kabupaten Karimun,Kep. Riau,2022,57.1
+663,2101,Kabupaten Bintan,Kep. Riau,2022,63.4
+664,2103,Kabupaten Natuna,Kep. Riau,2022,58.0
+665,2104,Kabupaten Lingga,Kep. Riau,2022,59.3
+666,2105,Kabupaten Kepulauan Anambas,Kep. Riau,2022,58.4
+667,2171,Kota Batam,Kep. Riau,2022,67.7
+668,2172,Kota Tanjung Pinang,Kep. Riau,2022,58.1
+669,3101,Kabupaten Kepulauan Seribu,DKI Jakarta,2022,66.5
+670,3174,Kota Jakarta Selatan,DKI Jakarta,2022,66.0
+671,3175,Kota Jakarta Timur,DKI Jakarta,2022,70.5
+672,3171,Kota Jakarta Pusat,DKI Jakarta,2022,68.7
+673,3173,Kota Jakarta Barat,DKI Jakarta,2022,65.8
+674,3172,Kota Jakarta Utara,DKI Jakarta,2022,70.3
+675,3201,Kabupaten Bogor,Jawa Barat,2022,64.1
+676,3202,Kabupaten Sukabumi,Jawa Barat,2022,68.0
+677,3203,Kabupaten Cianjur,Jawa Barat,2022,58.7
+678,3204,Kabupaten Bandung,Jawa Barat,2022,55.4
+679,3205,Kabupaten Garut,Jawa Barat,2022,55.1
+680,3206,Kabupaten Tasikmalaya,Jawa Barat,2022,65.2
+681,3207,Kabupaten Ciamis,Jawa Barat,2022,66.9
+682,3208,Kabupaten Kuningan,Jawa Barat,2022,60.8
+683,3209,Kabupaten Cirebon,Jawa Barat,2022,70.4
+684,3210,Kabupaten Majalengka,Jawa Barat,2022,60.6
+685,3211,Kabupaten Sumedang,Jawa Barat,2022,65.1
+686,3212,Kabupaten Indramayu,Jawa Barat,2022,77.2
+687,3213,Kabupaten Subang,Jawa Barat,2022,64.3
+688,3214,Kabupaten Purwakarta,Jawa Barat,2022,63.7
+689,3215,Kabupaten Karawang,Jawa Barat,2022,64.6
+690,3216,Kabupaten Bekasi,Jawa Barat,2022,62.0
+691,3217,Kabupaten Bandung Barat,Jawa Barat,2022,61.8
+692,3218,Kabupaten Pangandaran,Jawa Barat,2022,67.4
+693,3271,Kota Bogor,Jawa Barat,2022,57.1
+694,3272,Kota Sukabumi,Jawa Barat,2022,60.4
+695,3273,Kota Bandung,Jawa Barat,2022,61.7
+696,3274,Kota Cirebon,Jawa Barat,2022,66.3
+697,3275,Kota Bekasi,Jawa Barat,2022,69.9
+698,3276,Kota Depok,Jawa Barat,2022,62.1
+699,3277,Kota Cimahi,Jawa Barat,2022,61.3
+700,3278,Kota Tasikmalaya,Jawa Barat,2022,66.6
+701,3279,Kota Banjar,Jawa Barat,2022,72.0
+702,3301,Kabupaten Cilacap,Jawa Tengah,2022,53.5
+703,3302,Kabupaten Banyumas,Jawa Tengah,2022,62.8
+704,3303,Kabupaten  Purbalingga,Jawa Tengah,2022,50.9
+705,3304,Kabupaten Banjarnegara,Jawa Tengah,2022,64.4
+706,3305,Kabupaten Kebumen,Jawa Tengah,2022,56.4
+707,3306,Kabupaten Purworejo,Jawa Tengah,2022,56.2
+708,3307,Kabupaten Wonosobo,Jawa Tengah,2022,61.0
+709,3308,Kabupaten Magelang,Jawa Tengah,2022,56.8
+710,3309,Kabupaten Boyolali,Jawa Tengah,2022,54.8
+711,3310,Kabupaten Klaten,Jawa Tengah,2022,54.7
+712,3311,Kabupaten Sukoharjo,Jawa Tengah,2022,55.3
+713,3312,Kabupaten Wonogiri,Jawa Tengah,2022,55.9
+714,3313,Kabupaten Karanganyar,Jawa Tengah,2022,54.1
+715,3314,Kabupaten Sragen,Jawa Tengah,2022,58.6
+716,3315,Kabupaten Grobogan,Jawa Tengah,2022,52.6
+717,3316,Kabupaten Blora,Jawa Tengah,2022,60.9
+718,3317,Kabupaten Rembang,Jawa Tengah,2022,65.6
+719,3318,Kabupaten Pati,Jawa Tengah,2022,65.7
+720,3319,Kabupaten Kudus,Jawa Tengah,2022,58.5
+721,3320,Kabupaten Jepara,Jawa Tengah,2022,63.6
+722,3321,Kabupaten Demak,Jawa Tengah,2022,59.8
+723,3322,Kabupaten Semarang,Jawa Tengah,2022,56.0
+724,3323,Kabupaten Temanggung,Jawa Tengah,2022,51.0
+725,3324,Kabupaten Kendal,Jawa Tengah,2022,58.2
+726,3325,Kabupaten Batang ,Jawa Tengah,2022,63.8
+727,3326,Kabupaten Pekalongan,Jawa Tengah,2022,65.5
+728,3327,Kabupaten Pemalang,Jawa Tengah,2022,65.5
+729,3328,Kabupaten Tegal,Jawa Tengah,2022,62.1
+730,3329,Kabupaten Brebes,Jawa Tengah,2022,66.0
+731,3371,Kota Magelang,Jawa Tengah,2022,54.3
+732,3372,Kota Surakarta,Jawa Tengah,2022,56.7
+733,3373,Kota Salatiga,Jawa Tengah,2022,65.8
+734,3374,Kota Semarang,Jawa Tengah,2022,60.3
+735,3375,Kota Pekalongan,Jawa Tengah,2022,63.5
+736,3376,Kota Tegal,Jawa Tengah,2022,66.3
+737,3401,Kabupaten Kulon Progo,DI Yogyakarta,2022,54.9
+738,3402,Kabupaten Bantul,DI Yogyakarta,2022,63.1
+739,3403,Kabupaten Gunung Kidul,DI Yogyakarta,2022,55.7
+740,3404,Kabupaten Sleman,DI Yogyakarta,2022,70.5
+741,3471,Kota Yogyakarta,DI Yogyakarta,2022,59.0
+742,3501,Kabupaten Pacitan,Jawa Timur,2022,54.4
+743,3502,Kabupaten Ponorogo,Jawa Timur,2022,104.1
+744,3503,Kabupaten Trenggalek,Jawa Timur,2022,101.0
+745,3504,Kabupaten Tulungagung,Jawa Timur,2022,64.0
+746,3505,Kabupaten Blitar,Jawa Timur,2022,52.3
+747,3506,Kabupaten Kediri,Jawa Timur,2022,59.7
+748,3507,Kabupaten Malang,Jawa Timur,2022,51.7
+749,3508,Kabupaten Lumajang,Jawa Timur,2022,67.4
+750,3509,Kabupaten Jember,Jawa Timur,2022,62.3
+751,3510,Kabupaten Banyuwangi,Jawa Timur,2022,59.8
+752,3511,Kabupaten Bondowoso,Jawa Timur,2022,56.7
+753,3512,Kabupaten Situbondo,Jawa Timur,2022,60.7
+754,3513,Kabupaten Probolinggo,Jawa Timur,2022,58.5
+755,3514,Kabupaten Pasuruan,Jawa Timur,2022,66.5
+756,3515,Kabupaten Sidoarjo,Jawa Timur,2022,56.3
+757,3516,Kabupaten Mojokerto,Jawa Timur,2022,109.1
+758,3517,Kabupaten Jombang,Jawa Timur,2022,102.3
+759,3518,Kabupaten Nganjuk,Jawa Timur,2022,104.4
+760,3519,Kabupaten Madiun,Jawa Timur,2022,58.2
+761,3520,Kabupaten Magetan,Jawa Timur,2022,56.3
+762,3521,Kabupaten Ngawi,Jawa Timur,2022,53.9
+763,3522,Kabupaten Bojonegoro,Jawa Timur,2022,89.3
+764,3523,Kabupaten Tuban,Jawa Timur,2022,108.9
+765,3524,Kabupaten Lamongan,Jawa Timur,2022,105.9
+766,3525,Kabupaten Gresik,Jawa Timur,2022,61.2
+767,3526,Kabupaten Bangkalan,Jawa Timur,2022,57.5
+768,3527,Kabupaten Sampang,Jawa Timur,2022,58.9
+769,3528,Kabupaten Pamekasan,Jawa Timur,2022,50.6
+770,3529,Kabupaten Sumenep,Jawa Timur,2022,88.2
+771,3571,Kota Kediri,Jawa Timur,2022,60.0
+772,3572,Kota Blitar,Jawa Timur,2022,56.7
+773,3573,Kota Malang,Jawa Timur,2022,57.6
+774,3574,Kota Probolinggo,Jawa Timur,2022,55.9
+775,3575,Kota Pasuruan,Jawa Timur,2022,65.5
+776,3576,Kota Mojokerto,Jawa Timur,2022,60.6
+777,3577,Kota Madiun,Jawa Timur,2022,65.3
+778,3578,Kota Surabaya,Jawa Timur,2022,62.9
+779,3579,Kota Batu,Jawa Timur,2022,54.7
+780,3601,Kabupaten Pandeglang,Banten,2022,65.2
+781,3602,Kabupaten Lebak,Banten,2022,77.3
+782,3603,Kabupaten Tangerang,Banten,2022,71.3
+783,3604,Kabupaten Serang,Banten,2022,63.9
+784,3671,Kota Tangerang,Banten,2022,73.8
+785,3672,Kota Cilegon,Banten,2022,61.8
+786,3673,Kota Serang,Banten,2022,64.6
+787,3674,Kota Tangerang Selatan,Banten,2022,64.6
+788,5101,Kabupaten Jembrana,Bali,2022,67.0
+789,5102,Kabupaten Tabanan,Bali,2022,58.7
+790,5103,Kabupaten Badung,Bali,2022,61.3
+791,5104,Kabupaten Gianyar,Bali,2022,61.6
+792,5105,Kabupaten Klungkung,Bali,2022,62.8
+793,5106,Kabupaten Bangli,Bali,2022,62.5
+794,5107,Kabupaten Karangasem,Bali,2022,56.7
+795,5108,Kabupaten Buleleng,Bali,2022,61.5
+796,5171,Kota Denpasar,Bali,2022,62.4
+797,5201,Kabupaten Lombok Barat,Nusa Tenggara Barat,2022,71.1
+798,5202,Kabupaten Lombok Tengah,Nusa Tenggara Barat,2022,74.8
+799,5203,Kabupaten Lombok Timur,Nusa Tenggara Barat,2022,85.7
+800,5204,Kabupaten Sumbawa,Nusa Tenggara Barat,2022,67.6
+801,5205,Kabupaten Dompu,Nusa Tenggara Barat,2022,70.3
+802,5206,Kabupaten Bima,Nusa Tenggara Barat,2022,59.0
+803,5207,Kabupaten Sumbawa Barat,Nusa Tenggara Barat,2022,81.9
+804,5208,Kabupaten Lombok Utara,Nusa Tenggara Barat,2022,77.6
+805,5271,Kota Mataram,Nusa Tenggara Barat,2022,95.2
+806,5272,Kota Bima,Nusa Tenggara Barat,2022,66.2
+807,5312,Kabupaten Sumba Barat,Nusa Tenggara Timur,2022,50.0
+808,5311,Kabupaten Sumba Timur,Nusa Tenggara Timur,2022,55.9
+809,5301,Kabupaten Kupang,Nusa Tenggara Timur,2022,51.9
+810,5302,Kabupaten Timor Tengah Selatan,Nusa Tenggara Timur,2022,55.2
+811,5303,Kabupaten Timor Tengah Utara,Nusa Tenggara Timur,2022,57.1
+812,5304,Kabupaten Belu,Nusa Tenggara Timur,2022,55.1
+813,5305,Kabupaten Alor,Nusa Tenggara Timur,2022,57.2
+814,5313,Kabupaten Lembata,Nusa Tenggara Timur,2022,52.2
+815,5306,Kabupaten Flores Timur,Nusa Tenggara Timur,2022,57.3
+816,5307,Kabupaten Sikka,Nusa Tenggara Timur,2022,48.9
+817,5308,Kabupaten Ende,Nusa Tenggara Timur,2022,60.8
+818,5309,Kabupaten Ngada,Nusa Tenggara Timur,2022,61.7
+819,5310,Kabupaten Manggarai,Nusa Tenggara Timur,2022,64.7
+820,5314,Kabupaten Rote Ndao,Nusa Tenggara Timur,2022,45.2
+821,5315,Kabupaten Manggarai Barat,Nusa Tenggara Timur,2022,59.3
+822,5317,Kabupaten Sumba Tengah,Nusa Tenggara Timur,2022,50.1
+823,5318,Kabupaten Sumba Barat Daya,Nusa Tenggara Timur,2022,58.7
+824,5316,Kabupaten Nagekeo,Nusa Tenggara Timur,2022,53.3
+825,5319,Kabupaten Manggarai Timur,Nusa Tenggara Timur,2022,60.4
+826,5320,Kabupaten Sabu Raijua,Nusa Tenggara Timur,2022,60.8
+827,5321,Kabupaten Malaka,Nusa Tenggara Timur,2022,60.7
+828,5371,Kota Kupang,Nusa Tenggara Timur,2022,56.0
+829,6101,Kabupaten Sambas,Kalimantan Barat,2022,62.3
+830,6107,Kabupaten Bengkayang,Kalimantan Barat,2022,60.1
+831,6108,Kabupaten Landak,Kalimantan Barat,2022,63.1
+832,6102,Kabupaten Mempawah,Kalimantan Barat,2022,55.1
+833,6103,Kabupaten Sanggau,Kalimantan Barat,2022,55.4
+834,6104,Kabupaten Ketapang,Kalimantan Barat,2022,54.7
+835,6105,Kabupaten Sintang,Kalimantan Barat,2022,56.4
+836,6106,Kabupaten Kapuas Hulu,Kalimantan Barat,2022,56.0
+837,6109,Kabupaten Sekadau,Kalimantan Barat,2022,60.7
+838,6110,Kabupaten Melawai,Kalimantan Barat,2022,58.2
+839,6111,Kabupaten Kayong Utara,Kalimantan Barat,2022,61.1
+840,6112,Kabupaten Kubu Raya,Kalimantan Barat,2022,53.0
+841,6171,Kota Pontianak,Kalimantan Barat,2022,61.1
+842,6172,Kota Singkawang,Kalimantan Barat,2022,62.7
+843,6201,Kabupaten Kotawaringin Barat,Kalimantan Tengah,2022,69.7
+844,6202,Kabupaten Kotawaringin Timur,Kalimantan Tengah,2022,62.8
+845,6203,Kabupaten Kapuas,Kalimantan Tengah,2022,67.2
+846,6204,Kabupaten Barito Selatan,Kalimantan Tengah,2022,66.7
+847,6205,Kabupaten Barito Utara,Kalimantan Tengah,2022,54.6
+848,6208,Kabupaten Sukamara,Kalimantan Tengah,2022,75.1
+849,6209,Kabupaten Lamandau,Kalimantan Tengah,2022,71.3
+850,6207,Kabupaten Seruyan,Kalimantan Tengah,2022,63.7
+851,6206,Kabupaten Katingan,Kalimantan Tengah,2022,67.5
+852,6211,Kabupaten Pulang Pisau,Kalimantan Tengah,2022,62.7
+853,6210,Kabupaten Gunung Mas,Kalimantan Tengah,2022,58.3
+854,6213,Kabupaten Barito Timur,Kalimantan Tengah,2022,67.7
+855,6212,Kabupaten Murung Raya,Kalimantan Tengah,2022,66.5
+856,6271,Kota Palangka Raya,Kalimantan Tengah,2022,54.9
+857,6301,Kabupaten Tanah Laut,Kalimantan Selatan,2022,70.8
+858,6302,Kabupaten Kota Baru,Kalimantan Selatan,2022,69.7
+859,6303,Kabupaten Banjar,Kalimantan Selatan,2022,68.0
+860,6304,Kabupaten Barito Kuala,Kalimantan Selatan,2022,63.3
+861,6305,Kabupaten Tapin,Kalimantan Selatan,2022,67.4
+862,6306,Hulu Sungai Selatan,Kalimantan Selatan,2022,71.4
+863,6307,Hulu Sungai Tengah,Kalimantan Selatan,2022,62.4
+864,6308,Hulu Sungai Utara,Kalimantan Selatan,2022,66.4
+865,6309,Kabupaten Tabalong,Kalimantan Selatan,2022,75.8
+866,6310,Kabupaten Tanah Bumbu,Kalimantan Selatan,2022,66.6
+867,6311,Kabupaten Balangan,Kalimantan Selatan,2022,70.7
+868,6371,Kota Banjarmasin,Kalimantan Selatan,2022,66.7
+869,6372,Kota Banjar Baru,Kalimantan Selatan,2022,69.1
+870,6401,Kabupaten Paser,Kalimantan Timur,2022,64.5
+871,6407,Kabupaten Kutai Barat,Kalimantan Timur,2022,59.0
+872,6402,Kabupaten Kutai Kertanegara,Kalimantan Timur,2022,60.6
+873,6408,Kabupaten Kutai Timur,Kalimantan Timur,2022,62.1
+874,6403,Kabupaten Berau,Kalimantan Timur,2022,68.4
+875,6409,Kabupaten Penajam Paser Utara,Kalimantan Timur,2022,57.6
+876,6411,Kabupaten Mahakam Ulu,Kalimantan Timur,2022,56.2
+877,6471,Kota Balikpapan,Kalimantan Timur,2022,63.0
+878,6472,Kota Samarinda,Kalimantan Timur,2022,65.0
+879,6474,Kota Bontang,Kalimantan Timur,2022,65.7
+880,6502,Kabupaten Malinau,Kalimantan Utara,2022,58.7
+881,6501,Kabupaten Bulungan,Kalimantan Utara,2022,58.3
+882,6504,Kabupaten Tana Tidung,Kalimantan Utara,2022,57.8
+883,6503,Kabupaten Nunukan,Kalimantan Utara,2022,61.7
+884,6571,Kota Tarakan,Kalimantan Utara,2022,59.5
+885,7101,Kabupaten Bolaang Mongondow,Sulawesi Utara,2022,64.6
+886,7102,Kabupaten Minahasa,Sulawesi Utara,2022,71.6
+887,7103,Kabupaten Kepulauan Sangihe,Sulawesi Utara,2022,57.1
+888,7104,Kabupaten Kepulauan Talaud,Sulawesi Utara,2022,59.4
+889,7105,Kabupaten Minahasa Selatan,Sulawesi Utara,2022,69.6
+890,7106,Kabupaten Minahasa Utara,Sulawesi Utara,2022,72.9
+891,7108,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,2022,62.4
+892,7109,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi Utara,2022,49.5
+893,7107,Kabupaten Minahasa Tenggara,Sulawesi Utara,2022,68.1
+894,7111,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,2022,61.5
+895,7110,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,2022,70.1
+896,7171,Kota Manado,Sulawesi Utara,2022,73.4
+897,7172,Kota Bitung,Sulawesi Utara,2022,67.9
+898,7173,Kota Tomohon,Sulawesi Utara,2022,76.3
+899,7174,Kota Kotamobago,Sulawesi Utara,2022,63.8
+900,7207,Kabupaten Banggai Kepulauan,Sulawesi Tengah,2022,53.6
+901,7201,Kabupaten Banggai,Sulawesi Tengah,2022,58.8
+902,7206,Kabupaten Morowali,Sulawesi Tengah,2022,61.1
+903,7202,Kabupaten Poso,Sulawesi Tengah,2022,59.7
+904,7203,Kabupaten Donggala,Sulawesi Tengah,2022,61.5
+905,7204,Kabupaten Toli-Toli,Sulawesi Tengah,2022,53.9
+906,7205,Kabupaten Buol,Sulawesi Tengah,2022,45.1
+907,7208,Kabupaten Parigi Moutong,Sulawesi Tengah,2022,58.5
+908,7209,Kabupaten Tojo Una-Una,Sulawesi Tengah,2022,51.6
+909,7210,Kabupaten Sigi,Sulawesi Tengah,2022,60.2
+910,7211,Kabupaten Banggai Laut,Sulawesi Tengah,2022,66.0
+911,7212,Kabupaten Morowali Utara,Sulawesi Tengah,2022,66.2
+912,7271,Kota Palu,Sulawesi Tengah,2022,58.8
+913,7301,Kabupaten Selayar,Sulawesi Selatan,2022,62.1
+914,7302,Kabupaten Bulukumba,Sulawesi Selatan,2022,70.2
+915,7303,Kabupaten Bantaeng,Sulawesi Selatan,2022,63.0
+916,7304,Kabupaten Jeneponto,Sulawesi Selatan,2022,67.9
+917,7305,Kabupaten Takalar,Sulawesi Selatan,2022,56.5
+918,7306,Kabupaten Gowa,Sulawesi Selatan,2022,59.9
+919,7307,Kabupaten Sinjai,Sulawesi Selatan,2022,62.5
+920,7309,Kabupaten Maros,Sulawesi Selatan,2022,59.3
+921,7310,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,2022,85.8
+922,7311,Kabupaten Barru,Sulawesi Selatan,2022,61.5
+923,7308,Kabupaten Bone,Sulawesi Selatan,2022,56.5
+924,7312,Kabupaten Soppeng,Sulawesi Selatan,2022,60.3
+925,7313,Kabupaten Wajo,Sulawesi Selatan,2022,57.0
+926,7314,Kabupaten Sidenreng Rappang,Sulawesi Selatan,2022,61.8
+927,7315,Kabupaten Pinrang,Sulawesi Selatan,2022,52.1
+928,7316,Kabupaten Enrekang,Sulawesi Selatan,2022,55.9
+929,7317,Kabupaten Luwu,Sulawesi Selatan,2022,60.7
+930,7318,Kabupaten Tana Toraja,Sulawesi Selatan,2022,55.5
+931,7322,Kabupaten Luwu Utara,Sulawesi Selatan,2022,62.3
+932,7324,Kabupaten Luwu Timur,Sulawesi Selatan,2022,68.8
+933,7326,Kabupaten Toraja Utara,Sulawesi Selatan,2022,56.0
+934,7371,Kota Makasar,Sulawesi Selatan,2022,77.5
+935,7372,Kota Pare-Pare,Sulawesi Selatan,2022,59.0
+936,7373,Kota Palopo,Sulawesi Selatan,2022,56.0
+937,7404,Kabupaten Buton,Sulawesi Tenggara,2022,63.4
+938,7403,Kabupaten Muna,Sulawesi Tenggara,2022,58.6
+939,7402,Kabupaten Konawe,Sulawesi Tenggara,2022,59.7
+940,7401,Kabupaten Kolaka,Sulawesi Tenggara,2022,51.5
+941,7405,Kabupaten Konawe Selatan,Sulawesi Tenggara,2022,56.3
+942,7406,Kabupaten Bombana,Sulawesi Tenggara,2022,60.7
+943,7407,Kabupaten Wakatobi,Sulawesi Tenggara,2022,65.4
+944,7408,Kabupaten Kolaka Utara,Sulawesi Tenggara,2022,64.0
+945,7410,Kabupaten Buton Utara,Sulawesi Tenggara,2022,60.0
+946,7409,Kabupaten Konawe Utara,Sulawesi Tenggara,2022,63.1
+947,7411,Kabupaten Kolaka Timur,Sulawesi Tenggara,2022,62.1
+948,7412,Kabupaten Konawe Kepulauan,Sulawesi Tenggara,2022,47.6
+949,7413,Kabupaten Muna Barat,Sulawesi Tenggara,2022,55.9
+950,7414,Kabupaten Buton Tengah,Sulawesi Tenggara,2022,57.2
+951,7415,Kabupaten Buton Selatan,Sulawesi Tenggara,2022,55.8
+952,7471,Kota Kendari,Sulawesi Tenggara,2022,66.7
+953,7472,Kota Bau-Bau,Sulawesi Tenggara,2022,55.1
+954,7502,Kabupaten Boalemo,Gorontalo,2022,60.9
+955,7501,Kabupaten Gorontalo,Gorontalo,2022,57.7
+956,7504,Kabupaten Pohuwato,Gorontalo,2022,54.3
+957,7503,Kabupaten Bone Bolango,Gorontalo,2022,54.8
+958,7505,Kabupaten Gorontalo Utara,Gorontalo,2022,58.3
+959,7571,Kota Gorontalo,Gorontalo,2022,56.2
+960,7605,Kabupaten Majene,Sulawesi Barat,2022,56.9
+961,7604,Kabupaten Polewali Mandar,Sulawesi Barat,2022,67.6
+962,7603,Kabupaten Mamasa,Sulawesi Barat,2022,59.7
+963,7602,Kabupaten Mamuju,Sulawesi Barat,2022,57.9
+964,7601,Kabupaten Mamuju Utara,Sulawesi Barat,2022,60.1
+965,7606,Kabupaten Mamuju Tengah,Sulawesi Barat,2022,58.6
+966,8103,Kabupaten Kepulauan Tanimbar,Maluku,2022,43.8
+967,8102,Kabupaten Maluku Tenggara,Maluku,2022,53.5
+968,8101,Kabupaten Maluku Tengah,Maluku,2022,58.3
+969,8104,Kabupaten Buru,Maluku,2022,48.1
+970,8107,Kabupaten Kepulauan Aru,Maluku,2022,44.0
+971,8106,Kabupaten Seram Bagian Barat,Maluku,2022,49.2
+972,8105,Kabupaten Seram Bagian Timur,Maluku,2022,56.7
+973,8108,Kabupaten Maluku Barat Daya,Maluku,2022,53.9
+974,8109,Kabupaten Buru Selatan,Maluku,2022,45.7
+975,8171,Kota Ambon,Maluku,2022,55.6
+976,8172,Kota Tual,Maluku,2022,50.5
+977,8201,Kabupaten Halmahera Barat,Maluku Utara,2022,54.4
+978,8202,Kabupaten Halmahera Tengah,Maluku Utara,2022,48.5
+979,8205,Kabupaten Kepulauan Sula,Maluku Utara,2022,49.4
+980,8204,Kabupaten Halmahera Selatan,Maluku Utara,2022,59.2
+981,8203,Kabupaten Halmahera Utara,Maluku Utara,2022,53.1
+982,8206,Kabupaten Halmahera Timur,Maluku Utara,2022,52.0
+983,8207,Kabupaten Pulau Morotai,Maluku Utara,2022,56.6
+984,8208,Kabupaten Pulau Taliabu,Maluku Utara,2022,56.8
+985,8271,Kota Ternate,Maluku Utara,2022,57.7
+986,8272,Kota Tidore Kepulauan,Maluku Utara,2022,50.3
+987,9203,Kabupaten Fak-Fak,Papua Barat,2022,67.6
+988,9208,Kabupaten Kaimana,Papua Barat,2022,56.1
+989,9207,Kabupaten Teluk Wondama,Papua Barat,2022,47.0
+990,9206,Kabupaten Teluk Bintuni,Papua Barat,2022,55.3
+991,9202,Kabupaten Manokwari,Papua Barat,2022,58.2
+992,9204,Kabupaten Sorong Selatan,Papua Barat,2022,35.5
+993,9201,Kabupaten Sorong,Papua Barat,2022,57.9
+994,9205,Kabupaten Raja Ampat,Papua Barat,2022,57.5
+995,9209,Kabupaten Tambrauw,Papua Barat,2022,44.3
+996,9210,Kabupaten Maybrat,Papua Barat,2022,49.1
+997,9211,Kabupaten Manokwari Selatan,Papua Barat,2022,57.9
+998,9212,Kabupaten Pegunungan Arfak,Papua Barat,2022,39.3
+999,9271,Kota Sorong,Papua Barat,2022,56.4
+1000,9101,Kabupaten Merauke,Papua,2022,65.7
+1001,9102,Kabupaten Jayawijaya,Papua,2022,42.0
+1002,9103,Kabupaten Jayapura,Papua,2022,51.4
+1003,9104,Kabupaten Nabire,Papua,2022,54.4
+1004,9105,Kabupaten Kepulauan Yapen,Papua,2022,47.0
+1005,9106,Kabupaten Biak Namfor,Papua,2022,43.4
+1006,9108,Kabupaten Paniai,Papua,2022,39.9
+1007,9107,Kabupaten Puncak Jaya,Papua,2022,45.5
+1008,9109,Kabupaten Mimika,Papua,2022,55.5
+1009,9116,Kabupaten Boven Digoel,Papua,2022,41.4
+1010,9117,Kabupaten Mappi,Papua,2022,33.6
+1011,9118,Kabupaten Asmat,Papua,2022,43.5
+1012,9113,Kabupaten Yahukimo,Papua,2022,33.6
+1013,9112,Kabupaten Pegunungan Bintang,Papua,2022,43.5
+1014,9114,Kabupaten Tolikara,Papua,2022,36.0
+1015,9110,Kabupaten Sarmi,Papua,2022,48.1
+1016,9111,Kabupaten Keerom,Papua,2022,41.4
+1017,9115,Kabupaten Waropen,Papua,2022,42.1
+1018,9119,Kabupaten Supiori,Papua,2022,77.1
+1019,9120,Kabupaten Mamberamo Raya,Papua,2022,52.5
+1020,9124,Kabupaten Nduga,Papua,2022,39.4
+1021,9123,Kabupaten Lanny Jaya,Papua,2022,45.8
+1022,9121,Kabupaten Mamberamo Tengah,Papua,2022,29.8
+1023,9122,Kabupaten Yalimo,Papua,2022,41.7
+1024,9125,Kabupaten Puncak,Papua,2022,22.0
+1025,9126,Kabupaten Dogiyai,Papua,2022,28.1
+1026,9127,Kabupaten Intan Jaya,Papua,2022,31.8
+1027,9128,Kabupaten Deiyai,Papua,2022,38.6
+1028,9171,Kota Jayapura,Papua,2022,54.2
+1029,1109,Kabupaten Simeulue,Aceh,2023,57.3
+1030,1110,Kabupaten Aceh Singkil,Aceh,2023,61.8
+1031,1101,Kabupaten Aceh Selatan,Aceh,2023,53.9
+1032,1102,Kabupaten Aceh Tenggara,Aceh,2023,64.5
+1033,1103,Kabupaten Aceh Timur,Aceh,2023,59.8
+1034,1104,Kabupaten Aceh Tengah,Aceh,2023,60.4
+1035,1105,Kabupaten Aceh Barat,Aceh,2023,62.5
+1036,1106,Kabupaten Aceh Besar,Aceh,2023,55.9
+1037,1107,Kabupaten Pidie,Aceh,2023,57.0
+1038,1111,Kabupaten Bireuen,Aceh,2023,61.6
+1039,1108,Kabupaten Aceh Utara,Aceh,2023,56.7
+1040,1112,Kabupaten Aceh Barat Daya,Aceh,2023,60.2
+1041,1113,Kabupaten Gayo Lues,Aceh,2023,69.9
+1042,1116,Kabupaten Aceh Tamiang,Aceh,2023,57.4
+1043,1115,Kabupaten Nagan Raya,Aceh,2023,100.8
+1044,1114,Kabupaten Aceh Jaya,Aceh,2023,66.1
+1045,1117,Kabupaten Bener Meriah,Aceh,2023,69.3
+1046,1118,Kabupaten Pidie Jaya,Aceh,2023,61.1
+1047,1171,Kota Banda Aceh,Aceh,2023,62.7
+1048,1172,Kota Sabang,Aceh,2023,64.8
+1049,1174,Kota Langsa,Aceh,2023,62.0
+1050,1173,Kota Lhokseumawe,Aceh,2023,58.7
+1051,1175,Kota Subulussalam,Aceh,2023,59.9
+1052,1204,Kabupaten Nias,Sumatera Utara,2023,57.4
+1053,1213,Kabupaten Mandailing Natal,Sumatera Utara,2023,64.6
+1054,1203,Kabupaten Tapanuli Selatan,Sumatera Utara,2023,62.1
+1055,1201,Kabupaten Tapanuli Tengah,Sumatera Utara,2023,56.9
+1056,1202,Kabupaten Tapanuli Utara,Sumatera Utara,2023,69.9
+1057,1212,Kabupaten Toba Samosir,Sumatera Utara,2023,73.0
+1058,1210,Kabupaten Labuhan Batu,Sumatera Utara,2023,59.7
+1059,1209,Kabupaten Asahan,Sumatera Utara,2023,60.9
+1060,1208,Kabupaten Simalungun,Sumatera Utara,2023,68.9
+1061,1211,Kabupaten Dairi,Sumatera Utara,2023,62.7
+1062,1206,Kabupaten Karo,Sumatera Utara,2023,70.6
+1063,1207,Kabupaten Deli Serdang,Sumatera Utara,2023,60.6
+1064,1205,Kabupaten Langkat,Sumatera Utara,2023,58.6
+1065,1214,Kabupaten Nias Selatan,Sumatera Utara,2023,55.9
+1066,1216,Kabupaten Humbang Hasundutan,Sumatera Utara,2023,69.1
+1067,1215,Kabupaten Pakpak Bharat,Sumatera Utara,2023,67.1
+1068,1217,Kabupaten Samosir,Sumatera Utara,2023,71.0
+1069,1218,Kabupaten Serdang Bedagai,Sumatera Utara,2023,62.4
+1070,1219,Kabupaten Batu Bara,Sumatera Utara,2023,56.0
+1071,1220,Kabupaten Padang Lawas Utara,Sumatera Utara,2023,64.8
+1072,1221,Kabupaten Padang Lawas,Sumatera Utara,2023,60.2
+1073,1222,Kabupaten Labuhan Batu Selatan,Sumatera Utara,2023,60.7
+1074,1223,Kabupaten Labuhan Batu Utara,Sumatera Utara,2023,60.2
+1075,1224,Kabupaten Nias Utara,Sumatera Utara,2023,59.1
+1076,1225,Kabupaten Nias Barat,Sumatera Utara,2023,55.4
+1077,1273,Kota Sibolga,Sumatera Utara,2023,61.4
+1078,1274,Kota Tanjung Balai,Sumatera Utara,2023,67.5
+1079,1272,Kota Pematang Siantar,Sumatera Utara,2023,69.8
+1080,1276,Kota Tebing Tinggi,Sumatera Utara,2023,72.7
+1081,1271,Kota Medan,Sumatera Utara,2023,66.3
+1082,1275,Kota Binjai,Sumatera Utara,2023,59.2
+1083,1277,Kota Padang Sidimpuan,Sumatera Utara,2023,65.1
+1084,1278,Kota Gunungsitoli,Sumatera Utara,2023,51.4
+1085,1309,Kabupaten Kepulauan Mentawai,Sumatera Barat,2023,53.5
+1086,1301,Kabupaten Pesisir Selatan,Sumatera Barat,2023,57.5
+1087,1302,Kabupaten Solok,Sumatera Barat,2023,63.0
+1088,1303,Kabupaten Sijunjung,Sumatera Barat,2023,57.7
+1089,1304,Kabupaten Tanah Datar,Sumatera Barat,2023,57.1
+1090,1305,Kabupaten Padang Pariaman,Sumatera Barat,2023,54.4
+1091,1306,Kabupaten Agam,Sumatera Barat,2023,59.7
+1092,1307,Kabupaten Limapuluh Koto,Sumatera Barat,2023,61.5
+1093,1308,Kabupaten Pasaman,Sumatera Barat,2023,61.4
+1094,1311,Kabupaten Solok Selatan,Sumatera Barat,2023,62.9
+1095,1310,Kabupaten Dharmas Raya,Sumatera Barat,2023,55.2
+1096,1312,Kabupaten Pasaman Barat,Sumatera Barat,2023,56.6
+1097,1371,Kota Padang,Sumatera Barat,2023,58.9
+1098,1372,Kota Solok,Sumatera Barat,2023,62.0
+1099,1373,Kota Sawah Lunto,Sumatera Barat,2023,58.6
+1100,1374,Kota Padang Panjang,Sumatera Barat,2023,57.2
+1101,1375,Kota Bukittinggi,Sumatera Barat,2023,58.3
+1102,1376,Kota Payakumbuh,Sumatera Barat,2023,64.0
+1103,1377,Kota Pariaman,Sumatera Barat,2023,56.0
+1104,1409,Kabupaten Kuantan Sengingi,Riau,2023,57.6
+1105,1402,Kabupaten Indragiri Hulu,Riau,2023,59.1
+1106,1404,Kabupaten Indragiri Hilir,Riau,2023,56.3
+1107,1405,Kabupaten Pelalawan,Riau,2023,62.5
+1108,1408,Kabupaten Siak,Riau,2023,64.5
+1109,1401,Kabupaten Kampar,Riau,2023,58.6
+1110,1406,Kabupaten Rokan Hulu,Riau,2023,61.3
+1111,1403,Kabupaten Bengkalis,Riau,2023,62.8
+1112,1407,Kabupaten Rokan Hilir,Riau,2023,56.2
+1113,1410,Kabupaten Kepulauan Meranti,Riau,2023,60.1
+1114,1471,Kota Pekanbaru,Riau,2023,60.5
+1115,1472,Kota Dumai,Riau,2023,62.3
+1116,1501,Kabupaten Kerinci,Jambi,2023,65.4
+1117,1502,Kabupaten Merangin,Jambi,2023,52.1
+1118,1503,Kabupaten Sarolangun,Jambi,2023,56.2
+1119,1504,Kabupaten Batang Hari,Jambi,2023,62.5
+1120,1505,Kabupaten Muaro Jambi,Jambi,2023,62.2
+1121,1507,Kabupaten Tanjung Jabung Timur,Jambi,2023,69.3
+1122,1506,Kabupaten Tanjung Jabung Barat,Jambi,2023,56.5
+1123,1509,Kabupaten Tebo,Jambi,2023,53.8
+1124,1508,Kabupaten Bungo,Jambi,2023,62.1
+1125,1571,Kota Jambi,Jambi,2023,60.6
+1126,1572,Kota Sungai Penuh,Jambi,2023,58.2
+1127,1601,Kabupaten Ogan Komering Ulu,Sumatera Selatan,2023,57.3
+1128,1602,Kabupaten Ogan Komering Ilir,Sumatera Selatan,2023,64.9
+1129,1603,Kabupaten Muara Enim,Sumatera Selatan,2023,59.0
+1130,1604,Kabupaten Lahat,Sumatera Selatan,2023,72.8
+1131,1605,Kabupaten Musi Rawas,Sumatera Selatan,2023,65.6
+1132,1606,Kabupaten Musi Banyuasin,Sumatera Selatan,2023,62.9
+1133,1607,Kabupaten Banyuasin,Sumatera Selatan,2023,72.1
+1134,1609,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,2023,59.8
+1135,1608,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,2023,60.7
+1136,1610,Kabupaten Ogan Ilir,Sumatera Selatan,2023,59.7
+1137,1611,Kabupaten Empat Lawang,Sumatera Selatan,2023,66.3
+1138,1612,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,2023,59.5
+1139,1613,Kabupaten Musi Rawas Utara,Sumatera Selatan,2023,64.4
+1140,1671,Kota Palembang,Sumatera Selatan,2023,69.5
+1141,1674,Kota Prabumulih,Sumatera Selatan,2023,59.0
+1142,1672,Kota Pagar Alam,Sumatera Selatan,2023,62.5
+1143,1673,Kota Lubuklinggau,Sumatera Selatan,2023,70.4
+1144,1701,Kabupaten Bengkulu Selatan,Bengkulu,2023,86.1
+1145,1702,Kabupaten Rejang Lebong,Bengkulu,2023,61.8
+1146,1703,Kabupaten Bengkulu Utara,Bengkulu,2023,58.7
+1147,1704,Kabupaten Kaur,Bengkulu,2023,61.0
+1148,1705,Kabupaten Seluma,Bengkulu,2023,58.4
+1149,1706,Kabupaten Mukomuko,Bengkulu,2023,58.5
+1150,1707,Kabupaten Lebong,Bengkulu,2023,63.7
+1151,1708,Kabupaten Kepahiang,Bengkulu,2023,59.8
+1152,1709,Kabupaten Bengkulu Tengah,Bengkulu,2023,62.5
+1153,1771,Kota Bengkulu,Bengkulu,2023,59.0
+1154,1804,Kabupaten Lampung Barat,Lampung,2023,63.8
+1155,1806,Kabupaten Tanggamus,Lampung,2023,63.6
+1156,1801,Kabupaten Lampung Selatan,Lampung,2023,60.3
+1157,1807,Kabupaten Lampung Timur,Lampung,2023,58.5
+1158,1802,Kabupaten Lampung Tengah,Lampung,2023,56.7
+1159,1803,Kabupaten Lampung Utara,Lampung,2023,55.0
+1160,1808,Kabupaten Way Kanan,Lampung,2023,62.0
+1161,1805,Kabupaten Tulang Bawang,Lampung,2023,56.0
+1162,1809,Kabupaten Pesawaran,Lampung,2023,63.6
+1163,1810,Kabupaten Pringsewu,Lampung,2023,58.9
+1164,1811,Kabupaten Mesuji,Lampung,2023,58.8
+1165,1812,Kabupaten Tulang Bawang Barat,Lampung,2023,52.2
+1166,1813,Kabupaten Pesisir Barat,Lampung,2023,56.7
+1167,1871,Kota Bandar Lampung,Lampung,2023,61.3
+1168,1872,Kota Metro,Lampung,2023,55.0
+1169,1901,Kabupaten Bangka,Kep. Bangka Belitung,2023,68.8
+1170,1902,Kabupaten Belitung,Kep. Bangka Belitung,2023,65.6
+1171,1905,Kabupaten Bangka Barat,Kep. Bangka Belitung,2023,62.3
+1172,1904,Kabupaten Bangka Tengah,Kep. Bangka Belitung,2023,65.5
+1173,1903,Kabupaten Bangka Selatan,Kep. Bangka Belitung,2023,65.1
+1174,1906,Kabupaten Belitung Timur,Kep. Bangka Belitung,2023,67.6
+1175,1971,Kota Pangkal Pinang,Kep. Bangka Belitung,2023,68.8
+1176,2102,Kabupaten Karimun,Kep. Riau,2023,62.9
+1177,2101,Kabupaten Bintan,Kep. Riau,2023,63.5
+1178,2103,Kabupaten Natuna,Kep. Riau,2023,66.8
+1179,2104,Kabupaten Lingga,Kep. Riau,2023,58.2
+1180,2105,Kabupaten Kepulauan Anambas,Kep. Riau,2023,58.0
+1181,2171,Kota Batam,Kep. Riau,2023,67.5
+1182,2172,Kota Tanjung Pinang,Kep. Riau,2023,70.0
+1183,3101,Kabupaten Kepulauan Seribu,DKI Jakarta,2023,61.7
+1184,3174,Kota Jakarta Selatan,DKI Jakarta,2023,70.2
+1185,3175,Kota Jakarta Timur,DKI Jakarta,2023,70.4
+1186,3171,Kota Jakarta Pusat,DKI Jakarta,2023,69.1
+1187,3173,Kota Jakarta Barat,DKI Jakarta,2023,66.6
+1188,3172,Kota Jakarta Utara,DKI Jakarta,2023,78.3
+1189,3201,Kabupaten Bogor,Jawa Barat,2023,93.4
+1190,3202,Kabupaten Sukabumi,Jawa Barat,2023,70.0
+1191,3203,Kabupaten Cianjur,Jawa Barat,2023,64.1
+1192,3204,Kabupaten Bandung,Jawa Barat,2023,55.7
+1193,3205,Kabupaten Garut,Jawa Barat,2023,59.8
+1194,3206,Kabupaten Tasikmalaya,Jawa Barat,2023,60.6
+1195,3207,Kabupaten Ciamis,Jawa Barat,2023,67.0
+1196,3208,Kabupaten Kuningan,Jawa Barat,2023,59.4
+1197,3209,Kabupaten Cirebon,Jawa Barat,2023,62.5
+1198,3210,Kabupaten Majalengka,Jawa Barat,2023,62.9
+1199,3211,Kabupaten Sumedang,Jawa Barat,2023,65.1
+1200,3212,Kabupaten Indramayu,Jawa Barat,2023,78.0
+1201,3213,Kabupaten Subang,Jawa Barat,2023,66.9
+1202,3214,Kabupaten Purwakarta,Jawa Barat,2023,66.5
+1203,3215,Kabupaten Karawang,Jawa Barat,2023,67.9
+1204,3216,Kabupaten Bekasi,Jawa Barat,2023,61.9
+1205,3217,Kabupaten Bandung Barat,Jawa Barat,2023,59.8
+1206,3218,Kabupaten Pangandaran,Jawa Barat,2023,68.5
+1207,3271,Kota Bogor,Jawa Barat,2023,63.4
+1208,3272,Kota Sukabumi,Jawa Barat,2023,63.2
+1209,3273,Kota Bandung,Jawa Barat,2023,62.7
+1210,3274,Kota Cirebon,Jawa Barat,2023,62.3
+1211,3275,Kota Bekasi,Jawa Barat,2023,97.9
+1212,3276,Kota Depok,Jawa Barat,2023,63.5
+1213,3277,Kota Cimahi,Jawa Barat,2023,60.6
+1214,3278,Kota Tasikmalaya,Jawa Barat,2023,73.2
+1215,3279,Kota Banjar,Jawa Barat,2023,72.9
+1216,3301,Kabupaten Cilacap,Jawa Tengah,2023,57.4
+1217,3302,Kabupaten Banyumas,Jawa Tengah,2023,58.4
+1218,3303,Kabupaten  Purbalingga,Jawa Tengah,2023,54.0
+1219,3304,Kabupaten Banjarnegara,Jawa Tengah,2023,61.0
+1220,3305,Kabupaten Kebumen,Jawa Tengah,2023,57.9
+1221,3306,Kabupaten Purworejo,Jawa Tengah,2023,55.7
+1222,3307,Kabupaten Wonosobo,Jawa Tengah,2023,65.7
+1223,3308,Kabupaten Magelang,Jawa Tengah,2023,55.0
+1224,3309,Kabupaten Boyolali,Jawa Tengah,2023,53.6
+1225,3310,Kabupaten Klaten,Jawa Tengah,2023,52.9
+1226,3311,Kabupaten Sukoharjo,Jawa Tengah,2023,54.2
+1227,3312,Kabupaten Wonogiri,Jawa Tengah,2023,58.9
+1228,3313,Kabupaten Karanganyar,Jawa Tengah,2023,52.5
+1229,3314,Kabupaten Sragen,Jawa Tengah,2023,60.7
+1230,3315,Kabupaten Grobogan,Jawa Tengah,2023,60.0
+1231,3316,Kabupaten Blora,Jawa Tengah,2023,61.0
+1232,3317,Kabupaten Rembang,Jawa Tengah,2023,67.2
+1233,3318,Kabupaten Pati,Jawa Tengah,2023,66.5
+1234,3319,Kabupaten Kudus,Jawa Tengah,2023,60.4
+1235,3320,Kabupaten Jepara,Jawa Tengah,2023,59.2
+1236,3321,Kabupaten Demak,Jawa Tengah,2023,60.8
+1237,3322,Kabupaten Semarang,Jawa Tengah,2023,56.7
+1238,3323,Kabupaten Temanggung,Jawa Tengah,2023,53.8
+1239,3324,Kabupaten Kendal,Jawa Tengah,2023,60.9
+1240,3325,Kabupaten Batang ,Jawa Tengah,2023,66.3
+1241,3326,Kabupaten Pekalongan,Jawa Tengah,2023,67.1
+1242,3327,Kabupaten Pemalang,Jawa Tengah,2023,68.6
+1243,3328,Kabupaten Tegal,Jawa Tengah,2023,59.5
+1244,3329,Kabupaten Brebes,Jawa Tengah,2023,66.6
+1245,3371,Kota Magelang,Jawa Tengah,2023,52.1
+1246,3372,Kota Surakarta,Jawa Tengah,2023,57.9
+1247,3373,Kota Salatiga,Jawa Tengah,2023,60.7
+1248,3374,Kota Semarang,Jawa Tengah,2023,55.5
+1249,3375,Kota Pekalongan,Jawa Tengah,2023,70.0
+1250,3376,Kota Tegal,Jawa Tengah,2023,67.6
+1251,3401,Kabupaten Kulon Progo,DI Yogyakarta,2023,54.5
+1252,3402,Kabupaten Bantul,DI Yogyakarta,2023,62.6
+1253,3403,Kabupaten Gunung Kidul,DI Yogyakarta,2023,59.7
+1254,3404,Kabupaten Sleman,DI Yogyakarta,2023,69.6
+1255,3471,Kota Yogyakarta,DI Yogyakarta,2023,66.2
+1256,3501,Kabupaten Pacitan,Jawa Timur,2023,58.6
+1257,3502,Kabupaten Ponorogo,Jawa Timur,2023,57.0
+1258,3503,Kabupaten Trenggalek,Jawa Timur,2023,58.0
+1259,3504,Kabupaten Tulungagung,Jawa Timur,2023,58.4
+1260,3505,Kabupaten Blitar,Jawa Timur,2023,53.3
+1261,3506,Kabupaten Kediri,Jawa Timur,2023,60.9
+1262,3507,Kabupaten Malang,Jawa Timur,2023,55.4
+1263,3508,Kabupaten Lumajang,Jawa Timur,2023,69.8
+1264,3509,Kabupaten Jember,Jawa Timur,2023,62.1
+1265,3510,Kabupaten Banyuwangi,Jawa Timur,2023,62.1
+1266,3511,Kabupaten Bondowoso,Jawa Timur,2023,60.4
+1267,3512,Kabupaten Situbondo,Jawa Timur,2023,62.0
+1268,3513,Kabupaten Probolinggo,Jawa Timur,2023,57.4
+1269,3514,Kabupaten Pasuruan,Jawa Timur,2023,63.0
+1270,3515,Kabupaten Sidoarjo,Jawa Timur,2023,56.9
+1271,3516,Kabupaten Mojokerto,Jawa Timur,2023,61.9
+1272,3517,Kabupaten Jombang,Jawa Timur,2023,58.6
+1273,3518,Kabupaten Nganjuk,Jawa Timur,2023,60.6
+1274,3519,Kabupaten Madiun,Jawa Timur,2023,59.1
+1275,3520,Kabupaten Magetan,Jawa Timur,2023,55.3
+1276,3521,Kabupaten Ngawi,Jawa Timur,2023,57.8
+1277,3522,Kabupaten Bojonegoro,Jawa Timur,2023,58.7
+1278,3523,Kabupaten Tuban,Jawa Timur,2023,63.2
+1279,3524,Kabupaten Lamongan,Jawa Timur,2023,68.3
+1280,3525,Kabupaten Gresik,Jawa Timur,2023,62.0
+1281,3526,Kabupaten Bangkalan,Jawa Timur,2023,57.3
+1282,3527,Kabupaten Sampang,Jawa Timur,2023,60.0
+1283,3528,Kabupaten Pamekasan,Jawa Timur,2023,53.7
+1284,3529,Kabupaten Sumenep,Jawa Timur,2023,89.9
+1285,3571,Kota Kediri,Jawa Timur,2023,58.8
+1286,3572,Kota Blitar,Jawa Timur,2023,54.5
+1287,3573,Kota Malang,Jawa Timur,2023,54.5
+1288,3574,Kota Probolinggo,Jawa Timur,2023,55.8
+1289,3575,Kota Pasuruan,Jawa Timur,2023,64.6
+1290,3576,Kota Mojokerto,Jawa Timur,2023,58.2
+1291,3577,Kota Madiun,Jawa Timur,2023,63.0
+1292,3578,Kota Surabaya,Jawa Timur,2023,62.8
+1293,3579,Kota Batu,Jawa Timur,2023,56.5
+1294,3601,Kabupaten Pandeglang,Banten,2023,62.0
+1295,3602,Kabupaten Lebak,Banten,2023,69.5
+1296,3603,Kabupaten Tangerang,Banten,2023,65.0
+1297,3604,Kabupaten Serang,Banten,2023,65.0
+1298,3671,Kota Tangerang,Banten,2023,77.5
+1299,3672,Kota Cilegon,Banten,2023,60.9
+1300,3673,Kota Serang,Banten,2023,64.2
+1301,3674,Kota Tangerang Selatan,Banten,2023,63.2
+1302,5101,Kabupaten Jembrana,Bali,2023,70.4
+1303,5102,Kabupaten Tabanan,Bali,2023,65.4
+1304,5103,Kabupaten Badung,Bali,2023,69.0
+1305,5104,Kabupaten Gianyar,Bali,2023,64.9
+1306,5105,Kabupaten Klungkung,Bali,2023,69.0
+1307,5106,Kabupaten Bangli,Bali,2023,66.0
+1308,5107,Kabupaten Karangasem,Bali,2023,57.5
+1309,5108,Kabupaten Buleleng,Bali,2023,63.5
+1310,5171,Kota Denpasar,Bali,2023,67.5
+1311,5201,Kabupaten Lombok Barat,Nusa Tenggara Barat,2023,74.2
+1312,5202,Kabupaten Lombok Tengah,Nusa Tenggara Barat,2023,75.7
+1313,5203,Kabupaten Lombok Timur,Nusa Tenggara Barat,2023,87.9
+1314,5204,Kabupaten Sumbawa,Nusa Tenggara Barat,2023,67.3
+1315,5205,Kabupaten Dompu,Nusa Tenggara Barat,2023,68.8
+1316,5206,Kabupaten Bima,Nusa Tenggara Barat,2023,94.5
+1317,5207,Kabupaten Sumbawa Barat,Nusa Tenggara Barat,2023,78.2
+1318,5208,Kabupaten Lombok Utara,Nusa Tenggara Barat,2023,77.6
+1319,5271,Kota Mataram,Nusa Tenggara Barat,2023,79.9
+1320,5272,Kota Bima,Nusa Tenggara Barat,2023,58.9
+1321,5312,Kabupaten Sumba Barat,Nusa Tenggara Timur,2023,53.8
+1322,5311,Kabupaten Sumba Timur,Nusa Tenggara Timur,2023,55.1
+1323,5301,Kabupaten Kupang,Nusa Tenggara Timur,2023,52.0
+1324,5302,Kabupaten Timor Tengah Selatan,Nusa Tenggara Timur,2023,52.1
+1325,5303,Kabupaten Timor Tengah Utara,Nusa Tenggara Timur,2023,54.2
+1326,5304,Kabupaten Belu,Nusa Tenggara Timur,2023,53.4
+1327,5305,Kabupaten Alor,Nusa Tenggara Timur,2023,54.9
+1328,5313,Kabupaten Lembata,Nusa Tenggara Timur,2023,54.3
+1329,5306,Kabupaten Flores Timur,Nusa Tenggara Timur,2023,59.7
+1330,5307,Kabupaten Sikka,Nusa Tenggara Timur,2023,48.3
+1331,5308,Kabupaten Ende,Nusa Tenggara Timur,2023,58.5
+1332,5309,Kabupaten Ngada,Nusa Tenggara Timur,2023,59.0
+1333,5310,Kabupaten Manggarai,Nusa Tenggara Timur,2023,61.8
+1334,5314,Kabupaten Rote Ndao,Nusa Tenggara Timur,2023,43.2
+1335,5315,Kabupaten Manggarai Barat,Nusa Tenggara Timur,2023,57.2
+1336,5317,Kabupaten Sumba Tengah,Nusa Tenggara Timur,2023,55.0
+1337,5318,Kabupaten Sumba Barat Daya,Nusa Tenggara Timur,2023,52.4
+1338,5316,Kabupaten Nagekeo,Nusa Tenggara Timur,2023,47.3
+1339,5319,Kabupaten Manggarai Timur,Nusa Tenggara Timur,2023,60.0
+1340,5320,Kabupaten Sabu Raijua,Nusa Tenggara Timur,2023,62.0
+1341,5321,Kabupaten Malaka,Nusa Tenggara Timur,2023,54.3
+1342,5371,Kota Kupang,Nusa Tenggara Timur,2023,53.6
+1343,6101,Kabupaten Sambas,Kalimantan Barat,2023,63.3
+1344,6107,Kabupaten Bengkayang,Kalimantan Barat,2023,60.9
+1345,6108,Kabupaten Landak,Kalimantan Barat,2023,64.4
+1346,6102,Kabupaten Mempawah,Kalimantan Barat,2023,60.7
+1347,6103,Kabupaten Sanggau,Kalimantan Barat,2023,51.2
+1348,6104,Kabupaten Ketapang,Kalimantan Barat,2023,58.1
+1349,6105,Kabupaten Sintang,Kalimantan Barat,2023,56.8
+1350,6106,Kabupaten Kapuas Hulu,Kalimantan Barat,2023,63.4
+1351,6109,Kabupaten Sekadau,Kalimantan Barat,2023,56.9
+1352,6110,Kabupaten Melawai,Kalimantan Barat,2023,56.5
+1353,6111,Kabupaten Kayong Utara,Kalimantan Barat,2023,63.1
+1354,6112,Kabupaten Kubu Raya,Kalimantan Barat,2023,50.8
+1355,6171,Kota Pontianak,Kalimantan Barat,2023,61.3
+1356,6172,Kota Singkawang,Kalimantan Barat,2023,58.8
+1357,6201,Kabupaten Kotawaringin Barat,Kalimantan Tengah,2023,66.1
+1358,6202,Kabupaten Kotawaringin Timur,Kalimantan Tengah,2023,65.0
+1359,6203,Kabupaten Kapuas,Kalimantan Tengah,2023,61.7
+1360,6204,Kabupaten Barito Selatan,Kalimantan Tengah,2023,62.4
+1361,6205,Kabupaten Barito Utara,Kalimantan Tengah,2023,55.5
+1362,6208,Kabupaten Sukamara,Kalimantan Tengah,2023,69.2
+1363,6209,Kabupaten Lamandau,Kalimantan Tengah,2023,72.3
+1364,6207,Kabupaten Seruyan,Kalimantan Tengah,2023,60.6
+1365,6206,Kabupaten Katingan,Kalimantan Tengah,2023,64.5
+1366,6211,Kabupaten Pulang Pisau,Kalimantan Tengah,2023,65.8
+1367,6210,Kabupaten Gunung Mas,Kalimantan Tengah,2023,59.5
+1368,6213,Kabupaten Barito Timur,Kalimantan Tengah,2023,64.9
+1369,6212,Kabupaten Murung Raya,Kalimantan Tengah,2023,55.5
+1370,6271,Kota Palangka Raya,Kalimantan Tengah,2023,69.2
+1371,6301,Kabupaten Tanah Laut,Kalimantan Selatan,2023,69.1
+1372,6302,Kabupaten Kota Baru,Kalimantan Selatan,2023,65.7
+1373,6303,Kabupaten Banjar,Kalimantan Selatan,2023,65.5
+1374,6304,Kabupaten Barito Kuala,Kalimantan Selatan,2023,65.4
+1375,6305,Kabupaten Tapin,Kalimantan Selatan,2023,72.7
+1376,6306,Hulu Sungai Selatan,Kalimantan Selatan,2023,71.7
+1377,6307,Hulu Sungai Tengah,Kalimantan Selatan,2023,73.9
+1378,6308,Hulu Sungai Utara,Kalimantan Selatan,2023,62.7
+1379,6309,Kabupaten Tabalong,Kalimantan Selatan,2023,64.3
+1380,6310,Kabupaten Tanah Bumbu,Kalimantan Selatan,2023,68.6
+1381,6311,Kabupaten Balangan,Kalimantan Selatan,2023,62.4
+1382,6371,Kota Banjarmasin,Kalimantan Selatan,2023,66.2
+1383,6372,Kota Banjar Baru,Kalimantan Selatan,2023,69.7
+1384,6401,Kabupaten Paser,Kalimantan Timur,2023,64.5
+1385,6407,Kabupaten Kutai Barat,Kalimantan Timur,2023,67.6
+1386,6402,Kabupaten Kutai Kertanegara,Kalimantan Timur,2023,65.0
+1387,6408,Kabupaten Kutai Timur,Kalimantan Timur,2023,66.1
+1388,6403,Kabupaten Berau,Kalimantan Timur,2023,65.1
+1389,6409,Kabupaten Penajam Paser Utara,Kalimantan Timur,2023,59.1
+1390,6411,Kabupaten Mahakam Ulu,Kalimantan Timur,2023,61.1
+1391,6471,Kota Balikpapan,Kalimantan Timur,2023,66.2
+1392,6472,Kota Samarinda,Kalimantan Timur,2023,67.8
+1393,6474,Kota Bontang,Kalimantan Timur,2023,64.2
+1394,6502,Kabupaten Malinau,Kalimantan Utara,2023,57.9
+1395,6501,Kabupaten Bulungan,Kalimantan Utara,2023,66.8
+1396,6504,Kabupaten Tana Tidung,Kalimantan Utara,2023,60.9
+1397,6503,Kabupaten Nunukan,Kalimantan Utara,2023,58.1
+1398,6571,Kota Tarakan,Kalimantan Utara,2023,64.5
+1399,7101,Kabupaten Bolaang Mongondow,Sulawesi Utara,2023,60.0
+1400,7102,Kabupaten Minahasa,Sulawesi Utara,2023,71.0
+1401,7103,Kabupaten Kepulauan Sangihe,Sulawesi Utara,2023,56.0
+1402,7104,Kabupaten Kepulauan Talaud,Sulawesi Utara,2023,62.0
+1403,7105,Kabupaten Minahasa Selatan,Sulawesi Utara,2023,69.0
+1404,7106,Kabupaten Minahasa Utara,Sulawesi Utara,2023,67.0
+1405,7108,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,2023,61.0
+1406,7109,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi Utara,2023,55.0
+1407,7107,Kabupaten Minahasa Tenggara,Sulawesi Utara,2023,65.0
+1408,7111,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,2023,58.8
+1409,7110,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,2023,65.6
+1410,7171,Kota Manado,Sulawesi Utara,2023,63.5
+1411,7172,Kota Bitung,Sulawesi Utara,2023,70.5
+1412,7173,Kota Tomohon,Sulawesi Utara,2023,71.3
+1413,7174,Kota Kotamobago,Sulawesi Utara,2023,63.6
+1414,7207,Kabupaten Banggai Kepulauan,Sulawesi Tengah,2023,58.4
+1415,7201,Kabupaten Banggai,Sulawesi Tengah,2023,60.6
+1416,7206,Kabupaten Morowali,Sulawesi Tengah,2023,68.6
+1417,7202,Kabupaten Poso,Sulawesi Tengah,2023,62.7
+1418,7203,Kabupaten Donggala,Sulawesi Tengah,2023,74.5
+1419,7204,Kabupaten Toli-Toli,Sulawesi Tengah,2023,50.3
+1420,7205,Kabupaten Buol,Sulawesi Tengah,2023,48.6
+1421,7208,Kabupaten Parigi Moutong,Sulawesi Tengah,2023,52.5
+1422,7209,Kabupaten Tojo Una-Una,Sulawesi Tengah,2023,51.5
+1423,7210,Kabupaten Sigi,Sulawesi Tengah,2023,58.1
+1424,7211,Kabupaten Banggai Laut,Sulawesi Tengah,2023,59.0
+1425,7212,Kabupaten Morowali Utara,Sulawesi Tengah,2023,60.7
+1426,7271,Kota Palu,Sulawesi Tengah,2023,61.0
+1427,7301,Kabupaten Selayar,Sulawesi Selatan,2023,63.8
+1428,7302,Kabupaten Bulukumba,Sulawesi Selatan,2023,66.0
+1429,7303,Kabupaten Bantaeng,Sulawesi Selatan,2023,58.1
+1430,7304,Kabupaten Jeneponto,Sulawesi Selatan,2023,67.7
+1431,7305,Kabupaten Takalar,Sulawesi Selatan,2023,71.9
+1432,7306,Kabupaten Gowa,Sulawesi Selatan,2023,64.5
+1433,7307,Kabupaten Sinjai,Sulawesi Selatan,2023,65.8
+1434,7309,Kabupaten Maros,Sulawesi Selatan,2023,66.4
+1435,7310,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,2023,80.0
+1436,7311,Kabupaten Barru,Sulawesi Selatan,2023,61.5
+1437,7308,Kabupaten Bone,Sulawesi Selatan,2023,54.7
+1438,7312,Kabupaten Soppeng,Sulawesi Selatan,2023,64.9
+1439,7313,Kabupaten Wajo,Sulawesi Selatan,2023,62.6
+1440,7314,Kabupaten Sidenreng Rappang,Sulawesi Selatan,2023,61.4
+1441,7315,Kabupaten Pinrang,Sulawesi Selatan,2023,61.7
+1442,7316,Kabupaten Enrekang,Sulawesi Selatan,2023,65.5
+1443,7317,Kabupaten Luwu,Sulawesi Selatan,2023,64.3
+1444,7318,Kabupaten Tana Toraja,Sulawesi Selatan,2023,63.4
+1445,7322,Kabupaten Luwu Utara,Sulawesi Selatan,2023,73.3
+1446,7324,Kabupaten Luwu Timur,Sulawesi Selatan,2023,66.0
+1447,7326,Kabupaten Toraja Utara,Sulawesi Selatan,2023,58.5
+1448,7371,Kota Makasar,Sulawesi Selatan,2023,63.0
+1449,7372,Kota Pare-Pare,Sulawesi Selatan,2023,63.7
+1450,7373,Kota Palopo,Sulawesi Selatan,2023,60.7
+1451,7404,Kabupaten Buton,Sulawesi Tenggara,2023,58.7
+1452,7403,Kabupaten Muna,Sulawesi Tenggara,2023,56.3
+1453,7402,Kabupaten Konawe,Sulawesi Tenggara,2023,63.0
+1454,7401,Kabupaten Kolaka,Sulawesi Tenggara,2023,68.4
+1455,7405,Kabupaten Konawe Selatan,Sulawesi Tenggara,2023,61.9
+1456,7406,Kabupaten Bombana,Sulawesi Tenggara,2023,59.8
+1457,7407,Kabupaten Wakatobi,Sulawesi Tenggara,2023,63.5
+1458,7408,Kabupaten Kolaka Utara,Sulawesi Tenggara,2023,61.3
+1459,7410,Kabupaten Buton Utara,Sulawesi Tenggara,2023,59.6
+1460,7409,Kabupaten Konawe Utara,Sulawesi Tenggara,2023,59.4
+1461,7411,Kabupaten Kolaka Timur,Sulawesi Tenggara,2023,56.4
+1462,7412,Kabupaten Konawe Kepulauan,Sulawesi Tenggara,2023,54.5
+1463,7413,Kabupaten Muna Barat,Sulawesi Tenggara,2023,55.7
+1464,7414,Kabupaten Buton Tengah,Sulawesi Tenggara,2023,55.3
+1465,7415,Kabupaten Buton Selatan,Sulawesi Tenggara,2023,58.8
+1466,7471,Kota Kendari,Sulawesi Tenggara,2023,68.8
+1467,7472,Kota Bau-Bau,Sulawesi Tenggara,2023,51.9
+1468,7502,Kabupaten Boalemo,Gorontalo,2023,64.9
+1469,7501,Kabupaten Gorontalo,Gorontalo,2023,61.3
+1470,7504,Kabupaten Pohuwato,Gorontalo,2023,54.5
+1471,7503,Kabupaten Bone Bolango,Gorontalo,2023,51.9
+1472,7505,Kabupaten Gorontalo Utara,Gorontalo,2023,61.8
+1473,7571,Kota Gorontalo,Gorontalo,2023,54.7
+1474,7605,Kabupaten Majene,Sulawesi Barat,2023,58.3
+1475,7604,Kabupaten Polewali Mandar,Sulawesi Barat,2023,65.0
+1476,7603,Kabupaten Mamasa,Sulawesi Barat,2023,55.6
+1477,7602,Kabupaten Mamuju,Sulawesi Barat,2023,58.0
+1478,7601,Kabupaten Mamuju Utara,Sulawesi Barat,2023,61.1
+1479,7606,Kabupaten Mamuju Tengah,Sulawesi Barat,2023,53.8
+1480,8103,Kabupaten Kepulauan Tanimbar,Maluku,2023,44.4
+1481,8102,Kabupaten Maluku Tenggara,Maluku,2023,50.1
+1482,8101,Kabupaten Maluku Tengah,Maluku,2023,57.1
+1483,8104,Kabupaten Buru,Maluku,2023,52.0
+1484,8107,Kabupaten Kepulauan Aru,Maluku,2023,46.3
+1485,8106,Kabupaten Seram Bagian Barat,Maluku,2023,52.4
+1486,8105,Kabupaten Seram Bagian Timur,Maluku,2023,55.8
+1487,8108,Kabupaten Maluku Barat Daya,Maluku,2023,60.6
+1488,8109,Kabupaten Buru Selatan,Maluku,2023,43.2
+1489,8171,Kota Ambon,Maluku,2023,53.2
+1490,8172,Kota Tual,Maluku,2023,52.8
+1491,8201,Kabupaten Halmahera Barat,Maluku Utara,2023,53.5
+1492,8202,Kabupaten Halmahera Tengah,Maluku Utara,2023,51.9
+1493,8205,Kabupaten Kepulauan Sula,Maluku Utara,2023,44.1
+1494,8204,Kabupaten Halmahera Selatan,Maluku Utara,2023,55.0
+1495,8203,Kabupaten Halmahera Utara,Maluku Utara,2023,49.2
+1496,8206,Kabupaten Halmahera Timur,Maluku Utara,2023,47.8
+1497,8207,Kabupaten Pulau Morotai,Maluku Utara,2023,60.7
+1498,8208,Kabupaten Pulau Taliabu,Maluku Utara,2023,59.5
+1499,8271,Kota Ternate,Maluku Utara,2023,55.3
+1500,8272,Kota Tidore Kepulauan,Maluku Utara,2023,51.8
+1501,9203,Kabupaten Fak-Fak,Papua Barat,2023,53.8
+1502,9208,Kabupaten Kaimana,Papua Barat,2023,54.7
+1503,9207,Kabupaten Teluk Wondama,Papua Barat,2023,49.6
+1504,9206,Kabupaten Teluk Bintuni,Papua Barat,2023,55.9
+1505,9202,Kabupaten Manokwari,Papua Barat,2023,53.4
+1506,9204,Kabupaten Sorong Selatan,Papua Barat,2023,40.5
+1507,9201,Kabupaten Sorong,Papua Barat,2023,59.2
+1508,9205,Kabupaten Raja Ampat,Papua Barat,2023,58.9
+1509,9209,Kabupaten Tambrauw,Papua Barat,2023,42.8
+1510,9210,Kabupaten Maybrat,Papua Barat,2023,45.7
+1511,9211,Kabupaten Manokwari Selatan,Papua Barat,2023,53.1
+1512,9212,Kabupaten Pegunungan Arfak,Papua Barat,2023,41.8
+1513,9271,Kota Sorong,Papua Barat,2023,60.0
+1514,9101,Kabupaten Merauke,Papua,2023,65.5
+1515,9102,Kabupaten Jayawijaya,Papua,2023,41.7
+1516,9103,Kabupaten Jayapura,Papua,2023,65.8
+1517,9104,Kabupaten Nabire,Papua,2023,59.5
+1518,9105,Kabupaten Kepulauan Yapen,Papua,2023,53.4
+1519,9106,Kabupaten Biak Namfor,Papua,2023,48.5
+1520,9108,Kabupaten Paniai,Papua,2023,40.0
+1521,9107,Kabupaten Puncak Jaya,Papua,2023,39.5
+1522,9109,Kabupaten Mimika,Papua,2023,56.6
+1523,9116,Kabupaten Boven Digoel,Papua,2023,44.6
+1524,9117,Kabupaten Mappi,Papua,2023,37.1
+1525,9118,Kabupaten Asmat,Papua,2023,40.7
+1526,9113,Kabupaten Yahukimo,Papua,2023,33.1
+1527,9112,Kabupaten Pegunungan Bintang,Papua,2023,33.6
+1528,9114,Kabupaten Tolikara,Papua,2023,39.4
+1529,9110,Kabupaten Sarmi,Papua,2023,50.7
+1530,9111,Kabupaten Keerom,Papua,2023,41.7
+1531,9115,Kabupaten Waropen,Papua,2023,43.8
+1532,9119,Kabupaten Supiori,Papua,2023,70.7
+1533,9120,Kabupaten Mamberamo Raya,Papua,2023,73.1
+1534,9124,Kabupaten Nduga,Papua,2023,30.1
+1535,9123,Kabupaten Lanny Jaya,Papua,2023,44.1
+1536,9121,Kabupaten Mamberamo Tengah,Papua,2023,30.7
+1537,9122,Kabupaten Yalimo,Papua,2023,50.1
+1538,9125,Kabupaten Puncak,Papua,2023,21.6
+1539,9126,Kabupaten Dogiyai,Papua,2023,44.6
+1540,9127,Kabupaten Intan Jaya,Papua,2023,38.3
+1541,9128,Kabupaten Deiyai,Papua,2023,40.0
+1542,9171,Kota Jayapura,Papua,2023,60.5
+1543,1109,Kabupaten Simeulue,Aceh,2024,53.1
+1544,1110,Kabupaten Aceh Singkil,Aceh,2024,61.5
+1545,1101,Kabupaten Aceh Selatan,Aceh,2024,57.8
+1546,1102,Kabupaten Aceh Tenggara,Aceh,2024,62.3
+1547,1103,Kabupaten Aceh Timur,Aceh,2024,58.7
+1548,1104,Kabupaten Aceh Tengah,Aceh,2024,62.1
+1549,1105,Kabupaten Aceh Barat,Aceh,2024,63.7
+1550,1106,Kabupaten Aceh Besar,Aceh,2024,61.5
+1551,1107,Kabupaten Pidie,Aceh,2024,55.0
+1552,1111,Kabupaten Bireuen,Aceh,2024,57.6
+1553,1108,Kabupaten Aceh Utara,Aceh,2024,50.9
+1554,1112,Kabupaten Aceh Barat Daya,Aceh,2024,62.0
+1555,1113,Kabupaten Gayo Lues,Aceh,2024,78.0
+1556,1116,Kabupaten Aceh Tamiang,Aceh,2024,60.5
+1557,1115,Kabupaten Nagan Raya,Aceh,2024,91.1
+1558,1114,Kabupaten Aceh Jaya,Aceh,2024,68.6
+1559,1117,Kabupaten Bener Meriah,Aceh,2024,77.3
+1560,1118,Kabupaten Pidie Jaya,Aceh,2024,62.3
+1561,1171,Kota Banda Aceh,Aceh,2024,62.4
+1562,1172,Kota Sabang,Aceh,2024,63.8
+1563,1174,Kota Langsa,Aceh,2024,59.6
+1564,1173,Kota Lhokseumawe,Aceh,2024,61.4
+1565,1175,Kota Subulussalam,Aceh,2024,54.5
+1566,1204,Kabupaten Nias,Sumatera Utara,2024,56.5
+1567,1213,Kabupaten Mandailing Natal,Sumatera Utara,2024,60.9
+1568,1203,Kabupaten Tapanuli Selatan,Sumatera Utara,2024,59.3
+1569,1201,Kabupaten Tapanuli Tengah,Sumatera Utara,2024,60.6
+1570,1202,Kabupaten Tapanuli Utara,Sumatera Utara,2024,65.4
+1571,1212,Kabupaten Toba Samosir,Sumatera Utara,2024,71.1
+1572,1210,Kabupaten Labuhan Batu,Sumatera Utara,2024,64.8
+1573,1209,Kabupaten Asahan,Sumatera Utara,2024,62.3
+1574,1208,Kabupaten Simalungun,Sumatera Utara,2024,59.2
+1575,1211,Kabupaten Dairi,Sumatera Utara,2024,62.9
+1576,1206,Kabupaten Karo,Sumatera Utara,2024,71.2
+1577,1207,Kabupaten Deli Serdang,Sumatera Utara,2024,60.7
+1578,1205,Kabupaten Langkat,Sumatera Utara,2024,58.1
+1579,1214,Kabupaten Nias Selatan,Sumatera Utara,2024,58.7
+1580,1216,Kabupaten Humbang Hasundutan,Sumatera Utara,2024,70.2
+1581,1215,Kabupaten Pakpak Bharat,Sumatera Utara,2024,63.5
+1582,1217,Kabupaten Samosir,Sumatera Utara,2024,78.4
+1583,1218,Kabupaten Serdang Bedagai,Sumatera Utara,2024,58.8
+1584,1219,Kabupaten Batu Bara,Sumatera Utara,2024,54.4
+1585,1220,Kabupaten Padang Lawas Utara,Sumatera Utara,2024,62.3
+1586,1221,Kabupaten Padang Lawas,Sumatera Utara,2024,62.0
+1587,1222,Kabupaten Labuhan Batu Selatan,Sumatera Utara,2024,61.7
+1588,1223,Kabupaten Labuhan Batu Utara,Sumatera Utara,2024,62.5
+1589,1224,Kabupaten Nias Utara,Sumatera Utara,2024,55.0
+1590,1225,Kabupaten Nias Barat,Sumatera Utara,2024,53.4
+1591,1273,Kota Sibolga,Sumatera Utara,2024,62.1
+1592,1274,Kota Tanjung Balai,Sumatera Utara,2024,66.5
+1593,1272,Kota Pematang Siantar,Sumatera Utara,2024,62.0
+1594,1276,Kota Tebing Tinggi,Sumatera Utara,2024,72.6
+1595,1271,Kota Medan,Sumatera Utara,2024,65.0
+1596,1275,Kota Binjai,Sumatera Utara,2024,62.8
+1597,1277,Kota Padang Sidimpuan,Sumatera Utara,2024,64.8
+1598,1278,Kota Gunungsitoli,Sumatera Utara,2024,53.3
+1599,1309,Kabupaten Kepulauan Mentawai,Sumatera Barat,2024,53.3
+1600,1301,Kabupaten Pesisir Selatan,Sumatera Barat,2024,57.0
+1601,1302,Kabupaten Solok,Sumatera Barat,2024,58.6
+1602,1303,Kabupaten Sijunjung,Sumatera Barat,2024,55.0
+1603,1304,Kabupaten Tanah Datar,Sumatera Barat,2024,56.6
+1604,1305,Kabupaten Padang Pariaman,Sumatera Barat,2024,52.7
+1605,1306,Kabupaten Agam,Sumatera Barat,2024,54.6
+1606,1307,Kabupaten Limapuluh Koto,Sumatera Barat,2024,63.0
+1607,1308,Kabupaten Pasaman,Sumatera Barat,2024,59.8
+1608,1311,Kabupaten Solok Selatan,Sumatera Barat,2024,60.3
+1609,1310,Kabupaten Dharmas Raya,Sumatera Barat,2024,58.6
+1610,1312,Kabupaten Pasaman Barat,Sumatera Barat,2024,59.8
+1611,1371,Kota Padang,Sumatera Barat,2024,58.0
+1612,1372,Kota Solok,Sumatera Barat,2024,58.1
+1613,1373,Kota Sawah Lunto,Sumatera Barat,2024,60.6
+1614,1374,Kota Padang Panjang,Sumatera Barat,2024,57.5
+1615,1375,Kota Bukittinggi,Sumatera Barat,2024,59.4
+1616,1376,Kota Payakumbuh,Sumatera Barat,2024,59.8
+1617,1377,Kota Pariaman,Sumatera Barat,2024,58.9
+1618,1409,Kabupaten Kuantan Sengingi,Riau,2024,59.5
+1619,1402,Kabupaten Indragiri Hulu,Riau,2024,55.2
+1620,1404,Kabupaten Indragiri Hilir,Riau,2024,55.5
+1621,1405,Kabupaten Pelalawan,Riau,2024,59.6
+1622,1408,Kabupaten Siak,Riau,2024,62.7
+1623,1401,Kabupaten Kampar,Riau,2024,55.5
+1624,1406,Kabupaten Rokan Hulu,Riau,2024,62.0
+1625,1403,Kabupaten Bengkalis,Riau,2024,64.9
+1626,1407,Kabupaten Rokan Hilir,Riau,2024,58.9
+1627,1410,Kabupaten Kepulauan Meranti,Riau,2024,56.7
+1628,1471,Kota Pekanbaru,Riau,2024,59.0
+1629,1472,Kota Dumai,Riau,2024,62.3
+1630,1501,Kabupaten Kerinci,Jambi,2024,60.1
+1631,1502,Kabupaten Merangin,Jambi,2024,55.9
+1632,1503,Kabupaten Sarolangun,Jambi,2024,53.3
+1633,1504,Kabupaten Batang Hari,Jambi,2024,56.5
+1634,1505,Kabupaten Muaro Jambi,Jambi,2024,60.8
+1635,1507,Kabupaten Tanjung Jabung Timur,Jambi,2024,64.1
+1636,1506,Kabupaten Tanjung Jabung Barat,Jambi,2024,58.6
+1637,1509,Kabupaten Tebo,Jambi,2024,55.6
+1638,1508,Kabupaten Bungo,Jambi,2024,62.2
+1639,1571,Kota Jambi,Jambi,2024,60.4
+1640,1572,Kota Sungai Penuh,Jambi,2024,56.0
+1641,1601,Kabupaten Ogan Komering Ulu,Sumatera Selatan,2024,56.7
+1642,1602,Kabupaten Ogan Komering Ilir,Sumatera Selatan,2024,65.6
+1643,1603,Kabupaten Muara Enim,Sumatera Selatan,2024,65.6
+1644,1604,Kabupaten Lahat,Sumatera Selatan,2024,67.6
+1645,1605,Kabupaten Musi Rawas,Sumatera Selatan,2024,67.6
+1646,1606,Kabupaten Musi Banyuasin,Sumatera Selatan,2024,65.6
+1647,1607,Kabupaten Banyuasin,Sumatera Selatan,2024,74.9
+1648,1609,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,2024,57.7
+1649,1608,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,2024,66.6
+1650,1610,Kabupaten Ogan Ilir,Sumatera Selatan,2024,64.8
+1651,1611,Kabupaten Empat Lawang,Sumatera Selatan,2024,64.5
+1652,1612,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,2024,60.8
+1653,1613,Kabupaten Musi Rawas Utara,Sumatera Selatan,2024,64.0
+1654,1671,Kota Palembang,Sumatera Selatan,2024,69.1
+1655,1674,Kota Prabumulih,Sumatera Selatan,2024,58.0
+1656,1672,Kota Pagar Alam,Sumatera Selatan,2024,69.2
+1657,1673,Kota Lubuklinggau,Sumatera Selatan,2024,65.2
+1658,1701,Kabupaten Bengkulu Selatan,Bengkulu,2024,65.4
+1659,1702,Kabupaten Rejang Lebong,Bengkulu,2024,59.1
+1660,1703,Kabupaten Bengkulu Utara,Bengkulu,2024,60.7
+1661,1704,Kabupaten Kaur,Bengkulu,2024,57.6
+1662,1705,Kabupaten Seluma,Bengkulu,2024,60.7
+1663,1706,Kabupaten Mukomuko,Bengkulu,2024,58.5
+1664,1707,Kabupaten Lebong,Bengkulu,2024,61.2
+1665,1708,Kabupaten Kepahiang,Bengkulu,2024,60.2
+1666,1709,Kabupaten Bengkulu Tengah,Bengkulu,2024,64.7
+1667,1771,Kota Bengkulu,Bengkulu,2024,59.9
+1668,1804,Kabupaten Lampung Barat,Lampung,2024,60.5
+1669,1806,Kabupaten Tanggamus,Lampung,2024,58.5
+1670,1801,Kabupaten Lampung Selatan,Lampung,2024,57.3
+1671,1807,Kabupaten Lampung Timur,Lampung,2024,56.7
+1672,1802,Kabupaten Lampung Tengah,Lampung,2024,60.4
+1673,1803,Kabupaten Lampung Utara,Lampung,2024,53.9
+1674,1808,Kabupaten Way Kanan,Lampung,2024,58.8
+1675,1805,Kabupaten Tulang Bawang,Lampung,2024,57.3
+1676,1809,Kabupaten Pesawaran,Lampung,2024,62.0
+1677,1810,Kabupaten Pringsewu,Lampung,2024,57.1
+1678,1811,Kabupaten Mesuji,Lampung,2024,58.5
+1679,1812,Kabupaten Tulang Bawang Barat,Lampung,2024,54.1
+1680,1813,Kabupaten Pesisir Barat,Lampung,2024,63.4
+1681,1871,Kota Bandar Lampung,Lampung,2024,57.2
+1682,1872,Kota Metro,Lampung,2024,57.1
+1683,1901,Kabupaten Bangka,Kep. Bangka Belitung,2024,66.0
+1684,1902,Kabupaten Belitung,Kep. Bangka Belitung,2024,62.0
+1685,1905,Kabupaten Bangka Barat,Kep. Bangka Belitung,2024,66.0
+1686,1904,Kabupaten Bangka Tengah,Kep. Bangka Belitung,2024,65.0
+1687,1903,Kabupaten Bangka Selatan,Kep. Bangka Belitung,2024,65.7
+1688,1906,Kabupaten Belitung Timur,Kep. Bangka Belitung,2024,65.9
+1689,1971,Kota Pangkal Pinang,Kep. Bangka Belitung,2024,68.7
+1690,2102,Kabupaten Karimun,Kep. Riau,2024,61.3
+1691,2101,Kabupaten Bintan,Kep. Riau,2024,62.8
+1692,2103,Kabupaten Natuna,Kep. Riau,2024,65.2
+1693,2104,Kabupaten Lingga,Kep. Riau,2024,64.2
+1694,2105,Kabupaten Kepulauan Anambas,Kep. Riau,2024,58.7
+1695,2171,Kota Batam,Kep. Riau,2024,68.3
+1696,2172,Kota Tanjung Pinang,Kep. Riau,2024,70.2
+1697,3101,Kabupaten Kepulauan Seribu,DKI Jakarta,2024,58.4
+1698,3174,Kota Jakarta Selatan,DKI Jakarta,2024,69.6
+1699,3175,Kota Jakarta Timur,DKI Jakarta,2024,67.6
+1700,3171,Kota Jakarta Pusat,DKI Jakarta,2024,66.8
+1701,3173,Kota Jakarta Barat,DKI Jakarta,2024,65.1
+1702,3172,Kota Jakarta Utara,DKI Jakarta,2024,72.5
+1703,3201,Kabupaten Bogor,Jawa Barat,2024,58.7
+1704,3202,Kabupaten Sukabumi,Jawa Barat,2024,64.6
+1705,3203,Kabupaten Cianjur,Jawa Barat,2024,64.2
+1706,3204,Kabupaten Bandung,Jawa Barat,2024,55.7
+1707,3205,Kabupaten Garut,Jawa Barat,2024,59.5
+1708,3206,Kabupaten Tasikmalaya,Jawa Barat,2024,58.6
+1709,3207,Kabupaten Ciamis,Jawa Barat,2024,65.4
+1710,3208,Kabupaten Kuningan,Jawa Barat,2024,57.6
+1711,3209,Kabupaten Cirebon,Jawa Barat,2024,66.6
+1712,3210,Kabupaten Majalengka,Jawa Barat,2024,62.0
+1713,3211,Kabupaten Sumedang,Jawa Barat,2024,62.6
+1714,3212,Kabupaten Indramayu,Jawa Barat,2024,74.6
+1715,3213,Kabupaten Subang,Jawa Barat,2024,63.0
+1716,3214,Kabupaten Purwakarta,Jawa Barat,2024,61.1
+1717,3215,Kabupaten Karawang,Jawa Barat,2024,66.5
+1718,3216,Kabupaten Bekasi,Jawa Barat,2024,62.1
+1719,3217,Kabupaten Bandung Barat,Jawa Barat,2024,56.5
+1720,3218,Kabupaten Pangandaran,Jawa Barat,2024,68.5
+1721,3271,Kota Bogor,Jawa Barat,2024,56.0
+1722,3272,Kota Sukabumi,Jawa Barat,2024,63.0
+1723,3273,Kota Bandung,Jawa Barat,2024,60.4
+1724,3274,Kota Cirebon,Jawa Barat,2024,60.1
+1725,3275,Kota Bekasi,Jawa Barat,2024,68.7
+1726,3276,Kota Depok,Jawa Barat,2024,63.9
+1727,3277,Kota Cimahi,Jawa Barat,2024,60.3
+1728,3278,Kota Tasikmalaya,Jawa Barat,2024,70.7
+1729,3279,Kota Banjar,Jawa Barat,2024,72.0
+1730,3301,Kabupaten Cilacap,Jawa Tengah,2024,53.9
+1731,3302,Kabupaten Banyumas,Jawa Tengah,2024,59.0
+1732,3303,Kabupaten  Purbalingga,Jawa Tengah,2024,55.3
+1733,3304,Kabupaten Banjarnegara,Jawa Tengah,2024,58.5
+1734,3305,Kabupaten Kebumen,Jawa Tengah,2024,59.2
+1735,3306,Kabupaten Purworejo,Jawa Tengah,2024,55.1
+1736,3307,Kabupaten Wonosobo,Jawa Tengah,2024,61.5
+1737,3308,Kabupaten Magelang,Jawa Tengah,2024,52.1
+1738,3309,Kabupaten Boyolali,Jawa Tengah,2024,52.8
+1739,3310,Kabupaten Klaten,Jawa Tengah,2024,55.1
+1740,3311,Kabupaten Sukoharjo,Jawa Tengah,2024,53.5
+1741,3312,Kabupaten Wonogiri,Jawa Tengah,2024,57.8
+1742,3313,Kabupaten Karanganyar,Jawa Tengah,2024,63.9
+1743,3314,Kabupaten Sragen,Jawa Tengah,2024,60.9
+1744,3315,Kabupaten Grobogan,Jawa Tengah,2024,62.1
+1745,3316,Kabupaten Blora,Jawa Tengah,2024,58.9
+1746,3317,Kabupaten Rembang,Jawa Tengah,2024,66.1
+1747,3318,Kabupaten Pati,Jawa Tengah,2024,64.3
+1748,3319,Kabupaten Kudus,Jawa Tengah,2024,62.2
+1749,3320,Kabupaten Jepara,Jawa Tengah,2024,57.4
+1750,3321,Kabupaten Demak,Jawa Tengah,2024,59.5
+1751,3322,Kabupaten Semarang,Jawa Tengah,2024,55.7
+1752,3323,Kabupaten Temanggung,Jawa Tengah,2024,53.8
+1753,3324,Kabupaten Kendal,Jawa Tengah,2024,63.0
+1754,3325,Kabupaten Batang ,Jawa Tengah,2024,71.9
+1755,3326,Kabupaten Pekalongan,Jawa Tengah,2024,66.6
+1756,3327,Kabupaten Pemalang,Jawa Tengah,2024,66.5
+1757,3328,Kabupaten Tegal,Jawa Tengah,2024,56.2
+1758,3329,Kabupaten Brebes,Jawa Tengah,2024,59.5
+1759,3371,Kota Magelang,Jawa Tengah,2024,50.4
+1760,3372,Kota Surakarta,Jawa Tengah,2024,57.2
+1761,3373,Kota Salatiga,Jawa Tengah,2024,58.4
+1762,3374,Kota Semarang,Jawa Tengah,2024,60.4
+1763,3375,Kota Pekalongan,Jawa Tengah,2024,66.7
+1764,3376,Kota Tegal,Jawa Tengah,2024,64.7
+1765,3401,Kabupaten Kulon Progo,DI Yogyakarta,2024,52.1
+1766,3402,Kabupaten Bantul,DI Yogyakarta,2024,62.6
+1767,3403,Kabupaten Gunung Kidul,DI Yogyakarta,2024,56.0
+1768,3404,Kabupaten Sleman,DI Yogyakarta,2024,68.6
+1769,3471,Kota Yogyakarta,DI Yogyakarta,2024,65.0
+1770,3501,Kabupaten Pacitan,Jawa Timur,2024,60.9
+1771,3502,Kabupaten Ponorogo,Jawa Timur,2024,54.9
+1772,3503,Kabupaten Trenggalek,Jawa Timur,2024,56.7
+1773,3504,Kabupaten Tulungagung,Jawa Timur,2024,56.7
+1774,3505,Kabupaten Blitar,Jawa Timur,2024,55.9
+1775,3506,Kabupaten Kediri,Jawa Timur,2024,55.5
+1776,3507,Kabupaten Malang,Jawa Timur,2024,54.0
+1777,3508,Kabupaten Lumajang,Jawa Timur,2024,67.7
+1778,3509,Kabupaten Jember,Jawa Timur,2024,60.5
+1779,3510,Kabupaten Banyuwangi,Jawa Timur,2024,68.7
+1780,3511,Kabupaten Bondowoso,Jawa Timur,2024,64.2
+1781,3512,Kabupaten Situbondo,Jawa Timur,2024,64.1
+1782,3513,Kabupaten Probolinggo,Jawa Timur,2024,59.4
+1783,3514,Kabupaten Pasuruan,Jawa Timur,2024,59.7
+1784,3515,Kabupaten Sidoarjo,Jawa Timur,2024,59.0
+1785,3516,Kabupaten Mojokerto,Jawa Timur,2024,57.5
+1786,3517,Kabupaten Jombang,Jawa Timur,2024,58.0
+1787,3518,Kabupaten Nganjuk,Jawa Timur,2024,68.3
+1788,3519,Kabupaten Madiun,Jawa Timur,2024,61.0
+1789,3520,Kabupaten Magetan,Jawa Timur,2024,55.7
+1790,3521,Kabupaten Ngawi,Jawa Timur,2024,70.8
+1791,3522,Kabupaten Bojonegoro,Jawa Timur,2024,56.2
+1792,3523,Kabupaten Tuban,Jawa Timur,2024,58.7
+1793,3524,Kabupaten Lamongan,Jawa Timur,2024,60.9
+1794,3525,Kabupaten Gresik,Jawa Timur,2024,64.8
+1795,3526,Kabupaten Bangkalan,Jawa Timur,2024,55.9
+1796,3527,Kabupaten Sampang,Jawa Timur,2024,61.3
+1797,3528,Kabupaten Pamekasan,Jawa Timur,2024,51.7
+1798,3529,Kabupaten Sumenep,Jawa Timur,2024,77.4
+1799,3571,Kota Kediri,Jawa Timur,2024,58.6
+1800,3572,Kota Blitar,Jawa Timur,2024,53.2
+1801,3573,Kota Malang,Jawa Timur,2024,55.6
+1802,3574,Kota Probolinggo,Jawa Timur,2024,57.8
+1803,3575,Kota Pasuruan,Jawa Timur,2024,63.6
+1804,3576,Kota Mojokerto,Jawa Timur,2024,58.1
+1805,3577,Kota Madiun,Jawa Timur,2024,62.9
+1806,3578,Kota Surabaya,Jawa Timur,2024,65.8
+1807,3579,Kota Batu,Jawa Timur,2024,54.0
+1808,3601,Kabupaten Pandeglang,Banten,2024,59.1
+1809,3602,Kabupaten Lebak,Banten,2024,70.0
+1810,3603,Kabupaten Tangerang,Banten,2024,65.6
+1811,3604,Kabupaten Serang,Banten,2024,62.0
+1812,3671,Kota Tangerang,Banten,2024,72.6
+1813,3672,Kota Cilegon,Banten,2024,59.4
+1814,3673,Kota Serang,Banten,2024,65.1
+1815,3674,Kota Tangerang Selatan,Banten,2024,65.6
+1816,5101,Kabupaten Jembrana,Bali,2024,68.8
+1817,5102,Kabupaten Tabanan,Bali,2024,63.1
+1818,5103,Kabupaten Badung,Bali,2024,74.3
+1819,5104,Kabupaten Gianyar,Bali,2024,69.2
+1820,5105,Kabupaten Klungkung,Bali,2024,61.7
+1821,5106,Kabupaten Bangli,Bali,2024,68.1
+1822,5107,Kabupaten Karangasem,Bali,2024,58.5
+1823,5108,Kabupaten Buleleng,Bali,2024,63.3
+1824,5171,Kota Denpasar,Bali,2024,69.3
+1825,5201,Kabupaten Lombok Barat,Nusa Tenggara Barat,2024,68.5
+1826,5202,Kabupaten Lombok Tengah,Nusa Tenggara Barat,2024,73.5
+1827,5203,Kabupaten Lombok Timur,Nusa Tenggara Barat,2024,82.9
+1828,5204,Kabupaten Sumbawa,Nusa Tenggara Barat,2024,64.8
+1829,5205,Kabupaten Dompu,Nusa Tenggara Barat,2024,72.0
+1830,5206,Kabupaten Bima,Nusa Tenggara Barat,2024,65.3
+1831,5207,Kabupaten Sumbawa Barat,Nusa Tenggara Barat,2024,79.6
+1832,5208,Kabupaten Lombok Utara,Nusa Tenggara Barat,2024,79.5
+1833,5271,Kota Mataram,Nusa Tenggara Barat,2024,81.6
+1834,5272,Kota Bima,Nusa Tenggara Barat,2024,69.6
+1835,5312,Kabupaten Sumba Barat,Nusa Tenggara Timur,2024,51.4
+1836,5311,Kabupaten Sumba Timur,Nusa Tenggara Timur,2024,58.9
+1837,5301,Kabupaten Kupang,Nusa Tenggara Timur,2024,50.7
+1838,5302,Kabupaten Timor Tengah Selatan,Nusa Tenggara Timur,2024,50.7
+1839,5303,Kabupaten Timor Tengah Utara,Nusa Tenggara Timur,2024,58.3
+1840,5304,Kabupaten Belu,Nusa Tenggara Timur,2024,55.0
+1841,5305,Kabupaten Alor,Nusa Tenggara Timur,2024,51.1
+1842,5313,Kabupaten Lembata,Nusa Tenggara Timur,2024,48.0
+1843,5306,Kabupaten Flores Timur,Nusa Tenggara Timur,2024,60.3
+1844,5307,Kabupaten Sikka,Nusa Tenggara Timur,2024,55.6
+1845,5308,Kabupaten Ende,Nusa Tenggara Timur,2024,52.7
+1846,5309,Kabupaten Ngada,Nusa Tenggara Timur,2024,63.2
+1847,5310,Kabupaten Manggarai,Nusa Tenggara Timur,2024,64.1
+1848,5314,Kabupaten Rote Ndao,Nusa Tenggara Timur,2024,44.7
+1849,5315,Kabupaten Manggarai Barat,Nusa Tenggara Timur,2024,56.6
+1850,5317,Kabupaten Sumba Tengah,Nusa Tenggara Timur,2024,55.8
+1851,5318,Kabupaten Sumba Barat Daya,Nusa Tenggara Timur,2024,51.7
+1852,5316,Kabupaten Nagekeo,Nusa Tenggara Timur,2024,47.2
+1853,5319,Kabupaten Manggarai Timur,Nusa Tenggara Timur,2024,58.3
+1854,5320,Kabupaten Sabu Raijua,Nusa Tenggara Timur,2024,57.3
+1855,5321,Kabupaten Malaka,Nusa Tenggara Timur,2024,59.1
+1856,5371,Kota Kupang,Nusa Tenggara Timur,2024,56.9
+1857,6101,Kabupaten Sambas,Kalimantan Barat,2024,57.6
+1858,6107,Kabupaten Bengkayang,Kalimantan Barat,2024,58.0
+1859,6108,Kabupaten Landak,Kalimantan Barat,2024,61.1
+1860,6102,Kabupaten Mempawah,Kalimantan Barat,2024,57.0
+1861,6103,Kabupaten Sanggau,Kalimantan Barat,2024,54.3
+1862,6104,Kabupaten Ketapang,Kalimantan Barat,2024,59.2
+1863,6105,Kabupaten Sintang,Kalimantan Barat,2024,57.5
+1864,6106,Kabupaten Kapuas Hulu,Kalimantan Barat,2024,55.7
+1865,6109,Kabupaten Sekadau,Kalimantan Barat,2024,65.1
+1866,6110,Kabupaten Melawi,Kalimantan Barat,2024,52.9
+1867,6111,Kabupaten Kayong Utara,Kalimantan Barat,2024,61.9
+1868,6112,Kabupaten Kubu Raya,Kalimantan Barat,2024,54.6
+1869,6171,Kota Pontianak,Kalimantan Barat,2024,64.9
+1870,6172,Kota Singkawang,Kalimantan Barat,2024,60.8
+1871,6201,Kabupaten Kotawaringin Barat,Kalimantan Tengah,2024,66.9
+1872,6202,Kabupaten Kotawaringin Timur,Kalimantan Tengah,2024,63.4
+1873,6203,Kabupaten Kapuas,Kalimantan Tengah,2024,60.6
+1874,6204,Kabupaten Barito Selatan,Kalimantan Tengah,2024,61.2
+1875,6205,Kabupaten Barito Utara,Kalimantan Tengah,2024,55.8
+1876,6208,Kabupaten Sukamara,Kalimantan Tengah,2024,64.3
+1877,6209,Kabupaten Lamandau,Kalimantan Tengah,2024,67.7
+1878,6207,Kabupaten Seruyan,Kalimantan Tengah,2024,56.0
+1879,6206,Kabupaten Katingan,Kalimantan Tengah,2024,58.6
+1880,6211,Kabupaten Pulang Pisau,Kalimantan Tengah,2024,64.9
+1881,6210,Kabupaten Gunung Mas,Kalimantan Tengah,2024,60.1
+1882,6213,Kabupaten Barito Timur,Kalimantan Tengah,2024,66.8
+1883,6212,Kabupaten Murung Raya,Kalimantan Tengah,2024,54.1
+1884,6271,Kota Palangka Raya,Kalimantan Tengah,2024,62.8
+1885,6301,Kabupaten Tanah Laut,Kalimantan Selatan,2024,64.0
+1886,6302,Kabupaten Kota Baru,Kalimantan Selatan,2024,68.5
+1887,6303,Kabupaten Banjar,Kalimantan Selatan,2024,70.2
+1888,6304,Kabupaten Barito Kuala,Kalimantan Selatan,2024,66.0
+1889,6305,Kabupaten Tapin,Kalimantan Selatan,2024,72.4
+1890,6306,Hulu Sungai Selatan,Kalimantan Selatan,2024,74.3
+1891,6307,Hulu Sungai Tengah,Kalimantan Selatan,2024,74.0
+1892,6308,Hulu Sungai Utara,Kalimantan Selatan,2024,66.2
+1893,6309,Kabupaten Tabalong,Kalimantan Selatan,2024,67.7
+1894,6310,Kabupaten Tanah Bumbu,Kalimantan Selatan,2024,70.2
+1895,6311,Kabupaten Balangan,Kalimantan Selatan,2024,71.4
+1896,6371,Kota Banjarmasin,Kalimantan Selatan,2024,70.2
+1897,6372,Kota Banjar Baru,Kalimantan Selatan,2024,65.8
+1898,6401,Kabupaten Paser,Kalimantan Timur,2024,62.1
+1899,6407,Kabupaten Kutai Barat,Kalimantan Timur,2024,64.2
+1900,6402,Kabupaten Kutai Kertanegara,Kalimantan Timur,2024,65.2
+1901,6408,Kabupaten Kutai Timur,Kalimantan Timur,2024,63.7
+1902,6403,Kabupaten Berau,Kalimantan Timur,2024,60.6
+1903,6409,Kabupaten Penajam Paser Utara,Kalimantan Timur,2024,58.8
+1904,6411,Kabupaten Mahakam Ulu,Kalimantan Timur,2024,60.8
+1905,6471,Kota Balikpapan,Kalimantan Timur,2024,65.0
+1906,6472,Kota Samarinda,Kalimantan Timur,2024,66.7
+1907,6474,Kota Bontang,Kalimantan Timur,2024,61.8
+1908,6502,Kabupaten Malinau,Kalimantan Utara,2024,64.3
+1909,6501,Kabupaten Bulungan,Kalimantan Utara,2024,62.5
+1910,6504,Kabupaten Tana Tidung,Kalimantan Utara,2024,59.0
+1911,6503,Kabupaten Nunukan,Kalimantan Utara,2024,60.2
+1912,6571,Kota Tarakan,Kalimantan Utara,2024,61.9
+1913,7101,Kabupaten Bolaang Mongondow,Sulawesi Utara,2024,64.4
+1914,7102,Kabupaten Minahasa,Sulawesi Utara,2024,71.9
+1915,7103,Kabupaten Kepulauan Sangihe,Sulawesi Utara,2024,54.8
+1916,7104,Kabupaten Kepulauan Talaud,Sulawesi Utara,2024,53.5
+1917,7105,Kabupaten Minahasa Selatan,Sulawesi Utara,2024,65.7
+1918,7106,Kabupaten Minahasa Utara,Sulawesi Utara,2024,67.1
+1919,7108,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,2024,57.6
+1920,7109,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi Utara,2024,53.7
+1921,7107,Kabupaten Minahasa Tenggara,Sulawesi Utara,2024,62.5
+1922,7111,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,2024,57.1
+1923,7110,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,2024,61.4
+1924,7171,Kota Manado,Sulawesi Utara,2024,58.1
+1925,7172,Kota Bitung,Sulawesi Utara,2024,67.9
+1926,7173,Kota Tomohon,Sulawesi Utara,2024,70.0
+1927,7174,Kota Kotamobago,Sulawesi Utara,2024,67.5
+1928,7207,Kabupaten Banggai Kepulauan,Sulawesi Tengah,2024,57.0
+1929,7201,Kabupaten Banggai,Sulawesi Tengah,2024,66.7
+1930,7206,Kabupaten Morowali,Sulawesi Tengah,2024,64.1
+1931,7202,Kabupaten Poso,Sulawesi Tengah,2024,60.3
+1932,7203,Kabupaten Donggala,Sulawesi Tengah,2024,67.8
+1933,7204,Kabupaten Toli-Toli,Sulawesi Tengah,2024,53.3
+1934,7205,Kabupaten Buol,Sulawesi Tengah,2024,56.8
+1935,7208,Kabupaten Parigi Moutong,Sulawesi Tengah,2024,59.4
+1936,7209,Kabupaten Tojo Una-Una,Sulawesi Tengah,2024,53.1
+1937,7210,Kabupaten Sigi,Sulawesi Tengah,2024,61.4
+1938,7211,Kabupaten Banggai Laut,Sulawesi Tengah,2024,57.5
+1939,7212,Kabupaten Morowali Utara,Sulawesi Tengah,2024,64.9
+1940,7271,Kota Palu,Sulawesi Tengah,2024,58.3
+1941,7301,Kabupaten Selayar,Sulawesi Selatan,2024,62.4
+1942,7302,Kabupaten Bulukumba,Sulawesi Selatan,2024,69.9
+1943,7303,Kabupaten Bantaeng,Sulawesi Selatan,2024,69.3
+1944,7304,Kabupaten Jeneponto,Sulawesi Selatan,2024,58.5
+1945,7305,Kabupaten Takalar,Sulawesi Selatan,2024,69.0
+1946,7306,Kabupaten Gowa,Sulawesi Selatan,2024,66.9
+1947,7307,Kabupaten Sinjai,Sulawesi Selatan,2024,61.2
+1948,7309,Kabupaten Maros,Sulawesi Selatan,2024,61.4
+1949,7310,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,2024,71.6
+1950,7311,Kabupaten Barru,Sulawesi Selatan,2024,61.9
+1951,7308,Kabupaten Bone,Sulawesi Selatan,2024,53.8
+1952,7312,Kabupaten Soppeng,Sulawesi Selatan,2024,62.4
+1953,7313,Kabupaten Wajo,Sulawesi Selatan,2024,58.3
+1954,7314,Kabupaten Sidenreng Rappang,Sulawesi Selatan,2024,66.2
+1955,7315,Kabupaten Pinrang,Sulawesi Selatan,2024,62.8
+1956,7316,Kabupaten Enrekang,Sulawesi Selatan,2024,66.4
+1957,7317,Kabupaten Luwu,Sulawesi Selatan,2024,60.4
+1958,7318,Kabupaten Tana Toraja,Sulawesi Selatan,2024,57.2
+1959,7322,Kabupaten Luwu Utara,Sulawesi Selatan,2024,75.1
+1960,7324,Kabupaten Luwu Timur,Sulawesi Selatan,2024,62.4
+1961,7326,Kabupaten Toraja Utara,Sulawesi Selatan,2024,54.7
+1962,7371,Kota Makasar,Sulawesi Selatan,2024,66.4
+1963,7372,Kota Pare-Pare,Sulawesi Selatan,2024,58.3
+1964,7373,Kota Palopo,Sulawesi Selatan,2024,63.6
+1965,7404,Kabupaten Buton,Sulawesi Tenggara,2024,62.8
+1966,7403,Kabupaten Muna,Sulawesi Tenggara,2024,50.0
+1967,7402,Kabupaten Konawe,Sulawesi Tenggara,2024,59.5
+1968,7401,Kabupaten Kolaka,Sulawesi Tenggara,2024,66.8
+1969,7405,Kabupaten Konawe Selatan,Sulawesi Tenggara,2024,61.5
+1970,7406,Kabupaten Bombana,Sulawesi Tenggara,2024,64.2
+1971,7407,Kabupaten Wakatobi,Sulawesi Tenggara,2024,68.4
+1972,7408,Kabupaten Kolaka Utara,Sulawesi Tenggara,2024,60.1
+1973,7410,Kabupaten Buton Utara,Sulawesi Tenggara,2024,59.1
+1974,7409,Kabupaten Konawe Utara,Sulawesi Tenggara,2024,60.9
+1975,7411,Kabupaten Kolaka Timur,Sulawesi Tenggara,2024,62.6
+1976,7412,Kabupaten Konawe Kepulauan,Sulawesi Tenggara,2024,51.0
+1977,7413,Kabupaten Muna Barat,Sulawesi Tenggara,2024,54.7
+1978,7414,Kabupaten Buton Tengah,Sulawesi Tenggara,2024,49.5
+1979,7415,Kabupaten Buton Selatan,Sulawesi Tenggara,2024,63.3
+1980,7471,Kota Kendari,Sulawesi Tenggara,2024,67.4
+1981,7472,Kota Bau-Bau,Sulawesi Tenggara,2024,52.9
+1982,7502,Kabupaten Boalemo,Gorontalo,2024,59.6
+1983,7501,Kabupaten Gorontalo,Gorontalo,2024,58.0
+1984,7504,Kabupaten Pohuwato,Gorontalo,2024,55.8
+1985,7503,Kabupaten Bone Bolango,Gorontalo,2024,58.1
+1986,7505,Kabupaten Gorontalo Utara,Gorontalo,2024,55.1
+1987,7571,Kota Gorontalo,Gorontalo,2024,60.4
+1988,7605,Kabupaten Majene,Sulawesi Barat,2024,59.0
+1989,7604,Kabupaten Polewali Mandar,Sulawesi Barat,2024,63.2
+1990,7603,Kabupaten Mamasa,Sulawesi Barat,2024,52.3
+1991,7602,Kabupaten Mamuju,Sulawesi Barat,2024,60.7
+1992,7601,Kabupaten Mamuju Utara,Sulawesi Barat,2024,60.5
+1993,7606,Kabupaten Mamuju Tengah,Sulawesi Barat,2024,58.1
+1994,8103,Kabupaten Kepulauan Tanimbar,Maluku,2024,43.0
+1995,8102,Kabupaten Maluku Tenggara,Maluku,2024,53.1
+1996,8101,Kabupaten Maluku Tengah,Maluku,2024,53.7
+1997,8104,Kabupaten Buru,Maluku,2024,50.8
+1998,8107,Kabupaten Kepulauan Aru,Maluku,2024,47.1
+1999,8106,Kabupaten Seram Bagian Barat,Maluku,2024,46.4
+2000,8105,Kabupaten Seram Bagian Timur,Maluku,2024,50.5
+2001,8108,Kabupaten Maluku Barat Daya,Maluku,2024,59.9
+2002,8109,Kabupaten Buru Selatan,Maluku,2024,39.9
+2003,8171,Kota Ambon,Maluku,2024,56.5
+2004,8172,Kota Tual,Maluku,2024,56.7
+2005,8201,Kabupaten Halmahera Barat,Maluku Utara,2024,46.1
+2006,8202,Kabupaten Halmahera Tengah,Maluku Utara,2024,51.5
+2007,8205,Kabupaten Kepulauan Sula,Maluku Utara,2024,47.3
+2008,8204,Kabupaten Halmahera Selatan,Maluku Utara,2024,51.1
+2009,8203,Kabupaten Halmahera Utara,Maluku Utara,2024,52.7
+2010,8206,Kabupaten Halmahera Timur,Maluku Utara,2024,52.4
+2011,8207,Kabupaten Pulau Morotai,Maluku Utara,2024,52.2
+2012,8208,Kabupaten Pulau Taliabu,Maluku Utara,2024,47.9
+2013,8271,Kota Ternate,Maluku Utara,2024,60.3
+2014,8272,Kota Tidore Kepulauan,Maluku Utara,2024,46.8
+2015,9202,Kabupaten Manokwari,Papua Barat,2024,54.3
+2016,9203,Kabupaten Fak-Fak,Papua Barat,2024,51.5
+2017,9206,Kabupaten Teluk Bintuni,Papua Barat,2024,50.9
+2018,9207,Kabupaten Teluk Wondama,Papua Barat,2024,46.5
+2019,9208,Kabupaten Kaimana,Papua Barat,2024,58.5
+2020,9211,Kabupaten Manokwari Selatan,Papua Barat,2024,52.9
+2021,9212,Kabupaten Pegunungan Arfak,Papua Barat,2024,33.7
+2022,9601,Kabupaten Sorong,Papua Barat Daya,2024,53.2
+2023,9602,Kabupaten Sorong Selatan,Papua Barat Daya,2024,39.6
+2024,9603,Kabupaten Raja Ampat,Papua Barat Daya,2024,56.9
+2025,9604,Kabupaten Tambrauw,Papua Barat Daya,2024,40.9
+2026,9605,Kabupaten Maybrat,Papua Barat Daya,2024,58.2
+2027,9671,Kota Sorong,Papua Barat Daya,2024,53.2
+2028,9103,Kabupaten Jayapura,Papua,2024,57.7
+2029,9105,Kabupaten Kepulauan Yapen,Papua,2024,61.9
+2030,9106,Kabupaten Biak Numfor,Papua,2024,51.6
+2031,9110,Kabupaten Sarmi,Papua,2024,53.1
+2032,9111,Kabupaten Keerom,Papua,2024,52.6
+2033,9115,Kabupaten Waropen,Papua,2024,39.5
+2034,9119,Kabupaten Supiori,Papua,2024,62.2
+2035,9120,Kabupaten Mamberamo Raya,Papua,2024,68.3
+2036,9171,Kota Jayapura,Papua,2024,53.4
+2037,9301,Kabupaten Merauke,Papua Selatan,2024,65.4
+2038,9302,Kabupaten Boven Digoel,Papua Selatan,2024,44.6
+2039,9303,Kabupaten Mappi,Papua Selatan,2024,37.2
+2040,9304,Kabupaten Asmat,Papua Selatan,2024,39.2
+2041,9401,Kabupaten Nabire,Papua Tengah,2024,55.3
+2042,9402,Kabupaten Puncak Jaya,Papua Tengah,2024,49.5
+2043,9403,Kabupaten Paniai,Papua Tengah,2024,36.1
+2044,9404,Kabupaten Mimika,Papua Tengah,2024,51.2
+2045,9405,Kabupaten Puncak,Papua Tengah,2024,21.3
+2046,9406,Kabupaten Dogiyai,Papua Tengah,2024,46.2
+2047,9407,Kabupaten Intan Jaya,Papua Tengah,2024,35.4
+2048,9408,Kabupaten Deiyai,Papua Tengah,2024,39.5
+2049,9501,Kabupaten Jayawijaya,Papua Pegunungan,2024,39.2
+2050,9502,Kabupaten Pegunungan Bintang,Papua Pegunungan,2024,38.4
+2051,9503,Kabupaten Yahukimo,Papua Pegunungan,2024,38.5
+2052,9504,Kabupaten Tolikara,Papua Pegunungan,2024,36.0
+2053,9505,Kabupaten Mamberamo Tengah,Papua Pegunungan,2024,29.7
+2054,9506,Kabupaten Yalimo,Papua Pegunungan,2024,46.9
+2055,9507,Kabupaten Lanny Jaya,Papua Pegunungan,2024,52.6
+2056,9508,Kabupaten Nduga,Papua Pegunungan,2024,27.9
+2057,1109,Kabupaten Simeulue,Aceh,2025,56.4
+2058,1110,Kabupaten Aceh Singkil,Aceh,2025,57.9
+2059,1101,Kabupaten Aceh Selatan,Aceh,2025,64.6
+2060,1102,Kabupaten Aceh Tenggara,Aceh,2025,63.9
+2061,1103,Kabupaten Aceh Timur,Aceh,2025,58.2
+2062,1104,Kabupaten Aceh Tengah,Aceh,2025,65.3
+2063,1105,Kabupaten Aceh Barat,Aceh,2025,59.8
+2064,1106,Kabupaten Aceh Besar,Aceh,2025,61.2
+2065,1107,Kabupaten Pidie,Aceh,2025,59.4
+2066,1111,Kabupaten Bireuen,Aceh,2025,56.4
+2067,1108,Kabupaten Aceh Utara,Aceh,2025,61.3
+2068,1112,Kabupaten Aceh Barat Daya,Aceh,2025,59.4
+2069,1113,Kabupaten Gayo Lues,Aceh,2025,65.5
+2070,1116,Kabupaten Aceh Tamiang,Aceh,2025,59.5
+2071,1115,Kabupaten Nagan Raya,Aceh,2025,74.1
+2072,1114,Kabupaten Aceh Jaya,Aceh,2025,65.6
+2073,1117,Kabupaten Bener Meriah,Aceh,2025,72.1
+2074,1118,Kabupaten Pidie Jaya,Aceh,2025,64.9
+2075,1171,Kota Banda Aceh,Aceh,2025,63.8
+2076,1172,Kota Sabang,Aceh,2025,73.3
+2077,1174,Kota Langsa,Aceh,2025,59.8
+2078,1173,Kota Lhokseumawe,Aceh,2025,61.2
+2079,1175,Kota Subulussalam,Aceh,2025,59.3
+2080,1204,Kabupaten Nias,Sumatera Utara,2025,55.7
+2081,1213,Kabupaten Mandailing Natal,Sumatera Utara,2025,61.3
+2082,1203,Kabupaten Tapanuli Selatan,Sumatera Utara,2025,60.9
+2083,1201,Kabupaten Tapanuli Tengah,Sumatera Utara,2025,63.0
+2084,1202,Kabupaten Tapanuli Utara,Sumatera Utara,2025,69.3
+2085,1212,Kabupaten Toba Samosir,Sumatera Utara,2025,72.3
+2086,1210,Kabupaten Labuhan Batu,Sumatera Utara,2025,62.1
+2087,1209,Kabupaten Asahan,Sumatera Utara,2025,64.0
+2088,1208,Kabupaten Simalungun,Sumatera Utara,2025,64.7
+2089,1211,Kabupaten Dairi,Sumatera Utara,2025,63.5
+2090,1206,Kabupaten Karo,Sumatera Utara,2025,69.9
+2091,1207,Kabupaten Deli Serdang,Sumatera Utara,2025,62.1
+2092,1205,Kabupaten Langkat,Sumatera Utara,2025,58.1
+2093,1214,Kabupaten Nias Selatan,Sumatera Utara,2025,54.4
+2094,1216,Kabupaten Humbang Hasundutan,Sumatera Utara,2025,68.6
+2095,1215,Kabupaten Pakpak Bharat,Sumatera Utara,2025,61.1
+2096,1217,Kabupaten Samosir,Sumatera Utara,2025,81.7
+2097,1218,Kabupaten Serdang Bedagai,Sumatera Utara,2025,60.3
+2098,1219,Kabupaten Batu Bara,Sumatera Utara,2025,57.7
+2099,1220,Kabupaten Padang Lawas Utara,Sumatera Utara,2025,64.6
+2100,1221,Kabupaten Padang Lawas,Sumatera Utara,2025,61.3
+2101,1222,Kabupaten Labuhan Batu Selatan,Sumatera Utara,2025,65.1
+2102,1223,Kabupaten Labuhan Batu Utara,Sumatera Utara,2025,64.6
+2103,1224,Kabupaten Nias Utara,Sumatera Utara,2025,54.4
+2104,1225,Kabupaten Nias Barat,Sumatera Utara,2025,55.2
+2105,1273,Kota Sibolga,Sumatera Utara,2025,62.8
+2106,1274,Kota Tanjung Balai,Sumatera Utara,2025,76.3
+2107,1272,Kota Pematang Siantar,Sumatera Utara,2025,64.8
+2108,1276,Kota Tebing Tinggi,Sumatera Utara,2025,73.6
+2109,1271,Kota Medan,Sumatera Utara,2025,65.8
+2110,1275,Kota Binjai,Sumatera Utara,2025,60.3
+2111,1277,Kota Padang Sidimpuan,Sumatera Utara,2025,65.3
+2112,1278,Kota Gunungsitoli,Sumatera Utara,2025,57.7
+2113,1309,Kabupaten Kepulauan Mentawai,Sumatera Barat,2025,50.1
+2114,1301,Kabupaten Pesisir Selatan,Sumatera Barat,2025,58.3
+2115,1302,Kabupaten Solok,Sumatera Barat,2025,62.0
+2116,1303,Kabupaten Sijunjung,Sumatera Barat,2025,59.5
+2117,1304,Kabupaten Tanah Datar,Sumatera Barat,2025,60.1
+2118,1305,Kabupaten Padang Pariaman,Sumatera Barat,2025,55.2
+2119,1306,Kabupaten Agam,Sumatera Barat,2025,57.7
+2120,1307,Kabupaten Limapuluh Koto,Sumatera Barat,2025,60.7
+2121,1308,Kabupaten Pasaman,Sumatera Barat,2025,61.8
+2122,1311,Kabupaten Solok Selatan,Sumatera Barat,2025,61.9
+2123,1310,Kabupaten Dharmas Raya,Sumatera Barat,2025,58.9
+2124,1312,Kabupaten Pasaman Barat,Sumatera Barat,2025,63.4
+2125,1371,Kota Padang,Sumatera Barat,2025,62.7
+2126,1372,Kota Solok,Sumatera Barat,2025,62.8
+2127,1373,Kota Sawah Lunto,Sumatera Barat,2025,56.9
+2128,1374,Kota Padang Panjang,Sumatera Barat,2025,53.7
+2129,1375,Kota Bukittinggi,Sumatera Barat,2025,58.3
+2130,1376,Kota Payakumbuh,Sumatera Barat,2025,61.0
+2131,1377,Kota Pariaman,Sumatera Barat,2025,65.1
+2132,1409,Kabupaten Kuantan Sengingi,Riau,2025,58.8
+2133,1402,Kabupaten Indragiri Hulu,Riau,2025,51.9
+2134,1404,Kabupaten Indragiri Hilir,Riau,2025,62.4
+2135,1405,Kabupaten Pelalawan,Riau,2025,63.6
+2136,1408,Kabupaten Siak,Riau,2025,57.5
+2137,1401,Kabupaten Kampar,Riau,2025,57.6
+2138,1406,Kabupaten Rokan Hulu,Riau,2025,60.2
+2139,1403,Kabupaten Bengkalis,Riau,2025,62.8
+2140,1407,Kabupaten Rokan Hilir,Riau,2025,59.3
+2141,1410,Kabupaten Kepulauan Meranti,Riau,2025,63.2
+2142,1471,Kota Pekanbaru,Riau,2025,61.0
+2143,1472,Kota Dumai,Riau,2025,65.0
+2144,1501,Kabupaten Kerinci,Jambi,2025,62.0
+2145,1502,Kabupaten Merangin,Jambi,2025,57.0
+2146,1503,Kabupaten Sarolangun,Jambi,2025,56.3
+2147,1504,Kabupaten Batang Hari,Jambi,2025,57.2
+2148,1505,Kabupaten Muaro Jambi,Jambi,2025,65.1
+2149,1507,Kabupaten Tanjung Jabung Timur,Jambi,2025,59.7
+2150,1506,Kabupaten Tanjung Jabung Barat,Jambi,2025,59.7
+2151,1509,Kabupaten Tebo,Jambi,2025,56.1
+2152,1508,Kabupaten Bungo,Jambi,2025,59.0
+2153,1571,Kota Jambi,Jambi,2025,65.4
+2154,1572,Kota Sungai Penuh,Jambi,2025,59.6
+2155,1601,Kabupaten Ogan Komering Ulu,Sumatera Selatan,2025,59.0
+2156,1602,Kabupaten Ogan Komering Ilir,Sumatera Selatan,2025,64.4
+2157,1603,Kabupaten Muara Enim,Sumatera Selatan,2025,64.3
+2158,1604,Kabupaten Lahat,Sumatera Selatan,2025,71.9
+2159,1605,Kabupaten Musi Rawas,Sumatera Selatan,2025,65.2
+2160,1606,Kabupaten Musi Banyuasin,Sumatera Selatan,2025,70.6
+2161,1607,Kabupaten Banyuasin,Sumatera Selatan,2025,73.7
+2162,1609,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,2025,62.4
+2163,1608,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,2025,66.3
+2164,1610,Kabupaten Ogan Ilir,Sumatera Selatan,2025,71.4
+2165,1611,Kabupaten Empat Lawang,Sumatera Selatan,2025,66.0
+2166,1612,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,2025,58.9
+2167,1613,Kabupaten Musi Rawas Utara,Sumatera Selatan,2025,64.5
+2168,1671,Kota Palembang,Sumatera Selatan,2025,67.8
+2169,1674,Kota Prabumulih,Sumatera Selatan,2025,57.1
+2170,1672,Kota Pagar Alam,Sumatera Selatan,2025,65.8
+2171,1673,Kota Lubuklinggau,Sumatera Selatan,2025,66.0
+2172,1701,Kabupaten Bengkulu Selatan,Bengkulu,2025,63.8
+2173,1702,Kabupaten Rejang Lebong,Bengkulu,2025,59.2
+2174,1703,Kabupaten Bengkulu Utara,Bengkulu,2025,61.2
+2175,1704,Kabupaten Kaur,Bengkulu,2025,61.5
+2176,1705,Kabupaten Seluma,Bengkulu,2025,66.3
+2177,1706,Kabupaten Mukomuko,Bengkulu,2025,60.9
+2178,1707,Kabupaten Lebong,Bengkulu,2025,62.1
+2179,1708,Kabupaten Kepahiang,Bengkulu,2025,62.8
+2180,1709,Kabupaten Bengkulu Tengah,Bengkulu,2025,62.0
+2181,1771,Kota Bengkulu,Bengkulu,2025,61.2
+2182,1804,Kabupaten Lampung Barat,Lampung,2025,58.1
+2183,1806,Kabupaten Tanggamus,Lampung,2025,57.2
+2184,1801,Kabupaten Lampung Selatan,Lampung,2025,61.6
+2185,1807,Kabupaten Lampung Timur,Lampung,2025,56.4
+2186,1802,Kabupaten Lampung Tengah,Lampung,2025,61.5
+2187,1803,Kabupaten Lampung Utara,Lampung,2025,54.0
+2188,1808,Kabupaten Way Kanan,Lampung,2025,61.9
+2189,1805,Kabupaten Tulang Bawang,Lampung,2025,57.7
+2190,1809,Kabupaten Pesawaran,Lampung,2025,61.2
+2191,1810,Kabupaten Pringsewu,Lampung,2025,57.5
+2192,1811,Kabupaten Mesuji,Lampung,2025,54.2
+2193,1812,Kabupaten Tulang Bawang Barat,Lampung,2025,53.3
+2194,1813,Kabupaten Pesisir Barat,Lampung,2025,61.6
+2195,1871,Kota Bandar Lampung,Lampung,2025,61.2
+2196,1872,Kota Metro,Lampung,2025,59.4
+2197,1901,Kabupaten Bangka,Kep. Bangka Belitung,2025,65.4
+2198,1902,Kabupaten Belitung,Kep. Bangka Belitung,2025,64.6
+2199,1905,Kabupaten Bangka Barat,Kep. Bangka Belitung,2025,68.3
+2200,1904,Kabupaten Bangka Tengah,Kep. Bangka Belitung,2025,67.5
+2201,1903,Kabupaten Bangka Selatan,Kep. Bangka Belitung,2025,71.1
+2202,1906,Kabupaten Belitung Timur,Kep. Bangka Belitung,2025,67.7
+2203,1971,Kota Pangkal Pinang,Kep. Bangka Belitung,2025,65.4
+2204,2102,Kabupaten Karimun,Kep. Riau,2025,63.7
+2205,2101,Kabupaten Bintan,Kep. Riau,2025,66.8
+2206,2103,Kabupaten Natuna,Kep. Riau,2025,58.4
+2207,2104,Kabupaten Lingga,Kep. Riau,2025,61.6
+2208,2105,Kabupaten Kepulauan Anambas,Kep. Riau,2025,58.8
+2209,2171,Kota Batam,Kep. Riau,2025,71.3
+2210,2172,Kota Tanjung Pinang,Kep. Riau,2025,76.7
+2211,3101,Kabupaten Kepulauan Seribu,DKI Jakarta,2025,65.0
+2212,3174,Kota Jakarta Selatan,DKI Jakarta,2025,70.4
+2213,3175,Kota Jakarta Timur,DKI Jakarta,2025,66.4
+2214,3171,Kota Jakarta Pusat,DKI Jakarta,2025,67.1
+2215,3173,Kota Jakarta Barat,DKI Jakarta,2025,66.3
+2216,3172,Kota Jakarta Utara,DKI Jakarta,2025,71.9
+2217,3201,Kabupaten Bogor,Jawa Barat,2025,60.7
+2218,3202,Kabupaten Sukabumi,Jawa Barat,2025,65.3
+2219,3203,Kabupaten Cianjur,Jawa Barat,2025,60.9
+2220,3204,Kabupaten Bandung,Jawa Barat,2025,60.9
+2221,3205,Kabupaten Garut,Jawa Barat,2025,57.8
+2222,3206,Kabupaten Tasikmalaya,Jawa Barat,2025,59.6
+2223,3207,Kabupaten Ciamis,Jawa Barat,2025,69.3
+2224,3208,Kabupaten Kuningan,Jawa Barat,2025,59.8
+2225,3209,Kabupaten Cirebon,Jawa Barat,2025,69.6
+2226,3210,Kabupaten Majalengka,Jawa Barat,2025,61.0
+2227,3211,Kabupaten Sumedang,Jawa Barat,2025,65.1
+2228,3212,Kabupaten Indramayu,Jawa Barat,2025,77.4
+2229,3213,Kabupaten Subang,Jawa Barat,2025,59.4
+2230,3214,Kabupaten Purwakarta,Jawa Barat,2025,61.8
+2231,3215,Kabupaten Karawang,Jawa Barat,2025,65.4
+2232,3216,Kabupaten Bekasi,Jawa Barat,2025,66.9
+2233,3217,Kabupaten Bandung Barat,Jawa Barat,2025,57.9
+2234,3218,Kabupaten Pangandaran,Jawa Barat,2025,70.2
+2235,3271,Kota Bogor,Jawa Barat,2025,66.8
+2236,3272,Kota Sukabumi,Jawa Barat,2025,64.1
+2237,3273,Kota Bandung,Jawa Barat,2025,58.5
+2238,3274,Kota Cirebon,Jawa Barat,2025,63.3
+2239,3275,Kota Bekasi,Jawa Barat,2025,66.5
+2240,3276,Kota Depok,Jawa Barat,2025,63.9
+2241,3277,Kota Cimahi,Jawa Barat,2025,61.9
+2242,3278,Kota Tasikmalaya,Jawa Barat,2025,70.3
+2243,3279,Kota Banjar,Jawa Barat,2025,74.0
+2244,3301,Kabupaten Cilacap,Jawa Tengah,2025,52.2
+2245,3302,Kabupaten Banyumas,Jawa Tengah,2025,58.1
+2246,3303,Kabupaten  Purbalingga,Jawa Tengah,2025,60.0
+2247,3304,Kabupaten Banjarnegara,Jawa Tengah,2025,56.6
+2248,3305,Kabupaten Kebumen,Jawa Tengah,2025,57.7
+2249,3306,Kabupaten Purworejo,Jawa Tengah,2025,57.6
+2250,3307,Kabupaten Wonosobo,Jawa Tengah,2025,65.0
+2251,3308,Kabupaten Magelang,Jawa Tengah,2025,52.2
+2252,3309,Kabupaten Boyolali,Jawa Tengah,2025,52.6
+2253,3310,Kabupaten Klaten,Jawa Tengah,2025,59.0
+2254,3311,Kabupaten Sukoharjo,Jawa Tengah,2025,56.3
+2255,3312,Kabupaten Wonogiri,Jawa Tengah,2025,61.7
+2256,3313,Kabupaten Karanganyar,Jawa Tengah,2025,66.7
+2257,3314,Kabupaten Sragen,Jawa Tengah,2025,63.2
+2258,3315,Kabupaten Grobogan,Jawa Tengah,2025,59.7
+2259,3316,Kabupaten Blora,Jawa Tengah,2025,57.4
+2260,3317,Kabupaten Rembang,Jawa Tengah,2025,63.4
+2261,3318,Kabupaten Pati,Jawa Tengah,2025,63.0
+2262,3319,Kabupaten Kudus,Jawa Tengah,2025,61.4
+2263,3320,Kabupaten Jepara,Jawa Tengah,2025,61.5
+2264,3321,Kabupaten Demak,Jawa Tengah,2025,59.8
+2265,3322,Kabupaten Semarang,Jawa Tengah,2025,58.5
+2266,3323,Kabupaten Temanggung,Jawa Tengah,2025,52.3
+2267,3324,Kabupaten Kendal,Jawa Tengah,2025,64.5
+2268,3325,Kabupaten Batang ,Jawa Tengah,2025,70.8
+2269,3326,Kabupaten Pekalongan,Jawa Tengah,2025,66.3
+2270,3327,Kabupaten Pemalang,Jawa Tengah,2025,68.8
+2271,3328,Kabupaten Tegal,Jawa Tengah,2025,59.1
+2272,3329,Kabupaten Brebes,Jawa Tengah,2025,65.2
+2273,3371,Kota Magelang,Jawa Tengah,2025,49.6
+2274,3372,Kota Surakarta,Jawa Tengah,2025,60.5
+2275,3373,Kota Salatiga,Jawa Tengah,2025,61.0
+2276,3374,Kota Semarang,Jawa Tengah,2025,60.9
+2277,3375,Kota Pekalongan,Jawa Tengah,2025,65.9
+2278,3376,Kota Tegal,Jawa Tengah,2025,67.3
+2279,3401,Kabupaten Kulon Progo,DI Yogyakarta,2025,51.6
+2280,3402,Kabupaten Bantul,DI Yogyakarta,2025,61.9
+2281,3403,Kabupaten Gunung Kidul,DI Yogyakarta,2025,64.7
+2282,3404,Kabupaten Sleman,DI Yogyakarta,2025,73.1
+2283,3471,Kota Yogyakarta,DI Yogyakarta,2025,63.1
+2284,3501,Kabupaten Pacitan,Jawa Timur,2025,58.8
+2285,3502,Kabupaten Ponorogo,Jawa Timur,2025,59.5
+2286,3503,Kabupaten Trenggalek,Jawa Timur,2025,60.0
+2287,3504,Kabupaten Tulungagung,Jawa Timur,2025,57.9
+2288,3505,Kabupaten Blitar,Jawa Timur,2025,62.8
+2289,3506,Kabupaten Kediri,Jawa Timur,2025,56.4
+2290,3507,Kabupaten Malang,Jawa Timur,2025,54.0
+2291,3508,Kabupaten Lumajang,Jawa Timur,2025,66.7
+2292,3509,Kabupaten Jember,Jawa Timur,2025,60.0
+2293,3510,Kabupaten Banyuwangi,Jawa Timur,2025,63.9
+2294,3511,Kabupaten Bondowoso,Jawa Timur,2025,64.8
+2295,3512,Kabupaten Situbondo,Jawa Timur,2025,62.2
+2296,3513,Kabupaten Probolinggo,Jawa Timur,2025,61.1
+2297,3514,Kabupaten Pasuruan,Jawa Timur,2025,64.4
+2298,3515,Kabupaten Sidoarjo,Jawa Timur,2025,59.7
+2299,3516,Kabupaten Mojokerto,Jawa Timur,2025,62.8
+2300,3517,Kabupaten Jombang,Jawa Timur,2025,56.2
+2301,3518,Kabupaten Nganjuk,Jawa Timur,2025,62.2
+2302,3519,Kabupaten Madiun,Jawa Timur,2025,62.4
+2303,3520,Kabupaten Magetan,Jawa Timur,2025,59.6
+2304,3521,Kabupaten Ngawi,Jawa Timur,2025,66.1
+2305,3522,Kabupaten Bojonegoro,Jawa Timur,2025,59.2
+2306,3523,Kabupaten Tuban,Jawa Timur,2025,62.4
+2307,3524,Kabupaten Lamongan,Jawa Timur,2025,63.4
+2308,3525,Kabupaten Gresik,Jawa Timur,2025,68.4
+2309,3526,Kabupaten Bangkalan,Jawa Timur,2025,62.6
+2310,3527,Kabupaten Sampang,Jawa Timur,2025,65.5
+2311,3528,Kabupaten Pamekasan,Jawa Timur,2025,62.9
+2312,3529,Kabupaten Sumenep,Jawa Timur,2025,70.5
+2313,3571,Kota Kediri,Jawa Timur,2025,58.1
+2314,3572,Kota Blitar,Jawa Timur,2025,56.6
+2315,3573,Kota Malang,Jawa Timur,2025,58.3
+2316,3574,Kota Probolinggo,Jawa Timur,2025,61.9
+2317,3575,Kota Pasuruan,Jawa Timur,2025,66.9
+2318,3576,Kota Mojokerto,Jawa Timur,2025,58.0
+2319,3577,Kota Madiun,Jawa Timur,2025,62.7
+2320,3578,Kota Surabaya,Jawa Timur,2025,71.1
+2321,3579,Kota Batu,Jawa Timur,2025,58.0
+2322,3601,Kabupaten Pandeglang,Banten,2025,58.6
+2323,3602,Kabupaten Lebak,Banten,2025,72.7
+2324,3603,Kabupaten Tangerang,Banten,2025,65.2
+2325,3604,Kabupaten Serang,Banten,2025,60.2
+2326,3671,Kota Tangerang,Banten,2025,71.2
+2327,3672,Kota Cilegon,Banten,2025,61.7
+2328,3673,Kota Serang,Banten,2025,66.0
+2329,3674,Kota Tangerang Selatan,Banten,2025,62.2
+2330,5101,Kabupaten Jembrana,Bali,2025,67.2
+2331,5102,Kabupaten Tabanan,Bali,2025,64.0
+2332,5103,Kabupaten Badung,Bali,2025,72.5
+2333,5104,Kabupaten Gianyar,Bali,2025,68.9
+2334,5105,Kabupaten Klungkung,Bali,2025,68.9
+2335,5106,Kabupaten Bangli,Bali,2025,66.0
+2336,5107,Kabupaten Karangasem,Bali,2025,58.1
+2337,5108,Kabupaten Buleleng,Bali,2025,62.5
+2338,5171,Kota Denpasar,Bali,2025,67.7
+2339,5201,Kabupaten Lombok Barat,Nusa Tenggara Barat,2025,70.8
+2340,5202,Kabupaten Lombok Tengah,Nusa Tenggara Barat,2025,73.6
+2341,5203,Kabupaten Lombok Timur,Nusa Tenggara Barat,2025,81.7
+2342,5204,Kabupaten Sumbawa,Nusa Tenggara Barat,2025,67.1
+2343,5205,Kabupaten Dompu,Nusa Tenggara Barat,2025,71.5
+2344,5206,Kabupaten Bima,Nusa Tenggara Barat,2025,70.0
+2345,5207,Kabupaten Sumbawa Barat,Nusa Tenggara Barat,2025,79.1
+2346,5208,Kabupaten Lombok Utara,Nusa Tenggara Barat,2025,79.3
+2347,5271,Kota Mataram,Nusa Tenggara Barat,2025,77.8
+2348,5272,Kota Bima,Nusa Tenggara Barat,2025,67.4
+2349,5312,Kabupaten Sumba Barat,Nusa Tenggara Timur,2025,49.6
+2350,5311,Kabupaten Sumba Timur,Nusa Tenggara Timur,2025,66.3
+2351,5301,Kabupaten Kupang,Nusa Tenggara Timur,2025,58.2
+2352,5302,Kabupaten Timor Tengah Selatan,Nusa Tenggara Timur,2025,51.6
+2353,5303,Kabupaten Timor Tengah Utara,Nusa Tenggara Timur,2025,55.7
+2354,5304,Kabupaten Belu,Nusa Tenggara Timur,2025,51.3
+2355,5305,Kabupaten Alor,Nusa Tenggara Timur,2025,57.9
+2356,5313,Kabupaten Lembata,Nusa Tenggara Timur,2025,48.8
+2357,5306,Kabupaten Flores Timur,Nusa Tenggara Timur,2025,63.1
+2358,5307,Kabupaten Sikka,Nusa Tenggara Timur,2025,58.9
+2359,5308,Kabupaten Ende,Nusa Tenggara Timur,2025,54.7
+2360,5309,Kabupaten Ngada,Nusa Tenggara Timur,2025,60.7
+2361,5310,Kabupaten Manggarai,Nusa Tenggara Timur,2025,61.3
+2362,5314,Kabupaten Rote Ndao,Nusa Tenggara Timur,2025,47.4
+2363,5315,Kabupaten Manggarai Barat,Nusa Tenggara Timur,2025,58.0
+2364,5317,Kabupaten Sumba Tengah,Nusa Tenggara Timur,2025,57.8
+2365,5318,Kabupaten Sumba Barat Daya,Nusa Tenggara Timur,2025,53.4
+2366,5316,Kabupaten Nagekeo,Nusa Tenggara Timur,2025,59.0
+2367,5319,Kabupaten Manggarai Timur,Nusa Tenggara Timur,2025,62.7
+2368,5320,Kabupaten Sabu Raijua,Nusa Tenggara Timur,2025,64.7
+2369,5321,Kabupaten Malaka,Nusa Tenggara Timur,2025,53.1
+2370,5371,Kota Kupang,Nusa Tenggara Timur,2025,54.5
+2371,6101,Kabupaten Sambas,Kalimantan Barat,2025,59.3
+2372,6107,Kabupaten Bengkayang,Kalimantan Barat,2025,56.0
+2373,6108,Kabupaten Landak,Kalimantan Barat,2025,56.0
+2374,6102,Kabupaten Mempawah,Kalimantan Barat,2025,60.8
+2375,6103,Kabupaten Sanggau,Kalimantan Barat,2025,50.9
+2376,6104,Kabupaten Ketapang,Kalimantan Barat,2025,60.9
+2377,6105,Kabupaten Sintang,Kalimantan Barat,2025,58.7
+2378,6106,Kabupaten Kapuas Hulu,Kalimantan Barat,2025,55.7
+2379,6109,Kabupaten Sekadau,Kalimantan Barat,2025,73.4
+2380,6110,Kabupaten Melawi,Kalimantan Barat,2025,54.0
+2381,6111,Kabupaten Kayong Utara,Kalimantan Barat,2025,57.1
+2382,6112,Kabupaten Kubu Raya,Kalimantan Barat,2025,59.5
+2383,6171,Kota Pontianak,Kalimantan Barat,2025,64.5
+2384,6172,Kota Singkawang,Kalimantan Barat,2025,60.2
+2385,6201,Kabupaten Kotawaringin Barat,Kalimantan Tengah,2025,69.4
+2386,6202,Kabupaten Kotawaringin Timur,Kalimantan Tengah,2025,65.0
+2387,6203,Kabupaten Kapuas,Kalimantan Tengah,2025,62.6
+2388,6204,Kabupaten Barito Selatan,Kalimantan Tengah,2025,61.1
+2389,6205,Kabupaten Barito Utara,Kalimantan Tengah,2025,57.0
+2390,6208,Kabupaten Sukamara,Kalimantan Tengah,2025,72.0
+2391,6209,Kabupaten Lamandau,Kalimantan Tengah,2025,72.0
+2392,6207,Kabupaten Seruyan,Kalimantan Tengah,2025,63.1
+2393,6206,Kabupaten Katingan,Kalimantan Tengah,2025,66.4
+2394,6211,Kabupaten Pulang Pisau,Kalimantan Tengah,2025,70.3
+2395,6210,Kabupaten Gunung Mas,Kalimantan Tengah,2025,60.9
+2396,6213,Kabupaten Barito Timur,Kalimantan Tengah,2025,74.8
+2397,6212,Kabupaten Murung Raya,Kalimantan Tengah,2025,59.4
+2398,6271,Kota Palangka Raya,Kalimantan Tengah,2025,62.8
+2399,6301,Kabupaten Tanah Laut,Kalimantan Selatan,2025,68.0
+2400,6302,Kabupaten Kota Baru,Kalimantan Selatan,2025,67.0
+2401,6303,Kabupaten Banjar,Kalimantan Selatan,2025,70.5
+2402,6304,Kabupaten Barito Kuala,Kalimantan Selatan,2025,65.1
+2403,6305,Kabupaten Tapin,Kalimantan Selatan,2025,74.4
+2404,6306,Hulu Sungai Selatan,Kalimantan Selatan,2025,72.4
+2405,6307,Hulu Sungai Tengah,Kalimantan Selatan,2025,84.1
+2406,6308,Hulu Sungai Utara,Kalimantan Selatan,2025,63.8
+2407,6309,Kabupaten Tabalong,Kalimantan Selatan,2025,77.4
+2408,6310,Kabupaten Tanah Bumbu,Kalimantan Selatan,2025,69.5
+2409,6311,Kabupaten Balangan,Kalimantan Selatan,2025,72.8
+2410,6371,Kota Banjarmasin,Kalimantan Selatan,2025,64.7
+2411,6372,Kota Banjar Baru,Kalimantan Selatan,2025,66.5
+2412,6401,Kabupaten Paser,Kalimantan Timur,2025,61.5
+2413,6407,Kabupaten Kutai Barat,Kalimantan Timur,2025,64.0
+2414,6402,Kabupaten Kutai Kertanegara,Kalimantan Timur,2025,65.7
+2415,6408,Kabupaten Kutai Timur,Kalimantan Timur,2025,65.1
+2416,6403,Kabupaten Berau,Kalimantan Timur,2025,60.2
+2417,6409,Kabupaten Penajam Paser Utara,Kalimantan Timur,2025,63.5
+2418,6411,Kabupaten Mahakam Ulu,Kalimantan Timur,2025,51.1
+2419,6471,Kota Balikpapan,Kalimantan Timur,2025,63.3
+2420,6472,Kota Samarinda,Kalimantan Timur,2025,63.8
+2421,6474,Kota Bontang,Kalimantan Timur,2025,65.3
+2422,6502,Kabupaten Malinau,Kalimantan Utara,2025,61.6
+2423,6501,Kabupaten Bulungan,Kalimantan Utara,2025,67.0
+2424,6504,Kabupaten Tana Tidung,Kalimantan Utara,2025,60.3
+2425,6503,Kabupaten Nunukan,Kalimantan Utara,2025,59.0
+2426,6571,Kota Tarakan,Kalimantan Utara,2025,63.6
+2427,7101,Kabupaten Bolaang Mongondow,Sulawesi Utara,2025,61.6
+2428,7102,Kabupaten Minahasa,Sulawesi Utara,2025,75.5
+2429,7103,Kabupaten Kepulauan Sangihe,Sulawesi Utara,2025,58.6
+2430,7104,Kabupaten Kepulauan Talaud,Sulawesi Utara,2025,53.5
+2431,7105,Kabupaten Minahasa Selatan,Sulawesi Utara,2025,69.3
+2432,7106,Kabupaten Minahasa Utara,Sulawesi Utara,2025,65.1
+2433,7108,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,2025,54.6
+2434,7109,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi Utara,2025,50.7
+2435,7107,Kabupaten Minahasa Tenggara,Sulawesi Utara,2025,69.7
+2436,7111,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,2025,61.7
+2437,7110,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,2025,59.6
+2438,7171,Kota Manado,Sulawesi Utara,2025,65.3
+2439,7172,Kota Bitung,Sulawesi Utara,2025,70.7
+2440,7173,Kota Tomohon,Sulawesi Utara,2025,72.4
+2441,7174,Kota Kotamobago,Sulawesi Utara,2025,66.4
+2442,7207,Kabupaten Banggai Kepulauan,Sulawesi Tengah,2025,58.6
+2443,7201,Kabupaten Banggai,Sulawesi Tengah,2025,61.5
+2444,7206,Kabupaten Morowali,Sulawesi Tengah,2025,59.7
+2445,7202,Kabupaten Poso,Sulawesi Tengah,2025,63.7
+2446,7203,Kabupaten Donggala,Sulawesi Tengah,2025,65.8
+2447,7204,Kabupaten Toli-Toli,Sulawesi Tengah,2025,53.4
+2448,7205,Kabupaten Buol,Sulawesi Tengah,2025,56.3
+2449,7208,Kabupaten Parigi Moutong,Sulawesi Tengah,2025,63.1
+2450,7209,Kabupaten Tojo Una-Una,Sulawesi Tengah,2025,51.1
+2451,7210,Kabupaten Sigi,Sulawesi Tengah,2025,58.3
+2452,7211,Kabupaten Banggai Laut,Sulawesi Tengah,2025,55.3
+2453,7212,Kabupaten Morowali Utara,Sulawesi Tengah,2025,63.3
+2454,7271,Kota Palu,Sulawesi Tengah,2025,57.2
+2455,7301,Kabupaten Selayar,Sulawesi Selatan,2025,61.3
+2456,7302,Kabupaten Bulukumba,Sulawesi Selatan,2025,71.6
+2457,7303,Kabupaten Bantaeng,Sulawesi Selatan,2025,72.2
+2458,7304,Kabupaten Jeneponto,Sulawesi Selatan,2025,63.7
+2459,7305,Kabupaten Takalar,Sulawesi Selatan,2025,60.4
+2460,7306,Kabupaten Gowa,Sulawesi Selatan,2025,65.7
+2461,7307,Kabupaten Sinjai,Sulawesi Selatan,2025,68.9
+2462,7309,Kabupaten Maros,Sulawesi Selatan,2025,64.5
+2463,7310,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,2025,88.6
+2464,7311,Kabupaten Barru,Sulawesi Selatan,2025,57.2
+2465,7308,Kabupaten Bone,Sulawesi Selatan,2025,54.1
+2466,7312,Kabupaten Soppeng,Sulawesi Selatan,2025,64.5
+2467,7313,Kabupaten Wajo,Sulawesi Selatan,2025,61.2
+2468,7314,Kabupaten Sidenreng Rappang,Sulawesi Selatan,2025,61.1
+2469,7315,Kabupaten Pinrang,Sulawesi Selatan,2025,63.3
+2470,7316,Kabupaten Enrekang,Sulawesi Selatan,2025,65.2
+2471,7317,Kabupaten Luwu,Sulawesi Selatan,2025,63.6
+2472,7318,Kabupaten Tana Toraja,Sulawesi Selatan,2025,59.2
+2473,7322,Kabupaten Luwu Utara,Sulawesi Selatan,2025,73.9
+2474,7324,Kabupaten Luwu Timur,Sulawesi Selatan,2025,68.9
+2475,7326,Kabupaten Toraja Utara,Sulawesi Selatan,2025,61.3
+2476,7371,Kota Makasar,Sulawesi Selatan,2025,64.3
+2477,7372,Kota Pare-Pare,Sulawesi Selatan,2025,65.5
+2478,7373,Kota Palopo,Sulawesi Selatan,2025,62.1
+2479,7404,Kabupaten Buton,Sulawesi Tenggara,2025,57.9
+2480,7403,Kabupaten Muna,Sulawesi Tenggara,2025,57.3
+2481,7402,Kabupaten Konawe,Sulawesi Tenggara,2025,65.4
+2482,7401,Kabupaten Kolaka,Sulawesi Tenggara,2025,68.3
+2483,7405,Kabupaten Konawe Selatan,Sulawesi Tenggara,2025,55.2
+2484,7406,Kabupaten Bombana,Sulawesi Tenggara,2025,62.7
+2485,7407,Kabupaten Wakatobi,Sulawesi Tenggara,2025,70.7
+2486,7408,Kabupaten Kolaka Utara,Sulawesi Tenggara,2025,62.3
+2487,7410,Kabupaten Buton Utara,Sulawesi Tenggara,2025,61.1
+2488,7409,Kabupaten Konawe Utara,Sulawesi Tenggara,2025,66.8
+2489,7411,Kabupaten Kolaka Timur,Sulawesi Tenggara,2025,63.1
+2490,7412,Kabupaten Konawe Kepulauan,Sulawesi Tenggara,2025,45.2
+2491,7413,Kabupaten Muna Barat,Sulawesi Tenggara,2025,57.6
+2492,7414,Kabupaten Buton Tengah,Sulawesi Tenggara,2025,57.7
+2493,7415,Kabupaten Buton Selatan,Sulawesi Tenggara,2025,59.3
+2494,7471,Kota Kendari,Sulawesi Tenggara,2025,65.3
+2495,7472,Kota Bau-Bau,Sulawesi Tenggara,2025,63.2
+2496,7502,Kabupaten Boalemo,Gorontalo,2025,65.7
+2497,7501,Kabupaten Gorontalo,Gorontalo,2025,62.2
+2498,7504,Kabupaten Pohuwato,Gorontalo,2025,59.1
+2499,7503,Kabupaten Bone Bolango,Gorontalo,2025,55.0
+2500,7505,Kabupaten Gorontalo Utara,Gorontalo,2025,53.8
+2501,7571,Kota Gorontalo,Gorontalo,2025,62.3
+2502,7605,Kabupaten Majene,Sulawesi Barat,2025,58.4
+2503,7604,Kabupaten Polewali Mandar,Sulawesi Barat,2025,67.5
+2504,7603,Kabupaten Mamasa,Sulawesi Barat,2025,56.5
+2505,7602,Kabupaten Mamuju,Sulawesi Barat,2025,58.9
+2506,7601,Kabupaten Mamuju Utara,Sulawesi Barat,2025,62.4
+2507,7606,Kabupaten Mamuju Tengah,Sulawesi Barat,2025,57.3
+2508,8103,Kabupaten Kepulauan Tanimbar,Maluku,2025,45.0
+2509,8102,Kabupaten Maluku Tenggara,Maluku,2025,51.6
+2510,8101,Kabupaten Maluku Tengah,Maluku,2025,63.7
+2511,8104,Kabupaten Buru,Maluku,2025,57.9
+2512,8107,Kabupaten Kepulauan Aru,Maluku,2025,44.9
+2513,8106,Kabupaten Seram Bagian Barat,Maluku,2025,50.8
+2514,8105,Kabupaten Seram Bagian Timur,Maluku,2025,47.4
+2515,8108,Kabupaten Maluku Barat Daya,Maluku,2025,56.5
+2516,8109,Kabupaten Buru Selatan,Maluku,2025,43.8
+2517,8171,Kota Ambon,Maluku,2025,61.8
+2518,8172,Kota Tual,Maluku,2025,54.2
+2519,8201,Kabupaten Halmahera Barat,Maluku Utara,2025,51.4
+2520,8202,Kabupaten Halmahera Tengah,Maluku Utara,2025,54.7
+2521,8205,Kabupaten Kepulauan Sula,Maluku Utara,2025,42.8
+2522,8204,Kabupaten Halmahera Selatan,Maluku Utara,2025,58.9
+2523,8203,Kabupaten Halmahera Utara,Maluku Utara,2025,55.1
+2524,8206,Kabupaten Halmahera Timur,Maluku Utara,2025,54.0
+2525,8207,Kabupaten Pulau Morotai,Maluku Utara,2025,56.3
+2526,8208,Kabupaten Pulau Taliabu,Maluku Utara,2025,51.1
+2527,8271,Kota Ternate,Maluku Utara,2025,56.9
+2528,8272,Kota Tidore Kepulauan,Maluku Utara,2025,48.5
+2529,9202,Kabupaten Manokwari,Papua Barat,2025,52.8
+2530,9203,Kabupaten Fak-Fak,Papua Barat,2025,49.8
+2531,9206,Kabupaten Teluk Bintuni,Papua Barat,2025,53.1
+2532,9207,Kabupaten Teluk Wondama,Papua Barat,2025,53.7
+2533,9208,Kabupaten Kaimana,Papua Barat,2025,57.1
+2534,9211,Kabupaten Manokwari Selatan,Papua Barat,2025,51.9
+2535,9212,Kabupaten Pegunungan Arfak,Papua Barat,2025,36.8
+2536,9601,Kabupaten Sorong,Papua Barat Daya,2025,55.2
+2537,9602,Kabupaten Sorong Selatan,Papua Barat Daya,2025,44.0
+2538,9603,Kabupaten Raja Ampat,Papua Barat Daya,2025,56.9
+2539,9604,Kabupaten Tambrauw,Papua Barat Daya,2025,49.3
+2540,9605,Kabupaten Maybrat,Papua Barat Daya,2025,63.2
+2541,9671,Kota Sorong,Papua Barat Daya,2025,58.0
+2542,9103,Kabupaten Jayapura,Papua,2025,52.0
+2543,9105,Kabupaten Kepulauan Yapen,Papua,2025,53.7
+2544,9106,Kabupaten Biak Numfor,Papua,2025,50.0
+2545,9110,Kabupaten Sarmi,Papua,2025,54.8
+2546,9111,Kabupaten Keerom,Papua,2025,49.0
+2547,9115,Kabupaten Waropen,Papua,2025,40.1
+2548,9119,Kabupaten Supiori,Papua,2025,55.0
+2549,9120,Kabupaten Mamberamo Raya,Papua,2025,43.5
+2550,9171,Kota Jayapura,Papua,2025,55.7
+2551,9301,Kabupaten Merauke,Papua Selatan,2025,70.2
+2552,9302,Kabupaten Boven Digoel,Papua Selatan,2025,46.7
+2553,9303,Kabupaten Mappi,Papua Selatan,2025,40.2
+2554,9304,Kabupaten Asmat,Papua Selatan,2025,44.1
+2555,9401,Kabupaten Nabire,Papua Tengah,2025,61.4
+2556,9402,Kabupaten Puncak Jaya,Papua Tengah,2025,39.8
+2557,9403,Kabupaten Paniai,Papua Tengah,2025,44.1
+2558,9404,Kabupaten Mimika,Papua Tengah,2025,59.2
+2559,9405,Kabupaten Puncak,Papua Tengah,2025,21.8
+2560,9406,Kabupaten Dogiyai,Papua Tengah,2025,47.0
+2561,9407,Kabupaten Intan Jaya,Papua Tengah,2025,41.7
+2562,9408,Kabupaten Deiyai,Papua Tengah,2025,38.7
+2563,9501,Kabupaten Jayawijaya,Papua Pegunungan,2025,43.4
+2564,9502,Kabupaten Pegunungan Bintang,Papua Pegunungan,2025,36.1
+2565,9503,Kabupaten Yahukimo,Papua Pegunungan,2025,44.1
+2566,9504,Kabupaten Tolikara,Papua Pegunungan,2025,36.4
+2567,9505,Kabupaten Mamberamo Tengah,Papua Pegunungan,2025,32.8
+2568,9506,Kabupaten Yalimo,Papua Pegunungan,2025,48.2
+2569,9507,Kabupaten Lanny Jaya,Papua Pegunungan,2025,47.6
+2570,9508,Kabupaten Nduga,Papua Pegunungan,2025,32.1

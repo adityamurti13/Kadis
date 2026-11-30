@@ -1,0 +1,15 @@
+# Berkas Python
+.venv/
+__pycache__/
+
+# Berkas pribadi dan cadangan
+*.pptx
+cadangan_sebelum_visualisasi/
+
+# Pengaturan rahasia Streamlit
+.streamlit/secrets.toml
+
+# Berkas yang hanya dipakai di komputer sendiri
+data/live/izinkan_simpan.txt
+data/live/data_utama_terbaru.*
+data/live/*.json
